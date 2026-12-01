@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacte — Òpera per llegir</title>
+<meta name="description" content="Comunica una errada de traducció o un suggeriment">
+<link rel="stylesheet" href="estil.css">
+</head>
+<body>
+<header class="cap">
+  <a class="marca" href="index.html">Òpera per llegir <span>Llibrets d'òpera en català</span></a>
+</header>
+
+<main class="contacte">
+  <h1>Contacte</h1>
+  <p class="lema">Has trobat una errada en una traducció, vols proposar un fragment destacat o tens qualsevol altra qüestió? Escriu-nos.</p>
+  <form id="form-contacte" data-endpoint="https://api.web3forms.com/submit" data-clau="a8e6cf5d-aab4-48e3-b635-7f4b8fee6518" novalidate>
+    <fieldset class="motiu">
+      <legend>Motiu</legend>
+      <label><input type="radio" name="motiu" value="Errada de traducció" checked> Errada de traducció</label>
+      <label><input type="radio" name="motiu" value="Suggeriment de fragment destacat"> Suggeriment de fragment destacat</label>
+      <label><input type="radio" name="motiu" value="Altres qüestions"> Altres qüestions</label>
+    </fieldset>
+    <div class="parella">
+      <label>Nom <input name="nom" autocomplete="given-name" required></label>
+      <label>Cognoms <input name="cognoms" autocomplete="family-name" required></label>
+    </div>
+    <label>Correu electrònic <input type="email" name="email" autocomplete="email" required></label>
+    <label>Obra <input name="obra" required></label>
+    <label>On és? <input name="lloc" placeholder="Acte, escena, primer vers…" required></label>
+    <label>Missatge <textarea name="missatge" rows="7" required></textarea></label>
+    <label class="consentiment"><input type="checkbox" name="consentiment" required> Estic informat/da que es faran servir aquestes dades només per respondre'm.</label>
+    <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Envia</button>
+    <p class="resposta" role="status" aria-live="polite"></p>
+  </form>
+</main>
+<footer class="peu"><p><a href="contacte.html">Contacte, errades i suggeriments</a> · Fonts: <a href="http://www.kareol.es/">Kareol</a> i <a href="https://ca.wikipedia.org/">Viquipèdia</a></p>
+<p class="credits">Idea d'Oriol Padró · Web feta per CiberEdu</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

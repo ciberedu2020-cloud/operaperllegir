@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orfeu i Eurídice — Òpera per llegir</title>
+<meta name="description" content="Llibret de Orfeu i Eurídice en original i català">
+<link rel="stylesheet" href="../estil.css">
+</head>
+<body>
+<header class="cap">
+  <a class="marca" href="../index.html">Òpera per llegir <span>Llibrets d'òpera en català</span></a>
+</header>
+
+<main class="obra sense-ca">
+  <div class="capcalera-obra">
+    <p class="compositor">Christoph Willibald Gluck</p>
+    <h1>Orfeu i Eurídice</h1>
+  </div>
+  <section class="presentacio amb-imatge"><figure class="imatge"><img src="../imatges/orfeoyeuridice.jpg" alt="From the title page of the 1764 Paris score of Gluck&#x27;s opera Orfeo ed Euridice"><figcaption><span class="credit">Noël Le Mire / Segons Charles Monnet · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Orfeo_ed_Euridice.jpg">Wikimedia Commons</a></span></figcaption></figure><div class="resum"><p>Orfeu i Eurídice és una òpera en tres actes del compositor alemany Christoph Willibald Gluck, amb llibret de Ranieri de&#x27; Calzabigi, que data de 1762 i està basada en el mite d&#x27;Orfeu. Pertany al gènere de azione teatrale, que implica que l&#x27;òpera es basa en un tema de la mitologia i utilitza danses i cors.</p><p class="credit">Text de la <a href="https://ca.wikipedia.org/wiki/Orfeu_i_Eur%C3%ADdice">Viquipèdia</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca">CC BY-SA 4.0</a>)</p></div></section>
+  <div class="disposicio">
+    <aside class="lateral">
+      <dl class="dades"><dt>Compositor</dt><dd>Christoph Willibald Gluck <span class="anys">(1714–1787)</span></dd><dt>Llibret</dt><dd>Ranieri de&#x27; Calzabigi <span class="anys">(1714–1795)</span></dd><dt>Idioma</dt><dd>italià</dd><dt>Estrena</dt><dd>1762, Burgtheater</dd><dt>Estrena a Catalunya</dt><dd>4 de novembre de 1780, Teatre de la Santa Creu, Barcelona (estrena a Espanya), en italià</dd></dl>
+      <nav class="moments" aria-label="Moments destacats"><h2>Moments destacats</h2><ol><li><a href="#m0"><span class="mt">Objet de mon amour</span><span class="mm">ària</span></a></li><li><a href="#m1"><span class="mt">Quel est l&#x27;audacieux</span><span class="mm">cor</span></a></li><li><a href="#m2"><span class="mt">Cet asile aimable et tranquille</span><span class="mm">ària</span></a></li><li><a href="#m3"><span class="mt">J&#x27;ai perdu mon Eurydice</span><span class="mm">ària</span></a></li><li><a href="#m4"><span class="mt">L&#x27;amour vient au secours</span><span class="mm">recitatiu</span></a></li></ol></nav>
+      <nav class="index-obra" aria-label="Actes i escenes"><h2>Actes i escenes</h2><ol><li class="n-acte"><a href="#0-acte-premiere">Acte I</a></li><li class="n-escena"><a href="#1-scene-premiere">Escena 1</a></li><li class="n-escena"><a href="#2-scene-deuxieme">Escena 2</a></li><li class="n-acte"><a href="#3-acte-deuxieme">Acte II</a></li><li class="n-escena"><a href="#4-scene-premiere">Escena 1</a></li><li class="n-escena"><a href="#5-scene-deuxieme">Escena 2</a></li><li class="n-acte"><a href="#6-acte-troisieme">Acte III</a></li><li class="n-escena"><a href="#7-scene-premiere">Escena 1</a></li></ol></nav>
+      <p class="boto-contacte"><a href="../contacte.html?obra=Orfeu%20i%20Eur%C3%ADdice">Comunica una errada o un suggeriment</a></p>
+    </aside>
+    <article class="llibret" aria-label="Llibret">
+      <section class="personatges" aria-labelledby="t-pers"><h2 id="t-pers">Personatges</h2><table><thead><tr><th scope="col">Personatge</th><th scope="col">Qui és</th><th scope="col">Veu</th></tr></thead><tbody><tr><th scope="row">Orfeu</th><td>cantor, espòs d&#x27;Eurídice</td><td class="veu">tenor</td></tr><tr><th scope="row">Eurídice</th><td>esposa d&#x27;Orfeu</td><td class="veu">soprano</td></tr><tr><th scope="row">Amor</th><td>déu de l&#x27;amor</td><td class="veu">soprano</td></tr></tbody></table><p class="ambientacio">L&#x27;acció passa a la Grècia mitològica.</p></section>
+      <p class="avis">Aquesta obra encara no té traducció catalana.</p>
+      <div class="barra">
+        <div class="controls" role="group" aria-label="Què vols veure">
+          <button type="button" data-mode="tots" aria-pressed="true">Tots dos</button>
+          <button type="button" data-mode="o" aria-pressed="false">Original</button>
+          <button type="button" data-mode="c" aria-pressed="false">Català</button>
+        </div>
+        
+        <button type="button" class="obre-cerca" aria-label="Cerca dins del llibret" aria-expanded="false" aria-controls="cerca-llibret"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+        <form class="cerca-llibret" id="cerca-llibret" role="search" onsubmit="return false">
+          <label class="visualment-amagat" for="cl">Cerca dins del llibret</label>
+          <input type="search" id="cl" placeholder="Cerca dins del llibret…" autocomplete="off">
+          <span class="resultats" aria-live="polite"></span>
+          <button type="button" class="ant" aria-label="Resultat anterior" disabled>↑</button>
+          <button type="button" class="seg" aria-label="Resultat següent" disabled>↓</button>
+        </form>
+      </div>
+      
+      <div class="columnes-cap"><div>Italià</div><div>Català<span class="nom-lit"> literal</span></div></div>
+      <div class="text"><div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORFEO</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURÍDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">CUPIDO</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORFEO</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURÍDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">CUPIDO</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acte" id="0-acte-premiere"><div class="o" lang="it"><span class="acte">ACTE PREMIÈRE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-escena" id="1-scene-premiere"><div class="o" lang="it"><span class="escena">Scène Première</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Un bois de lauriers et de cyprès, un séjour agréable mais solitaire qui est entrecoupé pour former une petite plaine contenant le tombeau d&#x27;Eurydice. Au lever du rideau et pendant la ritournelle du chur d&#x27;entrée, on voit une troupe de bergers et de nymphes dans la suite d&#x27;Orphée et tous portent des couronnes de fleurs et de myrtes; quelques-uns versent de l&#x27;encens dans le feu sacré, enguirlandent le marbre et couvrent son tombeau de fleurs, Pendant que les autres chantent le chur suivant qui est interrompu par les plaintes d&#x27;Orphée adossé sur le devant contre une pierre et répétant le nom d&#x27;Eurydice d&#x27;une voix gémissante.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">PASTEURS ET NYMPHES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! dans ce bois tranquille et sombre,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, si ton ombre Nous entend...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">PASTEURS ET NYMPHES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">... Sois sensible à nos alarmes, Vois nos peines,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">vois nos larmes Que pour toi l&#x27;on répand.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">PASTEURS ET NYMPHES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! prends pitié du malheureux Orphée,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Il soupire, il gémit, Il plaint sa destinée.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">PASTEURS ET NYMPHES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amoureuse tourterelle,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Toujours tendre, toujours fidèle,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ainsi soupire et meurt de douleur.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Vos plaintes, vos regrets</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">augmentent mon supplice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Aux mânes sacrés d&#x27;Eurydice</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Rendez les suprêmes honneurs,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et couvrez son tombeau de fleurs.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">PASTEURS ET NYMPHES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! dans ce bois lugubre et sombre,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, si ton ombre nous entend,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sois sensible à nos alarmes, vois nos peines,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">vois les larmes que pour toi l&#x27;on répand.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Éloignez-vous; ce lieu convient à ma douleur,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et je veux sans témoins y répandre des pleurs.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Les bergers et les nymphes se dispersent dans le bois.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers" id="m0"><div class="o" lang="it"><span class="vers">Objet de mon amour,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je te demande au jour</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Avant l&#x27;aurore;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et quand le jour s&#x27;en fuit,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ma voix pendant la nuit</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">T&#x27;appelle encore.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, Eurydice, ombre chère,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">ah! dans quels lieux es-tu?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ton époux gémissant, interdit, éperdu,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Te demande sans cesse,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">à la nature entière</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Les vents, hélas!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">emportent sa prière.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Accablé de regrets,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je parcours des forêts</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">La vaste enceinte.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Touché de mon destin,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Écho répète en vain</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ma triste plainte.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, Eurydice! De ce doux nom</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tout retentit, ces bois, ces rochers, ce vallon.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sur les troncs dépouillés, sur l&#x27;écorce naissante,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">On lit ce mot gravé par une main tremblante.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice n&#x27;est plus, et je respire encore!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dieux, rendez-lui la vie, ou donnez-moi la mort!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Plein de trouble et d&#x27;effroi,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que de maux loin de toi,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mon cur endure;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Témoin de mes malheurs,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sensible à mes douleurs,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;onde murmure.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Divinités de l&#x27;Achéron,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ministres redoutés de l&#x27;empire des ombres,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Vous qui dans les demeures sombres</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Faites exécuter les arrêts de Pluton,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Vous que n&#x27;attendrit point la beauté, la jeunesse,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Vous m&#x27;avez enlevé l&#x27;objet de ma tendresse,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oh, cruel souvenir!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eh quoi! les grâces de son âge</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Du sort le plus affreux n&#x27;ont pu la garantir?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Implacables tyrans, je veux vous la ravir!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je saurai pénétrer jusqu&#x27;au sombre rivage,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mes accents douloureux fléchiront vos rigueurs;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je me sens assez de courage</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Pour braver toutes vos fureurs!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-escena" id="2-scene-deuxieme"><div class="o" lang="it"><span class="escena">Scène Deuxième</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m4"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(paraissant)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amour vient au secours de l&#x27;amant le plus tendre.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Rassure-toi, les dieux sont touchés de ton sort.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dans les enfers tu peux te rendre;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Va trouver Eurydice au séjour de la mort.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Si les doux accents de ta lyre,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Si tes accents mélodieux</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Apaisent la fureur des tyrans de ces lieux,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tu la ramèneras du ténébreux empire.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dieux! je la reverrais!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Si les doux accents de ta lyre, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dieux! je la reverrais!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oui; mais pour l&#x27;obtenir</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Il faut te résoudre à remplir</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;ordre que je vais te prescrire.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! qui pourrait me retenir?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">À tout mon âme est préparée.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Apprends la volonté des dieux:</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sur cette amante adorée</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Garde-toi de porter un regard curieux,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ou de toi pour jamais tu la vois séparée.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tels sont de Jupiter les suprêmes décrets.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Rends-toi digne de ses bienfaits!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Soumis au silence,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Contrains ton désir,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Fais-toi violence,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Bientôt à ce prix</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">tes tourments vont finir.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tu sais qu&#x27;un amant</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Discret et fidèle,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Muet et tremblant</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Auprès de sa belle,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">En est plus touchant.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Auprès de sa belle,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">un amant tremblant</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">En est plus touchant.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Soumis au silence,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Fais-toi violence,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Bientôt à ce prix</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">tes tourments vont finir.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(L&#x27;Amour s&#x27;éloigne.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qu&#x27;entends-je? qu&#x27;a-t-il dit?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice vivra! mon Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Un dieu clément, un dieu propice</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Me la rendra!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mais quoi! je ne pourrai,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Revenant à la vie,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">La presser sur mon sein?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">O mon amie, quelle faveur,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et quel ordre inhumain!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je prévois ses soupçons,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je prévois ma terreur,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et la seule pensée</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">D&#x27;une épreuve insensée</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">D&#x27;effroi glace mon cur.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oui, je le pourrai!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je le veux, je le jure!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Amour, amour, j&#x27;espère en toi</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dans les maux que j&#x27;endure.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Douter de ton bienfait</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Serait te faire injure.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">C&#x27;en est fait, dieux puissants,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">J&#x27;accepte votre loi.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Amour, viens rendre à mon âme</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ta plus ardente flamme;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Pour celle qui m&#x27;enflamme,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je vais braver le trépas.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;enfer en vain nous sépare,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Les monstres du tartare</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ne m&#x27;épouvantent pas.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je sens croître ma flamme,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je vais braver le trépas.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amour vient rendre à mon âme</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sa plus ardente flamme;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amour accroît ma flamme;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je vais braver le trépas.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;enfer en vain nous sépare, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acte" id="3-acte-deuxieme"><div class="o" lang="it"><span class="acte">ACTE DEUXIÈME</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-escena" id="4-scene-premiere"><div class="o" lang="it"><span class="escena">Scène Première</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Une contée épouvantable, hérissée de rochers, au delà du Cocyte; au loin s&#x27;élève une fumée épaisse, sombre, les flammes y jaillissent de temps en temps. Les spectres et les esprits commencent une danse qu&#x27;Orphée interrompt par l&#x27;harmonie de sa lyre; à la vue d&#x27;Orphée toute la troupe entonne le premier chur)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m1"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quel est l&#x27;audacieux</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qui dans ces sombres lieux</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ose porter ses pas,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et devant le trépas</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ne frémit pas?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Les esprits dansent autour d&#x27;Orphée pour l&#x27;effrayer.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quel est l&#x27;audacieux, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que la peur la terreur</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">S&#x27;emparent de son cur</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">À l&#x27;affreux hurlement</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Du Cerbère écumant</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et rugissant!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Laissez-vous toucher par mes pleurs,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Spectres...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">... larves...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">... ombres terribles!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Soyez, soyez sensibles</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">À l&#x27;excès de mes malheurs!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non! Non! Non!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Laissez-vous toucher par mes pleurs, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Le chur apaisé répond à Orphée avec un peu plus de pitié dans l&#x27;expression.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qui t&#x27;amène en ces lieux,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mortel présomptueux?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">C&#x27;est le séjour affreux</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Des remords dévorants</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et des gémissements</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et des tourments.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! la flamme qui me dévore,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Est cent fois plus cruelle encore;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;enfer n&#x27;a point de tourments</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Pareils à ceux que je ressens.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(encore plus apaisé)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Par quels puissants accords,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dans le séjour des morts,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Malgré nos vains efforts</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Il calme la fureur de nos transports?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">La tendresse</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qui me presse,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Calmera votre fureur,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oui, mes larmes,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mes alarmes</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Fléchiront votre rigueur.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FURIES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(encore plus doux)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quels chants doux et touchants</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quels accords ravissants!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">De si tendres accents</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ont su nous désarmer</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et nous charmer.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qu&#x27;il descende aux enfers!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Les chemins sont ouverts.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tout cède à la douceur</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">De son art enchanteur,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Il est vainqueur.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">Danse des Furies</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Après le commencement de cette danse, Orphée entre dans les enfers; vers la fin de la danse les spectres et les esprits disparaissent peu à peu.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-escena" id="5-scene-deuxieme"><div class="o" lang="it"><span class="escena">Scène Deuxième</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Une contrée enchanteresse des champs Elysées pleine de superbe buissons, de fleurs, de ruisseaux. Eurydice suivie des ombres célestes des Héros et des Héroïnes)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m2"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Cet asile aimable et tranquille</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Par le bonheur est habité,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">C&#x27;est le riant séjour de la félicité.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Nul objet ici n&#x27;enflamme l&#x27;âme,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Une douce ivresse laisse</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Un calme heureux dans tous les sens;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et la sombre tristesse</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Cesse</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dans ces lieux innocents.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE, HÉROS ET HÉROÏNES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Cet asile aimable et tranquille, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Pendant le postule du chur disparaissent Eurydice et les esprits bienheureux. Orphée est perdu dans l&#x27;admiration.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quel nouveau ciel pare ces lieux!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Un jour plus doux s&#x27;offre à mes yeux.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quels sons harmonieux!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">J&#x27;entends retentir ce bocage</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Du ramage des oiseaux,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Du murmure des ruisseaux</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et des soupirs de Zéphire.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">On goûte en ce séjour un éternel repos.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mais le calme qu&#x27;on y respire</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ne saurait adoucir mes maux.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">O toi, doux objet de ma flamme,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Toi seule y peux calmer le trouble de mon âme!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tes accents tendres et touchants,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ton doux sourire tes regards séduisants,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sont les seuls biens que je désire.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Attirés par le chant d&#x27;Orphée, les esprits bienheureux se sont rapprochés. Orphée regarde autour de lui, le chur s&#x27;en approche.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">HÉROS ET HÉROÏNES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Viens dans ce séjour paisible,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Époux tendre, amant sensible,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Viens bannir tes justes regrets.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice va paraître,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice va renaître</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Avec de nouveaux attraits.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Continue la danse des héros)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ô vous, ombres que j&#x27;implore,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Hâtez-vous de la rendre à mes embrassements.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! si vous ressentiez le feu qui me dévore,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Si vous étiez aussi de fidèles amants,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">J&#x27;aurais déjà revu la beauté que j&#x27;adore!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Hâtez-vous de me rendre heureux!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">HÉROS ET HÉROÏNES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Le destin répond à tes vux.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Eurydice est introduite par une partie du chur.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Près du tendre objet qu&#x27;on aime</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">On jouit du bien suprême,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Goûtez le sort plus doux.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Va renaître pour Orphée,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">On retrouve l&#x27;Elysée</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Auprès d&#x27;un si tendre époux.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Eurydice est ramenée à Orphée par le chur; sans la regarder, il saisit sa main et l&#x27;emmène. Le rideau se baisse lentement.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acte" id="6-acte-troisieme"><div class="o" lang="it"><span class="acte">ACTE TROISIÈME</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-escena" id="7-scene-premiere"><div class="o" lang="it"><span class="escena">Scène Première</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Une caverne sombre avec un labyrinthe plein de couloirs obscurs et entournée de rochers mousseux, tombants. Orphée mène encore Eurydice par la main sans le regarder.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(A Eurydice)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Viens, viens, Eurydice, suis-moi,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Unique et doux objet de l&#x27;amour plus tendre.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(surprise)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">C&#x27;est toi? je te vois?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ciel! devais-je m&#x27;attendre?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(avec précipitation)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oui, tu vois ton époux. J&#x27;ai voulu vivre encore,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et je viens t&#x27;arracher au séjour de la mort!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Touché de mon ardeur fidèle,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Jupiter au jour te rappelle.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quoi! je vis, et pour toi?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah, grands dieux, quel bonheur!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, suis-moi,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Profitons sans retard de la faveur céleste;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sortons, fuyons ce lieu funeste.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non, tu n&#x27;es plus une ombre,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et le dieu des amours</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Va nous réunir pour toujours.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qu&#x27;entends-je? ah! se peut-il?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Heureuse destinée!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eh quoi, nous pourrons resserrer</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Les noeuds d&#x27;amour et d&#x27;hyménée?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oui, suis mes pas sans différer.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mais, par ta main ma main n&#x27;est plus pressée!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quoi! tu fuis ces regards que tu chérissais tant!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ton cur pour Eurydice est-il indifférent?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">La fraîcheur de mes traits serait-elle effacée?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(à part)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oh dieux! quelle contrainte!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(haut)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, suis-moi,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Fuyons de ces lieux, le temps presse;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je voudrais t&#x27;exprimer l&#x27;excès de ma tendresse;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(à part)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mais je ne puis, oh! trop funeste loi!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Un seul de tes regards...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tu me glaces d&#x27;effroi!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! barbare!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sont-ce là les douceurs que ton cur me prépare?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Est-ce donc là le prix de mon amour?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oh fortune jalouse!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Orphée, hélas! se refuse en ce jour</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Aux transports innocents de sa fidèle épouse.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(sent qu&#x27;elle est près de lui, il saisit sa main voulant l&#x27;emmener)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Par tes soupçons, cesse de m&#x27;outrager.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(indignée retire sa main)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tu me rends à la vie, et c&#x27;est pour m&#x27;affliger!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dieux, reprenez un bienfait que j&#x27;abhorre!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! cruel époux, laisse-moi!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Viens! Suis un époux qui t&#x27;adore.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non, ingrat, je préfère encore</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">La mort qui m&#x27;éloigne de toi.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Vois ma peine!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Laisse Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! cruelle! Quelle injusticie!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah viens! je t&#x27;implore, suis mes pas!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Parle, réponds, je t&#x27;en supplie!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dut-il m&#x27;en coûter la vie,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non, je ne parlerai pas.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE ET EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dieux, soyez-moi favorables!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Voyez mes pleurs,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dieux secourables!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quels tourments insupportables!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quelles rigueurs</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mêlez-vous à vos faveurs!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Chacun d&#x27;eux se dirige vers un autre côté de la scène où ils restent adossés à un arbre ou à un rocher.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mais d&#x27;où vient qu&#x27;il persiste à garder le silence?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quels secrets veut-il me cacher?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Au séjour de la mort devait-il m&#x27;arracher</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Pour m&#x27;accabler de son indifférence?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oh destin rigoureux!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ma force m&#x27;abandonne,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Le voile de la mort retombe sur mes yeux!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je frémis, je languis,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je frissonne, je tremble, je pâlis,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mon cur palpite,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Un trouble secret m&#x27;agite,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tous mes sens sont saisis d&#x27;horreur</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et je succombe à ma douleur.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Fortune ennemie,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quelle barbarie!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ne me rends-tu la vie</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que pour les tourments?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je goûtais les charmes</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">D&#x27;un repos sans alarmes,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ses injustes soupçons</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Redoublent mes tourments!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que dire? que faire?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Elle me désespère,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Le trouble, les larmes</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Remplissent aujourd&#x27;hui</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mes malheureux moments.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ne pourrai-je calmer</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Le trouble de mes sens?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que mon sort est à plaindre!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je ne puis me contraindre!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je frissonne, je tremble.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Fortune ennemie, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(à part)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quelle épreuve cruelle!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tu m&#x27;abandonnes, cher Orphée!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">En ce moment ton épouse désolée</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Implore en vain tes secours;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">O dieux! à vous seuls j&#x27;ai recours.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dois-je finir mes jours</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sans un regard de ce que j&#x27;aime?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(à part)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je sens mon courage expirer,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et ma raison se perd</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dans mon amour extrême;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">J&#x27;oublie et la défense, Eurydice et moi même.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Il fait un mouvement pour se retourner et tout à fait se retient.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ciel!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Cher époux, je puis à peine respirer.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Elle tombe sur un rocher.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(fort)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Rassure-toi, je vais tout dire...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Apprends....</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(à part)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que fais-je!... Justes dieux,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quand finirez-vous mon martyre?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Reçois donc mes derniers adieux,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et souviens-toi d&#x27;Eurydice...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(à part)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Où suis-je? Je ne puis résister à ses pleurs.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(fort)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Non, le ciel ne veut pas un plus grand sacrifice.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Il se retourne avec impétuosité et regarde Eurydice.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oh ma chère Eurydice..</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Fait un effort de se lever,)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Orphée! o ciel! je meurs...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Elle meurt.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Malheureux, qu&#x27;ai-je fait?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et dans quel précipice</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">M&#x27;a plongé mon funeste amour?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(S&#x27;approche de Eurydice avec précipitation)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Chère épouse! Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice! Chère épouse!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Le secoue)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Elle ne m&#x27;entend plus, je la perds à jamais!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">C&#x27;est moi qui lui ravis le jour!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Loi fatale!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Cruel remords!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ma peine est sans égale.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dans ce moment funeste</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Le désespoir, la mort</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Est tout ce qui me reste.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers" id="m3"><div class="o" lang="it"><span class="vers">J&#x27;ai perdu mon Eurydice,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Rien n&#x27;égale mon malheur;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sort cruel! quelle rigueur!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Rien n&#x27;égale mon malheur!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je succombe à ma douleur!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, Eurydice,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Réponds, quel supplice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Réponds-moi!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">C&#x27;est ton époux fidèle;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Entends ma voix qui t&#x27;appelle.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">J&#x27;ai perdu mon Eurydice, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice, Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mortel silence! Vaine espérance!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quelle souffrance!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quel tourment déchire mon cur!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">J&#x27;ai perdu mon Eurydice, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! puisse ma douleur finir avec ma vie!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je ne survivrai pas à ce dernier revers.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je touche encore aux portes des enfers,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">J&#x27;aurai bientôt rejoint mon épouse chérie.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Oui, je te suis, tendre objet de ma foi,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je te suis, attends-moi!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tu ne me seras plus ravie,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Et la mort pour jamais va m&#x27;unir avec toi.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Lorsqu&#x27;il est sur le point de se tuer, l&#x27;Amour apparaît.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Scène deuxième</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(lui arrache le poignard)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Arrête, Orphée!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">O ciel! Qui pourrait en ce jour</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Retenir le transport de mon âme égarée?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Calme ta fureur insensée;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Arrête, et reconnais l&#x27;Amour</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qui veille sur ta destinée.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Qu&#x27;exigez-vous de moi?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tu viens de me prouver ta constance et ta foi;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je vais faire cesser ton martyre.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Il touche Eurydice et la ranime.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Eurydice! respire!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Du plus fidèle époux</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">viens couronner les feux.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mon Eurydice!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Orphée!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ah! justes dieux!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quelle est notre reconnaissance!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ne doutez plus de ma puissance!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je viens vous retirer de cet affreux séjour,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Jouissez désormais des plaisirs de l&#x27;amour!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tendre amour, que tes chaînes</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ont de charmes pour nos curs!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tendre amour, à tes peines</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que tu mêles de douceurs!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je dédommage tous les curs</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Par un instant de mes faveurs.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tendre amour, que tes chaînes, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Tendre amour, à tes peines, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Que l&#x27;ardeur qui vous enflamme,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Toujours règne dans votre âme,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ne craignez plus mes rigueurs;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je dédommage tous les curs!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE ET EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Quels transports et quel délire,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">O tendre amour, ta faveur nous inspire,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Célébrons pour jamais.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Célébrons tes bienfaits.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Célébrez pour jamais mes bienfaits.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-escena" id="8-scene-final"><div class="o" lang="it"><span class="escena">Scène Final</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(Un magnifique temple consacré à l&#x27;amour - L&#x27;Amour, Orphée et Eurydice. Devant eux marche une nombreuse troupe de bergers et de bergères fêtant le retour d&#x27;Eurydice par leur chant et leurs joyeuses danses.)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Ballet</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">ORPHÉE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amour triomphe et tout ce qui respire</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sert l&#x27;empire de la beauté;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sa chaîne agréable</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Est préférable à la liberté.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">BERGERS ET BERGÈRES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amour triomphe et tout ce qui respire</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sert l&#x27;empire de la beauté;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sa chaîne agréable</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Est préférable à la liberté.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">L&#x27;AMOUR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Dans les peines, dans les alarmes</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Je fais souvent languir les curs;</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Mais dans un instant mes charmes</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Font pour jamais oublier mes rigueurs.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">BERGERS ET BERGÈRES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amour triomphe, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">EURYDICE</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Si la cruelle jalousie</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">A troublé mes tendres désirs,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Les douceurs dont elle est suivie,</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">Sont des chaînes de plaisirs.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">BERGERS ET BERGÈRES</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="it"><span class="vers">L&#x27;amour triomphe, etc</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="it"><span class="acotacio">(La danse retourne)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="it"><span class="personatge">FIN DE L&#x27;OPÉRA</span></div><div class="c" lang="ca"></div></div></div>
+    </article>
+  </div>
+</main>
+<footer class="peu"><p><a href="../contacte.html">Contacte, errades i suggeriments</a> · Fonts: <a href="http://www.kareol.es/">Kareol</a> i <a href="https://ca.wikipedia.org/">Viquipèdia</a></p>
+<p class="credits">Idea d'Oriol Padró · Web feta per CiberEdu</p></footer>
+<script src="../app.js"></script>
+</body>
+</html>
