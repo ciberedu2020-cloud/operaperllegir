@@ -172,13 +172,15 @@
     var targetes = Array.prototype.slice.call(cataleg.children);
     var filtra = function () {
       var paraules = normal(q.value).split(/\s+/).filter(Boolean);
+      // compositor: n'hi ha prou d'escriure'n una part («wagner»); triat de la llista ve com «Wagner, Richard»
+      var comp = normal(fc.value).replace(/,/g, " ").split(/\s+/).filter(Boolean);
       var n = 0;
       targetes.forEach(function (t) {
         var text = normal(t.dataset.text);
         var any = parseInt(t.dataset.any, 10);
         var segle = any ? String(Math.floor((any - 1) / 100) + 1) : "";
         var ok = paraules.every(function (p) { return text.indexOf(p) !== -1; }) &&
-          (!fc.value || t.dataset.compositor === fc.value) &&
+          comp.every(function (p) { return normal(t.dataset.compositor).indexOf(p) !== -1; }) &&
           (!fi.value || t.dataset.idioma === fi.value) &&
           (!fs.value || segle === fs.value);
         t.hidden = !ok;

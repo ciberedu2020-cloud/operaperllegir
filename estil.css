@@ -54,6 +54,10 @@ a { color: var(--accent); }
 .inici .lema { color: var(--accent); margin: 0 0 26px -.09em; font-family: var(--sans); font-size: 14px; letter-spacing: .1em; text-transform: uppercase; }
 .intro-inici { color: var(--tinta-2); margin: 0; max-width: 60ch; font-size: 18px; line-height: 1.6; }
 .intro-inici strong { color: var(--tinta); font-weight: 600; }
+.intro-inici p { margin: 0 0 8px; }
+.intro-inici ul { margin: 0; padding-left: 1.2em; }
+.intro-inici li { margin: 0 0 4px; }
+.intro-inici li::marker { color: var(--accent); }
 
 /* Exemple de la portada: un vers en original, natural i literal */
 .exemple { margin: 0; background: var(--paper-2); border-radius: 10px; padding: 22px 24px 16px; }
@@ -86,6 +90,14 @@ a { color: var(--accent); }
 .capcalera-obra { padding: 40px 0 28px; border-bottom: 1px solid var(--linia); margin-bottom: 28px; }
 .capcalera-obra .compositor { font-family: var(--sans); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0; }
 .capcalera-obra h1 { font-size: clamp(36px, 7vw, 64px); font-weight: 400; line-height: 1.05; margin: 6px 0 0; letter-spacing: -.015em; }
+/* títol català al costat de l'original, més petit */
+.capcalera-obra h1 .t-ca { font-size: .5em; color: var(--tinta-2); letter-spacing: 0; white-space: nowrap; }
+.targeta .t .t-ca { font-size: .72em; color: var(--tinta-2); }
+/* avís quan el llibret és una versió traduïda */
+.avis-versio { font-family: var(--sans); font-size: 15px; line-height: 1.45; color: var(--tinta); background: var(--paper-2);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 10px 14px; margin: 18px 0 0; max-width: 70ch; }
+.nom-versio { color: var(--accent); }
+.sense-info { color: var(--tinta-2); font-style: italic; }
 
 .disposicio { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; align-items: start; }
 .lateral { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; scrollbar-gutter: stable; font-family: var(--sans); font-size: 14px; padding-bottom: 16px; padding-right: 20px; }
