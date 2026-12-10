@@ -161,6 +161,14 @@
     });
   }
 
+  // ---------- Selecció del mes: es mostra la del mes en curs (les 12 són a la pàgina) ----------
+  var mesos = document.querySelectorAll(".del-mes .mes");
+  if (mesos.length) {
+    var ara = String(new Date().getMonth() + 1);
+    var hiEs = Array.prototype.some.call(mesos, function (m) { return m.dataset.mes === ara; });
+    if (hiEs) Array.prototype.forEach.call(mesos, function (m) { m.hidden = m.dataset.mes !== ara; });
+  }
+
   // ---------- Catàleg: cerca i filtres ----------
   var cataleg = document.getElementById("cataleg");
   if (cataleg) {

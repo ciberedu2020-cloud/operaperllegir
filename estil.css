@@ -76,6 +76,24 @@ a { color: var(--accent); }
 }
 .filtres input:focus, .filtres select:focus { outline: 2px solid var(--accent-2); outline-offset: 1px; }
 .recompte { font-family: var(--sans); font-size: 13px; color: var(--tinta-3); margin: 20px 0 8px; }
+/* Selecció del mes: 8 obres que canvien soles cada mes, en un plafó per separar-les del catàleg sencer */
+.del-mes { background: var(--paper-2); border-radius: 10px; padding: 22px 24px 24px; margin: 0 0 40px; }
+.del-mes h2 { font-weight: 400; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.1; margin: 0 0 16px; }
+.etiq-mes { display: block; font-family: var(--sans); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.del-mes .mes[hidden] { display: none; }
+.del-mes .targeta { border-color: transparent; }
+.targeta .motiu { font-family: var(--serif); font-style: italic; font-size: 15px; line-height: 1.3; color: var(--accent); margin-bottom: 4px; }
+@media (max-width: 600px) {
+  /* al mòbil la selecció va a dues columnes, perquè no calgui passar 8 targetes grans abans del catàleg */
+  .del-mes { padding: 18px 14px 16px; margin-left: -6px; margin-right: -6px; }
+  .del-mes .cataleg { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .del-mes .targeta a { padding: 12px 12px 12px; }
+  .del-mes .targeta img, .del-mes .targeta .sense-imatge { width: calc(100% + 24px); margin: -12px -12px 8px; }
+  .del-mes .targeta .t { font-size: 17px; }
+  .del-mes .targeta .motiu { font-size: 13px; }
+  .del-mes .targeta .idioma { display: none; }
+}
+h2.totes { font-weight: 400; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.1; margin: 0 0 16px; }
 .cataleg { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
 .targeta { background: var(--paper); border: 1px solid var(--linia); border-radius: 6px; overflow: hidden; transition: border-color .15s; }
 .targeta:hover { border-color: var(--tinta-3); }
@@ -91,8 +109,9 @@ a { color: var(--accent); }
 .capcalera-obra .compositor { font-family: var(--sans); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0; }
 .capcalera-obra h1 { font-size: clamp(36px, 7vw, 64px); font-weight: 400; line-height: 1.05; margin: 6px 0 0; letter-spacing: -.015em; }
 /* títol català al costat de l'original, més petit */
-.capcalera-obra h1 .t-ca { font-size: .5em; color: var(--tinta-2); letter-spacing: 0; white-space: nowrap; }
-.targeta .t .t-ca { font-size: .72em; color: var(--tinta-2); }
+/* títol català a sota de l'original, en una línia pròpia */
+.capcalera-obra h1 .t-ca { display: block; font-size: .42em; line-height: 1.2; color: var(--tinta-2); letter-spacing: 0; margin-top: .35em; }
+.targeta .t .t-ca { display: block; font-size: .72em; line-height: 1.25; color: var(--tinta-2); margin-top: 2px; }
 /* avís quan el llibret és una versió traduïda */
 .avis-versio { font-family: var(--sans); font-size: 15px; line-height: 1.45; color: var(--tinta); background: var(--paper-2);
   border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 10px 14px; margin: 18px 0 0; max-width: 70ch; }
