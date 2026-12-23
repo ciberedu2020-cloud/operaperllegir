@@ -15,7 +15,7 @@
   <a class="marca" href="../index.html">Òpera per llegir <span>Llibrets d'òpera en català</span></a>
 </header>
 
-<main class="obra sense-ca">
+<main class="obra">
   <div class="capcalera-obra">
     <p class="compositor">Georg Friedrich Händel</p>
     <h1>Acis and Galatea <span class="t-ca">Acis i Galatea</span></h1>
@@ -32,14 +32,14 @@
     </aside>
     <article class="llibret" aria-label="Llibret">
       <section class="personatges" aria-labelledby="t-pers"><h2 id="t-pers">Personatges</h2><table><thead><tr><th scope="col">Personatge</th><th scope="col">Qui és</th><th scope="col">Veu</th></tr></thead><tbody><tr><th scope="row">Acis</th><td>pastor, fill de Pan</td><td class="veu">tenor</td></tr><tr><th scope="row">Galatea</th><td>nereida, estimada d&#x27;Acis</td><td class="veu">soprano</td></tr><tr><th scope="row">Damon</th><td>pastor vell</td><td class="veu">tenor</td></tr><tr><th scope="row">Polifem</th><td>ciclop</td><td class="veu">baix</td></tr></tbody></table><p class="ambientacio">L&#x27;acció passa en temps mitològics.</p></section>
-      <p class="avis">Aquesta obra encara no té traducció catalana.</p>
+      
       <div class="barra">
         <div class="controls" role="group" aria-label="Què vols veure">
           <button type="button" data-mode="tots" aria-pressed="true">Tots dos</button>
           <button type="button" data-mode="o" aria-pressed="false">Original</button>
           <button type="button" data-mode="c" aria-pressed="false">Català</button>
         </div>
-        
+        <div class="controls versio" role="group" aria-label="Quina traducció"><button type="button" data-versio="natural" aria-pressed="true">Natural</button><button type="button" data-versio="literal" aria-pressed="false">Literal</button></div>
         <button type="button" class="obre-cerca" aria-label="Cerca dins del llibret" aria-expanded="false" aria-controls="cerca-llibret"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
         <form class="cerca-llibret" id="cerca-llibret" role="search" onsubmit="return false">
           <label class="visualment-amagat" for="cl">Cerca dins del llibret</label>
@@ -49,348 +49,348 @@
           <button type="button" class="seg" aria-label="Resultat següent" disabled>↓</button>
         </form>
       </div>
-      
+      <p class="nota-literal">Versió literal: segueix l&#x27;ordre de paraules de l&#x27;original, encara que el català no soni natural. Els títols, els noms i les acotacions són iguals que a la natural.</p>
       <div class="columnes-cap"><div>Anglès</div><div>Català<span class="nom-lit"> literal</span></div></div>
-      <div class="text"><div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">1- Symphony</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m0"><div class="o" lang="en"><span class="personatge">2- CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Oh, the pleasure of the plains!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Happy nymphs and happy swains,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">harmless, merry, free and gay,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">dance and sport the hours away.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">For us the zephyr blows,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for us distils the dew,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for us unfolds the rose,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and flow&#x27;rs display their hue.</span></div><div class="c" lang="ca"></div></div>
+      <div class="text"><div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">1- Symphony</span></div><div class="c" lang="ca"><span class="personatge nat">1- SYMPHONY</span><span class="personatge lit">1- SYMPHONY</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m0"><div class="o" lang="en"><span class="personatge">2- CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">2- COR</span><span class="personatge lit">2- COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Oh, the pleasure of the plains!</span></div><div class="c" lang="ca"><span class="vers nat">Oh, el plaer de les planes!</span><span class="vers lit">Oh, el plaer de les planes!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Happy nymphs and happy swains,</span></div><div class="c" lang="ca"><span class="vers nat">Feliços nimfes i feliços pastors,</span><span class="vers lit">Feliços nimfes i feliços pastors,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">harmless, merry, free and gay,</span></div><div class="c" lang="ca"><span class="vers nat">innocents, alegres, lliures i jovials,</span><span class="vers lit">innocents, alegres, lliures i jovials,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">dance and sport the hours away.</span></div><div class="c" lang="ca"><span class="vers nat">dancen i juguen mentre passen les hores.</span><span class="vers lit">dancen i juguen les hores away.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">For us the zephyr blows,</span></div><div class="c" lang="ca"><span class="vers nat">Per a nosaltres bufa el zèfir,</span><span class="vers lit">Per a nosaltres bufa el zèfir,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for us distils the dew,</span></div><div class="c" lang="ca"><span class="vers nat">per a nosaltres destil·la la rosada,</span><span class="vers lit">per a nosaltres destil·la la rosada,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for us unfolds the rose,</span></div><div class="c" lang="ca"><span class="vers nat">per a nosaltres s&#x27;obre la rosa,</span><span class="vers lit">per a nosaltres s&#x27;obre la rosa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and flow&#x27;rs display their hue.</span></div><div class="c" lang="ca"><span class="vers nat">i les flors mostren el seu color.</span><span class="vers lit">i les flors mostren el seu color.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">For us the winters rain,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for us the summers shine,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">spring swells for us the grain,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and autumn bleeds the vine.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">3- Recitative</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">For us the winters rain,</span></div><div class="c" lang="ca"><span class="vers nat">Per a nosaltres plou a l&#x27;hivern,</span><span class="vers lit">Per a nosaltres plou a l&#x27;hivern,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for us the summers shine,</span></div><div class="c" lang="ca"><span class="vers nat">per a nosaltres brilla a l&#x27;estiu,</span><span class="vers lit">per a nosaltres brilla a l&#x27;estiu,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">spring swells for us the grain,</span></div><div class="c" lang="ca"><span class="vers nat">la primavera fa créixer el gra per a nosaltres,</span><span class="vers lit">la primavera fa créixer el gra per a nosaltres,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and autumn bleeds the vine.</span></div><div class="c" lang="ca"><span class="vers nat">i la tardor fa sagnar la vinya.</span><span class="vers lit">i la tardor fa sagnar la vinya.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">3- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">3- RECITATIU</span><span class="personatge lit">3- RECITATIU</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Ye verdant plains and woody mountains,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">purling streams and bubbling fountains,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">ye painted glories of the field,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">vain are the pleasures which ye yield;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">too thin the shadow of the grove,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">too faint the gales, to cool my love.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">4- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m1"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Hush, ye pretty warbling quire!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Your thrilling strains</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">awake my pains,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and kindle fierce desire.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease your song, and take your flight,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">bring back my Acis to my sight!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">5- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Where shall I seek the charming fair?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Direct the way, kind genius of the mountains!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">O tell me, if you saw my dear!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Seeks she the groves, or bathes in crystal fountains?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">6- Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Stay, shepherd, stay!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See, how thy flocks in yonder valley stray?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What means this melancholy air?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">No more thy tuneful pipe we hear.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">7- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Shepherd, what art thou pursuing?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Heedless running to thy ruin;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">share our joy, our pleasure share!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Leave thy passion till tomorrow,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">let the day be free from sorrow,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">free from love, and free from care!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">8- Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Lo! Here my love: turn, Galatea,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">hither turn thy eyes.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See, at thy feet the longing Acis lies!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">9- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m2"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Love in her eyes sits playing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and sheds delicious death;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">love on her lip is straying,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and warbling in her breath!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Love on her breast sits panting,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and swells with soft desire;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">no grace, no charm is wanting</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to set the heart on fire.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">10 -Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Oh! Didst thou know the pains of absent love,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Acis would ne&#x27;er from Galatea rove.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">11- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">As when the dove</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">laments her love,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">all on the naked spray;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">when he returns,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">no more she mourns,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">but loves the live-long day.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Billing, cooing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">painting, wooing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">melting murmurs fill the grove,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">melting murmurs, lasting love.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">12- Duo</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m3"><div class="o" lang="en"><span class="personatge">ACIS, GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Happy we!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What joys I feel!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What charms I see!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Of all youths thou dearest boy!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Of all nymphs thou brightest fair!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Thou all my bliss, thou all my joy!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">13- CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Happy we!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What joys I feel!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What charms I see!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m4"><div class="o" lang="en"><span class="personatge">14- CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Wretched lovers! Fate has passed</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">This sad decree: no joy shall last.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Wretched lovers, quit your dream!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Behold the monster Polypheme!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See what ample strides he takes!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The mountain nods, the forest shakes;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the waves run frighten&#x27;d to the shores:</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">hark, how the thund&#x27;ring giant roars!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">15- Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I rage, I melt, I burn!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The feeble god has stabb&#x27;d me to the heart.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Thou trusty pine,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">prop of my godlike steps, I lay thee by!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Bring me a hundred reeds of decent growth,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to make a pipe for my capacious mouth;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">in soft enchanting accents let me breathe</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">sweet Galatea&#x27;s beauty, and my love.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">16- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">O ruddier than the cherry,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">o sweeter than the berry,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">o nymph more bright,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">than moonshine night,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">like kidlings blithe and merry!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Ripe as the melting cluster,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">no lily has such lustre;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">yet hard to tame</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">as raging flame,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and fierce as storms that bluster!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">17- Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Whither, fairest, art thou running,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">still my warm embraces shunning?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The lion calls not his prey,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">nor bids the wolf the lambkin stay.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Thee, Polifemo, great as Jove,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">calls to empire and to love,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to his palace in the rock,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to his dairy, to his flock,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to the grape of purple hue,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to the plum of glossy blue,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">wildings, which expecting stand,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">proud to be gather&#x27;d by thy hand.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Of infant limbs to make my food,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and swill full draughts of human blood!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Go monster! Bid some other guest,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I loathe the host, I loathe the feast.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">18- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease to beauty to be suing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">ever whining love disdaining.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Let the brave their aims pursuing.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Still be conqu&#x27;ring, not complaining.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">19- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Would you gain the tender creature,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">softly, gently, kindly treat her:</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">suff&#x27;ring is the lover&#x27;s part.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Beauty by constraint possessing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">you enjoy but half the blessing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">lifeles charms without the heart.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">20- Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">His hideous love provokes my rage:</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">weak as I am, I must engage!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Inspir&#x27;d with thy victorious charms,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the god of love will lend his arms.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">21- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Love sounds th&#x27;alarm,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and fear is a-flying</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">when beauty&#x27;s the price,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">what mortal fears dying?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">In defence of my treasure,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I&#x27;d bleed at each vein;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">without her no pleasure,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for life is a pain.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">22- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Consider, fond shepherd,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">how fleeting&#x27;s the pleasure,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">that flatters our hopes</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">in pursuit of the fair!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The joys that attend it,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">by moments we measure,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">but life is too little</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to measure our care.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">23- Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease, o cease, thou gentle youth,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">trust my constancy and truth,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">trust my truth and pow&#x27;rs above,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the pow&#x27;rs propitious still to love!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">24- Trio</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS, GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The flocks shall leave the mountains,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the woods the turtle dove,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the nymphs forsake the fountains,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">ere I forsake my love!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Torture! Fury! Rage! Despair!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I cannot, cannot bear!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS, GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Not show&#x27;rs to larks so pleasing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">nor sunshine to the bee,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">not sleep to toil so easing,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">as these dear smiles to me.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Fly, swift, thou massy ruin, fly!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Die, presumptuous Acis. Die!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">25 -Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m5"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Help, Galatea! Help, ye parent gods!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">And take me dying to your deep abodes.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">26 -CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Mourn, all ye muses! Weep, all ye swains!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Tune, tune your reeds to doleful strains!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Groans, cries and howlings</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">fill the neighb&#x27;ring shore.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Ah, the gentle Acis is no more!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">27- Air and Chorus</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m6"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Must I my Acis still bemoan,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">inglorious crush&#x27;d beneath that stone?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease, Galatea, cease to grieve!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Bewail not whom thou canst relieve.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Must the lovely charming youth</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">die for his constancy and truth?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease, Galatea, cease to grieve!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Bewail not whom thou canst relieve;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">call forth thy pow&#x27;r, employ thy art,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the goddess soon can head thy smart.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Say what comfort can you find?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">For dark despair o&#x27;erclouds my mind.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">To kindred gods the youth return,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">through verdant plains to roll his urn.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">28- Recitative</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">&#x27;Tis done: thus I exert pow&#x27;r divine;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">be thou immortal, though thou art not mine!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">29- Air</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m7"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Heart, the seat of soft delight,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">be thou now a fountain bright!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Purple be no more thy blood,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">glide thou like a crystal flood,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">rock, thy hollow womb disclose!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The bubbling fountain, lo! It flows;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">through the plains he joys to rove,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">murm&#x27;ring still gentle love.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">30- CHORUS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Galatea, dry thy tears,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Acis now a god appears!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See how he rears him from his bed,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">see the wreath that binds his head.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Hail! Thou gentle murm&#x27;ring stream,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">shepherd&#x27;s pleasure, muses&#x27; theme!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Through the plains still joy to rove,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="en"><span class="vers">murm&#x27;ring still thy gentle love.</span></div><div class="c" lang="ca"></div></div></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Ye verdant plains and woody mountains,</span></div><div class="c" lang="ca"><span class="vers nat">Vós, planes verdes i muntanyes boscoses,</span><span class="vers lit">Vós, planes verdes i muntanyes boscoses,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">purling streams and bubbling fountains,</span></div><div class="c" lang="ca"><span class="vers nat">rius que murmureu i fonts que brollen,</span><span class="vers lit">rius que murmureu i fonts que brollen,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">ye painted glories of the field,</span></div><div class="c" lang="ca"><span class="vers nat">vós, glòries pintades del camp,</span><span class="vers lit">vós, glòries pintades del camp,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">vain are the pleasures which ye yield;</span></div><div class="c" lang="ca"><span class="vers nat">vanos són els plaers que oferiu;</span><span class="vers lit">vanos són els plaers que oferiu;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">too thin the shadow of the grove,</span></div><div class="c" lang="ca"><span class="vers nat">massa feble l&#x27;ombra del bosc,</span><span class="vers lit">massa feble l&#x27;ombra del bosc,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">too faint the gales, to cool my love.</span></div><div class="c" lang="ca"><span class="vers nat">massa tènues les brises, per refredar el meu amor.</span><span class="vers lit">massa tènues les brises, per refredar el meu amor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">4- Air</span></div><div class="c" lang="ca"><span class="personatge nat">4- ÀRIA</span><span class="personatge lit">4- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m1"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Hush, ye pretty warbling quire!</span></div><div class="c" lang="ca"><span class="vers nat">Silenci, bonic cor que trilles!</span><span class="vers lit">Silenci, bonic cor que trilles!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Your thrilling strains</span></div><div class="c" lang="ca"><span class="vers nat">Les vostres melodies esgarrifoses</span><span class="vers lit">Les vostres melodies esgarrifoses</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">awake my pains,</span></div><div class="c" lang="ca"><span class="vers nat">desperten els meus dolors,</span><span class="vers lit">desperten els meus dolors,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and kindle fierce desire.</span></div><div class="c" lang="ca"><span class="vers nat">i encenen un desig ferotge.</span><span class="vers lit">i encenen un desig ferotge.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease your song, and take your flight,</span></div><div class="c" lang="ca"><span class="vers nat">Cesseu el vostre cant, i empreneu el vol,</span><span class="vers lit">Cesseu el vostre cant, i empreneu el vol,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">bring back my Acis to my sight!</span></div><div class="c" lang="ca"><span class="vers nat">retorneu el meu Acis a la meva vista!</span><span class="vers lit">retorneu el meu Acis a la meva vista!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">5- Air</span></div><div class="c" lang="ca"><span class="personatge nat">5- ÀRIA</span><span class="personatge lit">5- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS</span><span class="personatge lit">ACIS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Where shall I seek the charming fair?</span></div><div class="c" lang="ca"><span class="vers nat">On buscaré la bella encantadora?</span><span class="vers lit">On buscaré la bella encantadora?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Direct the way, kind genius of the mountains!</span></div><div class="c" lang="ca"><span class="vers nat">Indiqueu-me el camí, benvolent geni de les muntanyes!</span><span class="vers lit">Indiqueu-me el camí, benvolent geni de les muntanyes!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">O tell me, if you saw my dear!</span></div><div class="c" lang="ca"><span class="vers nat">O digueu-me, si heu vist el meu estimat!</span><span class="vers lit">O digueu-me, si heu vist el meu estimat!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Seeks she the groves, or bathes in crystal fountains?</span></div><div class="c" lang="ca"><span class="vers nat">Busca ella els boscos, o es banya en fonts cristal·lines?</span><span class="vers lit">Busca ella els boscos, o es banya en fonts cristal·lines?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">6- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">6- RECITATIU</span><span class="personatge lit">6- RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"><span class="personatge nat">DAMON</span><span class="personatge lit">DAMON</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Stay, shepherd, stay!</span></div><div class="c" lang="ca"><span class="vers nat">Atura&#x27;t, pastor, atura&#x27;t!</span><span class="vers lit">Atura&#x27;t, pastor, atura&#x27;t!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See, how thy flocks in yonder valley stray?</span></div><div class="c" lang="ca"><span class="vers nat">Mira com els teus ramats s&#x27;extravien a la vall d&#x27;allà?</span><span class="vers lit">Mira com els teus ramats s&#x27;extravien a la vall d&#x27;allà?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What means this melancholy air?</span></div><div class="c" lang="ca"><span class="vers nat">Què significa aquest aire melancòlic?</span><span class="vers lit">Què significa aquest aire melancòlic?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">No more thy tuneful pipe we hear.</span></div><div class="c" lang="ca"><span class="vers nat">Ja no sentim la teva flauta melodiosa.</span><span class="vers lit">Més no la teva flauta melodiosa nosaltres sentim.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">7- Air</span></div><div class="c" lang="ca"><span class="personatge nat">7- ÀRIA</span><span class="personatge lit">7- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"><span class="personatge nat">DAMON</span><span class="personatge lit">DAMON</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Shepherd, what art thou pursuing?</span></div><div class="c" lang="ca"><span class="vers nat">Pastor, què persegueixes?</span><span class="vers lit">Pastor, què tu persegueixes?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Heedless running to thy ruin;</span></div><div class="c" lang="ca"><span class="vers nat">Corres sense pensar cap a la teva ruïna;</span><span class="vers lit">Desconsideradament corrent cap a la teva ruïna;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">share our joy, our pleasure share!</span></div><div class="c" lang="ca"><span class="vers nat">comparteix la nostra alegria, comparteix el nostre plaer!</span><span class="vers lit">comparteix la nostra alegria, el nostre plaer comparteix!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Leave thy passion till tomorrow,</span></div><div class="c" lang="ca"><span class="vers nat">Deixa la teva passió per a demà,</span><span class="vers lit">Deixa la teva passió fins a demà,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">let the day be free from sorrow,</span></div><div class="c" lang="ca"><span class="vers nat">que el dia estigui lliure de tristesa,</span><span class="vers lit">que el dia sigui lliure de tristesa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">free from love, and free from care!</span></div><div class="c" lang="ca"><span class="vers nat">lliure d&#x27;amor i lliure de preocupacions!</span><span class="vers lit">lliure d&#x27;amor, i lliure de preocupacions!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">8- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">8- RECITATIU</span><span class="personatge lit">8- RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS</span><span class="personatge lit">ACIS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Lo! Here my love: turn, Galatea,</span></div><div class="c" lang="ca"><span class="vers nat">Mira! Aquí el meu amor: gira&#x27;t, Galatea,</span><span class="vers lit">Mira! Aquí el meu amor: gira&#x27;t, Galatea,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">hither turn thy eyes.</span></div><div class="c" lang="ca"><span class="vers nat">gira cap aquí els teus ulls.</span><span class="vers lit">cap aquí gira els teus ulls.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See, at thy feet the longing Acis lies!</span></div><div class="c" lang="ca"><span class="vers nat">Mira, als teus peus jeuen l&#x27;anhelant Acis!</span><span class="vers lit">Mira, als teus peus l&#x27;anhelant Acis jeuen!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">9- Air</span></div><div class="c" lang="ca"><span class="personatge nat">9- ÀRIA</span><span class="personatge lit">9- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m2"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS</span><span class="personatge lit">ACIS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Love in her eyes sits playing,</span></div><div class="c" lang="ca"><span class="vers nat">L&#x27;amor juga als seus ulls,</span><span class="vers lit">L&#x27;amor als seus ulls seu jugant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and sheds delicious death;</span></div><div class="c" lang="ca"><span class="vers nat">i vessa una mort deliciosa;</span><span class="vers lit">i vessa mort deliciosa;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">love on her lip is straying,</span></div><div class="c" lang="ca"><span class="vers nat">l&#x27;amor vaga pels seus llavis,</span><span class="vers lit">l&#x27;amor sobre el seu llavi està vagant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and warbling in her breath!</span></div><div class="c" lang="ca"><span class="vers nat">i trina en la seva alè!</span><span class="vers lit">i trinulant en el seu alè!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Love on her breast sits panting,</span></div><div class="c" lang="ca"><span class="vers nat">L&#x27;amor seu jadeant al seu pit,</span><span class="vers lit">L&#x27;amor sobre el seu pit seu jadeant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and swells with soft desire;</span></div><div class="c" lang="ca"><span class="vers nat">i s&#x27;infla de tendre desig;</span><span class="vers lit">i s&#x27;infla amb tendre desig;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">no grace, no charm is wanting</span></div><div class="c" lang="ca"><span class="vers nat">no falta ni gràcia ni encís</span><span class="vers lit">cap gràcia, cap encís és mancant</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to set the heart on fire.</span></div><div class="c" lang="ca"><span class="vers nat">per encendre el cor.</span><span class="vers lit">per posar el cor en foc.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">10 -Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">10 - RECITATIU</span><span class="personatge lit">10 - RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Oh! Didst thou know the pains of absent love,</span></div><div class="c" lang="ca"><span class="vers nat">Oh! Si coneguessis els dolors de l&#x27;amor absent,</span><span class="vers lit">Oh! Si tu coneguessis els dolors de l&#x27;amor absent,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Acis would ne&#x27;er from Galatea rove.</span></div><div class="c" lang="ca"><span class="vers nat">Acis mai s&#x27;allunyaria de Galatea.</span><span class="vers lit">Acis mai de Galatea no vagaria.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">11- Air</span></div><div class="c" lang="ca"><span class="personatge nat">11- ÀRIA</span><span class="personatge lit">11- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">As when the dove</span></div><div class="c" lang="ca"><span class="vers nat">Com quan la tórtora</span><span class="vers lit">Com quan la tórtora</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">laments her love,</span></div><div class="c" lang="ca"><span class="vers nat">plora el seu amor,</span><span class="vers lit">plora el seu amor,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">all on the naked spray;</span></div><div class="c" lang="ca"><span class="vers nat">tot sobre la branca nua;</span><span class="vers lit">tot sobre la branca nua;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">when he returns,</span></div><div class="c" lang="ca"><span class="vers nat">quan ell torna,</span><span class="vers lit">quan ell torna,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">no more she mourns,</span></div><div class="c" lang="ca"><span class="vers nat">ja no plora més,</span><span class="vers lit">més no plora,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">but loves the live-long day.</span></div><div class="c" lang="ca"><span class="vers nat">sinó que estima tot el dia llarg.</span><span class="vers lit">sinó que estima el dia llarg viu.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Billing, cooing,</span></div><div class="c" lang="ca"><span class="vers nat">Picotejant, coquejant,</span><span class="vers lit">Picotejant, coquejant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">painting, wooing,</span></div><div class="c" lang="ca"><span class="vers nat">pintant, festejant,</span><span class="vers lit">pintant, festejant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">melting murmurs fill the grove,</span></div><div class="c" lang="ca"><span class="vers nat">murmurs tendres omplen el bosc,</span><span class="vers lit">murmurs tendres omplen el bosc,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">melting murmurs, lasting love.</span></div><div class="c" lang="ca"><span class="vers nat">murmurs fluides, amor etern.</span><span class="vers lit">murmurs fluides, amor durador.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">12- Duo</span></div><div class="c" lang="ca"><span class="personatge nat">12- DUET</span><span class="personatge lit">12- DUET</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m3"><div class="o" lang="en"><span class="personatge">ACIS, GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS, GALATEA</span><span class="personatge lit">ACIS, GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Happy we!</span></div><div class="c" lang="ca"><span class="vers nat">Feliços nosaltres!</span><span class="vers lit">Feliços nosaltres!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What joys I feel!</span></div><div class="c" lang="ca"><span class="vers nat">Quina alegria sento!</span><span class="vers lit">Quines alegries sento!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What charms I see!</span></div><div class="c" lang="ca"><span class="vers nat">Quins encants veig!</span><span class="vers lit">Quins encants veig!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Of all youths thou dearest boy!</span></div><div class="c" lang="ca"><span class="vers nat">De tots els joves, tu, el més estimat!</span><span class="vers lit">De tots els joves tu, noi més estimat!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Of all nymphs thou brightest fair!</span></div><div class="c" lang="ca"><span class="vers nat">De totes les nimfes, tu, la més bella!</span><span class="vers lit">De totes les nimfes tu, la més brillant!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Thou all my bliss, thou all my joy!</span></div><div class="c" lang="ca"><span class="vers nat">Tu ets tota la meva felicitat, tota la meva joia!</span><span class="vers lit">Tu tota la meva felicitat, tu tota la meva joia!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">13- CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">13- COR</span><span class="personatge lit">13- COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Happy we!</span></div><div class="c" lang="ca"><span class="vers nat">Feliços nosaltres!</span><span class="vers lit">Feliços nosaltres!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What joys I feel!</span></div><div class="c" lang="ca"><span class="vers nat">Quina alegria sento!</span><span class="vers lit">Quines alegries sento!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">What charms I see!</span></div><div class="c" lang="ca"><span class="vers nat">Quins encants veig!</span><span class="vers lit">Quins encants veig!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m4"><div class="o" lang="en"><span class="personatge">14- CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">14- COR</span><span class="personatge lit">14- COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Wretched lovers! Fate has passed</span></div><div class="c" lang="ca"><span class="vers nat">Amants infeliços! El destí ha dictat</span><span class="vers lit">Amants infeliços! El destí ha passat</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">This sad decree: no joy shall last.</span></div><div class="c" lang="ca"><span class="vers nat">aquest trist decret: cap alegria durarà.</span><span class="vers lit">aquest trist decret: cap alegria durarà.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Wretched lovers, quit your dream!</span></div><div class="c" lang="ca"><span class="vers nat">Amants infeliços, abandoneu el vostre somni!</span><span class="vers lit">Amants infeliços, abandoneu el vostre somni!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Behold the monster Polypheme!</span></div><div class="c" lang="ca"><span class="vers nat">Mireu el monstre Polifem!</span><span class="vers lit">Mireu el monstre Polifem!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See what ample strides he takes!</span></div><div class="c" lang="ca"><span class="vers nat">Mireu quines passes tan grans dona!</span><span class="vers lit">Mireu quines passes amples ell pren!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The mountain nods, the forest shakes;</span></div><div class="c" lang="ca"><span class="vers nat">la muntanya trontolla, el bosc tremola;</span><span class="vers lit">la muntanya trontolla, el bosc tremola;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the waves run frighten&#x27;d to the shores:</span></div><div class="c" lang="ca"><span class="vers nat">les ones fugen espantades cap a la riba:</span><span class="vers lit">les ones fugen espantades a les ribes:</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">hark, how the thund&#x27;ring giant roars!</span></div><div class="c" lang="ca"><span class="vers nat">escolteu com rugeix el gegant com un tro!</span><span class="vers lit">escolteu com el gegant trobant rugeix!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">15- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">15- RECITATIU</span><span class="personatge lit">15- RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"><span class="personatge nat">POLIFEM</span><span class="personatge lit">POLIFEM</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I rage, I melt, I burn!</span></div><div class="c" lang="ca"><span class="vers nat">Em furo, em fonc, em cremo!</span><span class="vers lit">Em furo, em fonc, em cremo!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The feeble god has stabb&#x27;d me to the heart.</span></div><div class="c" lang="ca"><span class="vers nat">El débil déu m&#x27;ha apunyalat el cor.</span><span class="vers lit">El débil déu m&#x27;ha apunyalat al cor.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Thou trusty pine,</span></div><div class="c" lang="ca"><span class="vers nat">Pi fidel,</span><span class="vers lit">Pi fidel,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">prop of my godlike steps, I lay thee by!</span></div><div class="c" lang="ca"><span class="vers nat">suport dels meus passos divins, et deixo a part!</span><span class="vers lit">suport dels meus passos divins, et deixo a part!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Bring me a hundred reeds of decent growth,</span></div><div class="c" lang="ca"><span class="vers nat">Porteu-me cent canyes de creixement adequat,</span><span class="vers lit">Porteu-me cent canyes de creixement decent,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to make a pipe for my capacious mouth;</span></div><div class="c" lang="ca"><span class="vers nat">per fer una flauta per a la meva boca capaç;</span><span class="vers lit">per fer una flauta per a la meva boca capaç;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">in soft enchanting accents let me breathe</span></div><div class="c" lang="ca"><span class="vers nat">que amb accents tous i encisadors pugui respirar</span><span class="vers lit">que amb accents tous i encisadors deixi respirar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">sweet Galatea&#x27;s beauty, and my love.</span></div><div class="c" lang="ca"><span class="vers nat">la bellesa de la dolça Galatea i el meu amor.</span><span class="vers lit">la bellesa de la dolça Galatea, i el meu amor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">16- Air</span></div><div class="c" lang="ca"><span class="personatge nat">16- ÀRIA</span><span class="personatge lit">16- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"><span class="personatge nat">POLIFEM</span><span class="personatge lit">POLIFEM</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">O ruddier than the cherry,</span></div><div class="c" lang="ca"><span class="vers nat">Oh, més vermella que la cirera,</span><span class="vers lit">Oh, més vermella que la cirera,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">o sweeter than the berry,</span></div><div class="c" lang="ca"><span class="vers nat">oh, més dolça que la baia,</span><span class="vers lit">oh, més dolça que la baia,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">o nymph more bright,</span></div><div class="c" lang="ca"><span class="vers nat">oh, nimfa més brillant</span><span class="vers lit">oh, nimfa més brillant</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">than moonshine night,</span></div><div class="c" lang="ca"><span class="vers nat">que la nit de llum de lluna,</span><span class="vers lit">que la nit de llum de lluna,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">like kidlings blithe and merry!</span></div><div class="c" lang="ca"><span class="vers nat">com cabrits alegres i contents!</span><span class="vers lit">com cabrits alegres i contents!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Ripe as the melting cluster,</span></div><div class="c" lang="ca"><span class="vers nat">madur com el raïm que es desfà,</span><span class="vers lit">madur com el raïm que es desfà,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">no lily has such lustre;</span></div><div class="c" lang="ca"><span class="vers nat">cap lliri té tant d&#x27;esclat;</span><span class="vers lit">cap lliri té tal esclat;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">yet hard to tame</span></div><div class="c" lang="ca"><span class="vers nat">però difícil de domar</span><span class="vers lit">però difícil de domar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">as raging flame,</span></div><div class="c" lang="ca"><span class="vers nat">com flama furiosa,</span><span class="vers lit">com flama furiosa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and fierce as storms that bluster!</span></div><div class="c" lang="ca"><span class="vers nat">i ferotge com tempestes que bufen!</span><span class="vers lit">i ferotge com tempestes que bufen!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">17- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">17- RECITATIU</span><span class="personatge lit">17- RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"><span class="personatge nat">POLIFEM</span><span class="personatge lit">POLIFEM</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Whither, fairest, art thou running,</span></div><div class="c" lang="ca"><span class="vers nat">Cap on, la més bella, corres,</span><span class="vers lit">Cap on, la més bella, corres,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">still my warm embraces shunning?</span></div><div class="c" lang="ca"><span class="vers nat">esquivant sempre els meus càlids abraços?</span><span class="vers lit">sempre els meus càlids abraços esquivant?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The lion calls not his prey,</span></div><div class="c" lang="ca"><span class="vers nat">El lleó no crida la seva presa,</span><span class="vers lit">El lleó no crida la seva presa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">nor bids the wolf the lambkin stay.</span></div><div class="c" lang="ca"><span class="vers nat">ni el llop fa quedar-se l&#x27;anyell.</span><span class="vers lit">ni el llop fa quedar-se l&#x27;anyell.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"><span class="personatge nat">POLIFEM</span><span class="personatge lit">POLIFEM</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Thee, Polifemo, great as Jove,</span></div><div class="c" lang="ca"><span class="vers nat">A tu, Polifem, gran com Júpiter,</span><span class="vers lit">A tu, Polifem, gran com Júpiter,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">calls to empire and to love,</span></div><div class="c" lang="ca"><span class="vers nat">et crida a l&#x27;imperi i a l&#x27;amor,</span><span class="vers lit">et crida a l&#x27;imperi i a l&#x27;amor,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to his palace in the rock,</span></div><div class="c" lang="ca"><span class="vers nat">al seu palau a la roca,</span><span class="vers lit">al seu palau a la roca,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to his dairy, to his flock,</span></div><div class="c" lang="ca"><span class="vers nat">a la seva lleteria, al seu ramat,</span><span class="vers lit">a la seva lleteria, al seu ramat,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to the grape of purple hue,</span></div><div class="c" lang="ca"><span class="vers nat">al raïm de color porpra,</span><span class="vers lit">al raïm de color porpra,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to the plum of glossy blue,</span></div><div class="c" lang="ca"><span class="vers nat">a la pruna de blau brillant,</span><span class="vers lit">a la pruna de blau brillant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">wildings, which expecting stand,</span></div><div class="c" lang="ca"><span class="vers nat">fruites silvestres, que esperen dretes,</span><span class="vers lit">fruites silvestres, que esperen dretes,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">proud to be gather&#x27;d by thy hand.</span></div><div class="c" lang="ca"><span class="vers nat">orgulloses de ser collides per la teva mà.</span><span class="vers lit">orgulloses de ser collides per la teva mà.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Of infant limbs to make my food,</span></div><div class="c" lang="ca"><span class="vers nat">Per fer dels membres infantils el meu aliment,</span><span class="vers lit">Per fer dels membres infantils el meu aliment,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and swill full draughts of human blood!</span></div><div class="c" lang="ca"><span class="vers nat">i beure grans glops de sang humana!</span><span class="vers lit">i beure grans glops de sang humana!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Go monster! Bid some other guest,</span></div><div class="c" lang="ca"><span class="vers nat">Vés-te&#x27;n, monstre! Crida algun altre convidat,</span><span class="vers lit">Vés-te&#x27;n, monstre! Crida algun altre convidat,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I loathe the host, I loathe the feast.</span></div><div class="c" lang="ca"><span class="vers nat">menyspreo l&#x27;amfitrió, menyspreo el banquet.</span><span class="vers lit">menyspreo l&#x27;amfitrió, menyspreo el banquet.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">18- Air</span></div><div class="c" lang="ca"><span class="personatge nat">18- ÀRIA</span><span class="personatge lit">18- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"><span class="personatge nat">POLIFEM</span><span class="personatge lit">POLIFEM</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease to beauty to be suing,</span></div><div class="c" lang="ca"><span class="vers nat">Deixa de suplicar a la bellesa,</span><span class="vers lit">Deixa de suplicar a la bellesa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">ever whining love disdaining.</span></div><div class="c" lang="ca"><span class="vers nat">menyspreant sempre l&#x27;amor que es queixa.</span><span class="vers lit">menyspreant sempre l&#x27;amor que es queixa.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Let the brave their aims pursuing.</span></div><div class="c" lang="ca"><span class="vers nat">Que els valents perseguin els seus objectius.</span><span class="vers lit">Que els valents perseguin els seus objectius.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Still be conqu&#x27;ring, not complaining.</span></div><div class="c" lang="ca"><span class="vers nat">Que siguin sempre conqueridors, no queixosos.</span><span class="vers lit">Que siguin sempre conqueridors, no queixosos.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">19- Air</span></div><div class="c" lang="ca"><span class="personatge nat">19- ÀRIA</span><span class="personatge lit">19- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"><span class="personatge nat">DAMON</span><span class="personatge lit">DAMON</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Would you gain the tender creature,</span></div><div class="c" lang="ca"><span class="vers nat">Si vols guanyar la tendra criatura,</span><span class="vers lit">Si vols guanyar la tendra criatura,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">softly, gently, kindly treat her:</span></div><div class="c" lang="ca"><span class="vers nat">tracta-la suaument, amb delicadesa, amb bondat:</span><span class="vers lit">tracta-la suaument, amb delicadesa, amb bondat:</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">suff&#x27;ring is the lover&#x27;s part.</span></div><div class="c" lang="ca"><span class="vers nat">patir és el paper de l&#x27;amant.</span><span class="vers lit">patir és el paper de l&#x27;amant.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Beauty by constraint possessing,</span></div><div class="c" lang="ca"><span class="vers nat">Posseir la bellesa per la força,</span><span class="vers lit">Posseir la bellesa per la força,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">you enjoy but half the blessing,</span></div><div class="c" lang="ca"><span class="vers nat">gaudiu només de mitja benedicció,</span><span class="vers lit">gaudiu però només mitja benedicció,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">lifeles charms without the heart.</span></div><div class="c" lang="ca"><span class="vers nat">encants sense vida sense el cor.</span><span class="vers lit">encants sense vida sense el cor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">20- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">20- RECITATIU</span><span class="personatge lit">20- RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS</span><span class="personatge lit">ACIS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">His hideous love provokes my rage:</span></div><div class="c" lang="ca"><span class="vers nat">El seu amor horrible provoca la meva fúria:</span><span class="vers lit">El seu horrible amor provoca la meva fúria:</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">weak as I am, I must engage!</span></div><div class="c" lang="ca"><span class="vers nat">feble com sóc, m&#x27;hi he de comprometre!</span><span class="vers lit">feble com sóc, m&#x27;hi he de comprometre!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Inspir&#x27;d with thy victorious charms,</span></div><div class="c" lang="ca"><span class="vers nat">Inspirat pels teus encants victoriosos,</span><span class="vers lit">Inspirat amb els teus encants victoriosos,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the god of love will lend his arms.</span></div><div class="c" lang="ca"><span class="vers nat">el déu de l&#x27;amor prestarà les seves armes.</span><span class="vers lit">el déu de l&#x27;amor prestarà les seves armes.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">21- Air</span></div><div class="c" lang="ca"><span class="personatge nat">21- ÀRIA</span><span class="personatge lit">21- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS</span><span class="personatge lit">ACIS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Love sounds th&#x27;alarm,</span></div><div class="c" lang="ca"><span class="vers nat">L&#x27;Amor toca l&#x27;alarma,</span><span class="vers lit">L&#x27;Amor toca l&#x27;alarma,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">and fear is a-flying</span></div><div class="c" lang="ca"><span class="vers nat">i la por fuig</span><span class="vers lit">i la por és fugint</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">when beauty&#x27;s the price,</span></div><div class="c" lang="ca"><span class="vers nat">quan la bellesa és el preu,</span><span class="vers lit">quan la bellesa és el preu,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">what mortal fears dying?</span></div><div class="c" lang="ca"><span class="vers nat">quin mortal tem la mort?</span><span class="vers lit">quin mortal tem morir?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">In defence of my treasure,</span></div><div class="c" lang="ca"><span class="vers nat">En defensa del meu tresor,</span><span class="vers lit">En defensa del meu tresor,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I&#x27;d bleed at each vein;</span></div><div class="c" lang="ca"><span class="vers nat">derramaria sang per cada vena;</span><span class="vers lit">derramaria sang a cada vena;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">without her no pleasure,</span></div><div class="c" lang="ca"><span class="vers nat">sense ella no hi ha plaer,</span><span class="vers lit">sense ella no plaer,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">for life is a pain.</span></div><div class="c" lang="ca"><span class="vers nat">perquè la vida és un dolor.</span><span class="vers lit">perquè la vida és un dolor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">22- Air</span></div><div class="c" lang="ca"><span class="personatge nat">22- ÀRIA</span><span class="personatge lit">22- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">DAMON</span></div><div class="c" lang="ca"><span class="personatge nat">DAMON</span><span class="personatge lit">DAMON</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Consider, fond shepherd,</span></div><div class="c" lang="ca"><span class="vers nat">Considera, pastor enamorat,</span><span class="vers lit">Considera, pastor enamorat,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">how fleeting&#x27;s the pleasure,</span></div><div class="c" lang="ca"><span class="vers nat">com és fugisser el plaer</span><span class="vers lit">com fugisser és el plaer</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">that flatters our hopes</span></div><div class="c" lang="ca"><span class="vers nat">que afalaga les nostres esperances</span><span class="vers lit">que afalaga les nostres esperances</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">in pursuit of the fair!</span></div><div class="c" lang="ca"><span class="vers nat">en la persecució de la bella!</span><span class="vers lit">en la persecució de la bella!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The joys that attend it,</span></div><div class="c" lang="ca"><span class="vers nat">Les alegries que l&#x27;acompanyen,</span><span class="vers lit">Les alegries que l&#x27;acompanyen,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">by moments we measure,</span></div><div class="c" lang="ca"><span class="vers nat">les mesurem per moments,</span><span class="vers lit">per moments les mesurem,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">but life is too little</span></div><div class="c" lang="ca"><span class="vers nat">però la vida és massa curta</span><span class="vers lit">però la vida és massa poca</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">to measure our care.</span></div><div class="c" lang="ca"><span class="vers nat">per mesurar la nostra pena.</span><span class="vers lit">per mesurar la nostra cura.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">23- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">23- RECITATIU</span><span class="personatge lit">23- RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease, o cease, thou gentle youth,</span></div><div class="c" lang="ca"><span class="vers nat">Cessa, oh cessa, jove gentil,</span><span class="vers lit">Cessa, oh cessa, tu jove gentil,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">trust my constancy and truth,</span></div><div class="c" lang="ca"><span class="vers nat">confia en la meva constància i veritat,</span><span class="vers lit">confia en la meva constància i veritat,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">trust my truth and pow&#x27;rs above,</span></div><div class="c" lang="ca"><span class="vers nat">confia en la meva veritat i en els poders celestials,</span><span class="vers lit">confia en la meva veritat i poders de dalt,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the pow&#x27;rs propitious still to love!</span></div><div class="c" lang="ca"><span class="vers nat">els poders propicis sempre a l&#x27;amor!</span><span class="vers lit">els poders propicis sempre a l&#x27;amor!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">24- Trio</span></div><div class="c" lang="ca"><span class="personatge nat">24- TRIO</span><span class="personatge lit">24- TRIO</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS, GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS, GALATEA</span><span class="personatge lit">ACIS, GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The flocks shall leave the mountains,</span></div><div class="c" lang="ca"><span class="vers nat">Els ramats deixaran les muntanyes,</span><span class="vers lit">Els ramats deixaran les muntanyes,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the woods the turtle dove,</span></div><div class="c" lang="ca"><span class="vers nat">els boscos la tórtora,</span><span class="vers lit">els boscos la tórtora,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the nymphs forsake the fountains,</span></div><div class="c" lang="ca"><span class="vers nat">les nimfes abandonaran les fonts,</span><span class="vers lit">les nimfes abandonaran les fonts,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">ere I forsake my love!</span></div><div class="c" lang="ca"><span class="vers nat">abans que jo abandoni el meu amor!</span><span class="vers lit">abans que jo abandoni el meu amor!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"><span class="personatge nat">POLIFEM</span><span class="personatge lit">POLIFEM</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Torture! Fury! Rage! Despair!</span></div><div class="c" lang="ca"><span class="vers nat">Tortura! Fúria! Ràbia! Desesperació!</span><span class="vers lit">Tortura! Fúria! Ràbia! Desesperació!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">I cannot, cannot bear!</span></div><div class="c" lang="ca"><span class="vers nat">No puc, no puc suportar-ho!</span><span class="vers lit">No puc, no puc suportar!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">ACIS, GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS, GALATEA</span><span class="personatge lit">ACIS, GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Not show&#x27;rs to larks so pleasing,</span></div><div class="c" lang="ca"><span class="vers nat">Ni les pluges tan agradables als alaudes,</span><span class="vers lit">Ni pluges als alaudes tan agradables,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">nor sunshine to the bee,</span></div><div class="c" lang="ca"><span class="vers nat">ni el sol a l&#x27;abella,</span><span class="vers lit">ni sol a l&#x27;abella,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">not sleep to toil so easing,</span></div><div class="c" lang="ca"><span class="vers nat">ni el son tan alleujador de la fatiga,</span><span class="vers lit">ni son a la fatiga tan alleujador,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">as these dear smiles to me.</span></div><div class="c" lang="ca"><span class="vers nat">com aquests somriures estimats a mi.</span><span class="vers lit">com aquests somriures estimats a mi.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">POLIFEMO</span></div><div class="c" lang="ca"><span class="personatge nat">POLIFEM</span><span class="personatge lit">POLIFEM</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Fly, swift, thou massy ruin, fly!</span></div><div class="c" lang="ca"><span class="vers nat">Vola, ràpid, ruïna massissa, vola!</span><span class="vers lit">Vola, ràpid, ruïna massissa, vola!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Die, presumptuous Acis. Die!</span></div><div class="c" lang="ca"><span class="vers nat">Mor, presumptuós Acis. Mor!</span><span class="vers lit">Mor, presumptuós Acis. Mor!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">25 -Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">25 - RECITATIU</span><span class="personatge lit">25 - RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m5"><div class="o" lang="en"><span class="personatge">ACIS</span></div><div class="c" lang="ca"><span class="personatge nat">ACIS</span><span class="personatge lit">ACIS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Help, Galatea! Help, ye parent gods!</span></div><div class="c" lang="ca"><span class="vers nat">Ajuda, Galatea! Ajudeu, déus pares!</span><span class="vers lit">Ajuda, Galatea! Ajudeu, déus pares!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">And take me dying to your deep abodes.</span></div><div class="c" lang="ca"><span class="vers nat">I porteu-me morint a les vostres profundes estances.</span><span class="vers lit">I porteu-me morint a les vostres profundes estances.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">26 -CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">26 - COR</span><span class="personatge lit">26 - COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Mourn, all ye muses! Weep, all ye swains!</span></div><div class="c" lang="ca"><span class="vers nat">Planyeu-vos, totes les muses! Ploreu, tots els pastors!</span><span class="vers lit">Planyeu-vos, totes les muses! Ploreu, tots els pastors!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Tune, tune your reeds to doleful strains!</span></div><div class="c" lang="ca"><span class="vers nat">Ajusteu, ajusteu les vostres canyes a melodies dolentes!</span><span class="vers lit">Ajusteu, ajusteu les vostres canyes a melodies dolentes!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Groans, cries and howlings</span></div><div class="c" lang="ca"><span class="vers nat">Gemecs, crits i udols</span><span class="vers lit">Gemecs, crits i udols</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">fill the neighb&#x27;ring shore.</span></div><div class="c" lang="ca"><span class="vers nat">omplen la riba veïna.</span><span class="vers lit">omplen la riba veïna.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Ah, the gentle Acis is no more!</span></div><div class="c" lang="ca"><span class="vers nat">Ai, el gentil Acis ja no existeix!</span><span class="vers lit">Ai, el gentil Acis és no més!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">27- Air and Chorus</span></div><div class="c" lang="ca"><span class="personatge nat">27- ÀRIA I COR</span><span class="personatge lit">27- ÀRIA I COR</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m6"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Must I my Acis still bemoan,</span></div><div class="c" lang="ca"><span class="vers nat">He de plorar encara el meu Acis,</span><span class="vers lit">He de plorar encara el meu Acis,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">inglorious crush&#x27;d beneath that stone?</span></div><div class="c" lang="ca"><span class="vers nat">aixafat sense glòria sota aquella pedra?</span><span class="vers lit">aixafat sense glòria sota aquella pedra?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease, Galatea, cease to grieve!</span></div><div class="c" lang="ca"><span class="vers nat">Deixa-ho, Galatea, deixa de plorar!</span><span class="vers lit">Deixa-ho, Galatea, deixa de plorar!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Bewail not whom thou canst relieve.</span></div><div class="c" lang="ca"><span class="vers nat">No ploris aquell que pots alleujar.</span><span class="vers lit">No ploris aquell que pots alleujar.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Must the lovely charming youth</span></div><div class="c" lang="ca"><span class="vers nat">Ha de morir el jove encantador i bell</span><span class="vers lit">Ha de morir el jove encantador i bell</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">die for his constancy and truth?</span></div><div class="c" lang="ca"><span class="vers nat">per la seva constància i veritat?</span><span class="vers lit">per la seva constància i veritat?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Cease, Galatea, cease to grieve!</span></div><div class="c" lang="ca"><span class="vers nat">Deixa-ho, Galatea, deixa de plorar!</span><span class="vers lit">Deixa-ho, Galatea, deixa de plorar!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Bewail not whom thou canst relieve;</span></div><div class="c" lang="ca"><span class="vers nat">No ploris aquell que pots alleujar;</span><span class="vers lit">No ploris aquell que pots alleujar;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">call forth thy pow&#x27;r, employ thy art,</span></div><div class="c" lang="ca"><span class="vers nat">invoca el teu poder, fes servir la teva art,</span><span class="vers lit">invoca el teu poder, fes servir la teva art,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">the goddess soon can head thy smart.</span></div><div class="c" lang="ca"><span class="vers nat">la deessa aviat pot alleujar el teu dolor.</span><span class="vers lit">la deessa aviat pot alleujar el teu dolor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Say what comfort can you find?</span></div><div class="c" lang="ca"><span class="vers nat">Digues quina consolació pots trobar?</span><span class="vers lit">Digues quina consolació pots trobar?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">For dark despair o&#x27;erclouds my mind.</span></div><div class="c" lang="ca"><span class="vers nat">Perquè la fosca desesperació entela la meva ment.</span><span class="vers lit">Perquè la fosca desesperació entela la meva ment.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">To kindred gods the youth return,</span></div><div class="c" lang="ca"><span class="vers nat">Retorna el jove als déus parents,</span><span class="vers lit">Retorna el jove als déus parents,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">through verdant plains to roll his urn.</span></div><div class="c" lang="ca"><span class="vers nat">per fer rodar la seva urna per les planes verdes.</span><span class="vers lit">per fer rodar la seva urna per les planes verdes.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">28- Recitative</span></div><div class="c" lang="ca"><span class="personatge nat">28- RECITATIU</span><span class="personatge lit">28- RECITATIU</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">&#x27;Tis done: thus I exert pow&#x27;r divine;</span></div><div class="c" lang="ca"><span class="vers nat">Fet és: així exertixo el poder diví;</span><span class="vers lit">Fet és: així exertixo el poder diví;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">be thou immortal, though thou art not mine!</span></div><div class="c" lang="ca"><span class="vers nat">sigues immortal, encara que no siguis meu!</span><span class="vers lit">sigues immortal, encara que tu no siguis meu!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">29- Air</span></div><div class="c" lang="ca"><span class="personatge nat">29- ÀRIA</span><span class="personatge lit">29- ÀRIA</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m7"><div class="o" lang="en"><span class="personatge">GALATEA</span></div><div class="c" lang="ca"><span class="personatge nat">GALATEA</span><span class="personatge lit">GALATEA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Heart, the seat of soft delight,</span></div><div class="c" lang="ca"><span class="vers nat">Cor, seu del dolç plaer,</span><span class="vers lit">Cor, la seu del dolç plaer,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">be thou now a fountain bright!</span></div><div class="c" lang="ca"><span class="vers nat">sigues ara una font brillant!</span><span class="vers lit">sigues ara una font brillant!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Purple be no more thy blood,</span></div><div class="c" lang="ca"><span class="vers nat">que la teva sang no sigui més porpra,</span><span class="vers lit">porpra no més sigui la teva sang,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">glide thou like a crystal flood,</span></div><div class="c" lang="ca"><span class="vers nat">llisca com un torrent cristal·lí,</span><span class="vers lit">llisca tu com un torrent cristal·lí,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">rock, thy hollow womb disclose!</span></div><div class="c" lang="ca"><span class="vers nat">roca, descobreix el teu ventre buit!</span><span class="vers lit">roca, el teu ventre buit descobreix!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">The bubbling fountain, lo! It flows;</span></div><div class="c" lang="ca"><span class="vers nat">La font que brolla, mira! Flueix;</span><span class="vers lit">La font que brolla, mira! Flueix;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">through the plains he joys to rove,</span></div><div class="c" lang="ca"><span class="vers nat">pels plans gaudeix vagant,</span><span class="vers lit">pels plans ell gaudeix vagant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">murm&#x27;ring still gentle love.</span></div><div class="c" lang="ca"><span class="vers nat">murmurant sempre tendre amor.</span><span class="vers lit">murmurant sempre tendre amor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="en"><span class="personatge">30- CHORUS</span></div><div class="c" lang="ca"><span class="personatge nat">30- COR</span><span class="personatge lit">30- COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Galatea, dry thy tears,</span></div><div class="c" lang="ca"><span class="vers nat">Galatea, eixuga les teves llàgrimes,</span><span class="vers lit">Galatea, eixuga les teves llàgrimes,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Acis now a god appears!</span></div><div class="c" lang="ca"><span class="vers nat">Acis ara apareix com a déu!</span><span class="vers lit">Acis ara un déu apareix!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">See how he rears him from his bed,</span></div><div class="c" lang="ca"><span class="vers nat">Mira com s&#x27;aixeca del seu llit,</span><span class="vers lit">Mira com ell s&#x27;aixeca del seu llit,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">see the wreath that binds his head.</span></div><div class="c" lang="ca"><span class="vers nat">mira la corona que li ceny el cap.</span><span class="vers lit">mira la corona que lliga el seu cap.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Hail! Thou gentle murm&#x27;ring stream,</span></div><div class="c" lang="ca"><span class="vers nat">Salve! Tu, tendre rierol que murmures,</span><span class="vers lit">Salve! Tu, tendre rierol que murmures,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">shepherd&#x27;s pleasure, muses&#x27; theme!</span></div><div class="c" lang="ca"><span class="vers nat">plaer dels pastors, tema de les muses!</span><span class="vers lit">plaer dels pastors, tema de les muses!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">Through the plains still joy to rove,</span></div><div class="c" lang="ca"><span class="vers nat">Pels plans continua gaudeixent vagant,</span><span class="vers lit">Pels plans continua gaudeixent vagant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="en"><span class="vers">murm&#x27;ring still thy gentle love.</span></div><div class="c" lang="ca"><span class="vers nat">murmurant sempre el teu tendre amor.</span><span class="vers lit">murmurant sempre el teu tendre amor.</span></div></div></div>
     </article>
   </div>
 </main>

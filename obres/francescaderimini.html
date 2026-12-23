@@ -15,7 +15,7 @@
   <a class="marca" href="../index.html">Òpera per llegir <span>Llibrets d'òpera en català</span></a>
 </header>
 
-<main class="obra sense-ca">
+<main class="obra">
   <div class="capcalera-obra">
     <p class="compositor">Serguei Rakhmàninov</p>
     <h1>Francheska da Rimini</h1>
@@ -31,14 +31,14 @@
     </aside>
     <article class="llibret" aria-label="Llibret">
       <section class="personatges" aria-labelledby="t-pers"><h2 id="t-pers">Personatges</h2><table><thead><tr><th scope="col">Personatge</th><th scope="col">Qui és</th><th scope="col">Veu</th></tr></thead><tbody><tr><th scope="row">Gianciotto Malatesta</th><td>duc de Rímini</td><td class="veu">baríton</td></tr><tr><th scope="row">Paolo Malatesta</th><td>germà de Gianciotto i amant de Francesca</td><td class="veu">tenor</td></tr><tr><th scope="row">Francesca</th><td>esposa de Gianciotto i amant de Paolo</td><td class="veu">soprano</td></tr><tr><th scope="row">Fantasma de Virgili</th><td>espectre del poeta Virgili</td><td class="veu">baríton</td></tr><tr><th scope="row">Dante Alighieri</th><td>poeta italià</td><td class="veu">tenor</td></tr></tbody></table></section>
-      <p class="avis">Aquesta obra encara no té traducció catalana.</p>
+      
       <div class="barra">
         <div class="controls" role="group" aria-label="Què vols veure">
           <button type="button" data-mode="tots" aria-pressed="true">Tots dos</button>
           <button type="button" data-mode="o" aria-pressed="false">Original</button>
           <button type="button" data-mode="c" aria-pressed="false">Català</button>
         </div>
-        
+        <div class="controls versio" role="group" aria-label="Quina traducció"><button type="button" data-versio="natural" aria-pressed="true">Natural</button><button type="button" data-versio="literal" aria-pressed="false">Literal</button></div>
         <button type="button" class="obre-cerca" aria-label="Cerca dins del llibret" aria-expanded="false" aria-controls="cerca-llibret"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
         <form class="cerca-llibret" id="cerca-llibret" role="search" onsubmit="return false">
           <label class="visualment-amagat" for="cl">Cerca dins del llibret</label>
@@ -48,476 +48,502 @@
           <button type="button" class="seg" aria-label="Resultat següent" disabled>↓</button>
         </form>
       </div>
-      
+      <p class="nota-literal">Versió literal: segueix l&#x27;ordre de paraules de l&#x27;original, encara que el català no soni natural. Els títols, els noms i les acotacions són iguals que a la natural.</p>
       <div class="columnes-cap"><div>Rus</div><div>Català<span class="nom-lit"> literal</span></div></div>
-      <div class="text"><div class="fila f-acte" id="0-prolog"><div class="o" lang="ru-Latn"><span class="acte">PROLOG</span></div><div class="c" lang="ca"></div></div>
+      <div class="text"><div class="fila f-acte" id="0-prolog"><div class="o" lang="ru-Latn"><span class="acte">PROLOG</span></div><div class="c" lang="ca"><span class="acte nat">PRÒLEG</span><span class="acte lit">PRÒLEG</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="ru-Latn"><span class="acotacio">(largo)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"><span class="acotacio">(largo)</span></div><div class="c" lang="ca"><span class="acotacio nat">(largo)</span><span class="acotacio lit">(largo)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Ctsena 1</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Ctsena 1</span></div><div class="c" lang="ca"><span class="personatge nat">ESCENA 1</span><span class="personatge lit">ESCENA 1</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">m-m…</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">m-m…</span></div><div class="c" lang="ca"><span class="vers nat">m-m…</span><span class="vers lit">m-m…</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tepér’ vstupáyem mï slepúyu bézdnu.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers" id="m0"><div class="o" lang="ru-Latn"><span class="vers">Ya búdu vperedí. Idí za mnóy!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"><span class="personatge nat">TENOR VIRGILI</span><span class="personatge lit">TENOR VIRGILI</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tepér’ vstupáyem mï slepúyu bézdnu.</span></div><div class="c" lang="ca"><span class="vers nat">Ara entrem en l&#x27;abisme cec.</span><span class="vers lit">Ara entren en l&#x27;abisme cega.</span></div></div>
+<div class="fila f-vers" id="m0"><div class="o" lang="ru-Latn"><span class="vers">Ya búdu vperedí. Idí za mnóy!</span></div><div class="c" lang="ca"><span class="vers nat">Jo aniré al davant. Vine darrere meu!</span><span class="vers lit">Jo seré al davant. Ves darrere meu!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak ya poydú, kogdá tï sam strashísh’sya?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ti do sikh por mne bït opóroy...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"><span class="personatge nat">DANTE</span><span class="personatge lit">DANTE</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak ya poydú, kogdá tï sam strashísh’sya?</span></div><div class="c" lang="ca"><span class="vers nat">Com hi aniré, si tu mateix tens por?</span><span class="vers lit">Com jo aniré, quan tu mateix tens por?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ti do sikh por mne bït opóroy...</span></div><div class="c" lang="ca"><span class="vers nat">Fins ara has estat el meu suport...</span><span class="vers lit">Tu fins ara per a mi has estat suport...</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">M-m...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">M-m...</span></div><div class="c" lang="ca"><span class="vers nat">M-m...</span><span class="vers lit">M-m...</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Muchén’ya tekh,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kto tam vnizú tomítsya,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">mne sostrádan’ye vïzvali v licé, ne strakh.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Idyóm, ne zamedlyáy putí…</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"><span class="personatge nat">TENOR VIRGILI</span><span class="personatge lit">TENOR VIRGILI</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Muchén’ya tekh,</span></div><div class="c" lang="ca"><span class="vers nat">Els patiments d&#x27;aquells</span><span class="vers lit">Patiments d&#x27;aquells,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kto tam vnizú tomítsya,</span></div><div class="c" lang="ca"><span class="vers nat">que allà a baix es turmenten,</span><span class="vers lit">que allà a baix es turmenten,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">mne sostrádan’ye vïzvali v licé, ne strakh.</span></div><div class="c" lang="ca"><span class="vers nat">m&#x27;han provocat compassió al rostre, no por.</span><span class="vers lit">a mi compassió han provocat al rostre, no por.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Idyóm, ne zamedlyáy putí…</span></div><div class="c" lang="ca"><span class="vers nat">Anem, no retardem el camí…</span><span class="vers lit">Anem, no retarden el camí…</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(Baixen per l&#x27;escalinata)</span><span class="acotacio lit">(Baixen per l&#x27;escalinata)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">M-m...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">M-m...</span></div><div class="c" lang="ca"><span class="vers nat">M-m...</span><span class="vers lit">M-m...</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Stsena 2</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Stsena 2</span></div><div class="c" lang="ca"><span class="personatge nat">ESCENA 2</span><span class="personatge lit">ESCENA 2</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(La foscor es redueix gradualment. Una extensió desèrtica i rocosa s&#x27;obre sobre un horitzó llunyà il·luminat per una llum rogenca. A la dreta hi ha una altura que domina l&#x27;abisme. A lo lluny se sent el so d&#x27;una tempesta i el remolí de les ànimes dels condemnats que s&#x27;estan apropant)</span><span class="acotacio lit">(La foscor es redueix gradualment. Una extensió desèrtica i rocosa s&#x27;obre sobre un horitzó llunyà il·luminat per una llum rogenca. A la dreta hi ha una altura que domina l&#x27;abisme. A lo lluny se sent el so d&#x27;una tempesta i el remolí de les ànimes dels condemnats que s&#x27;estan apropant)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(Sobre les altures que dominen l&#x27;abisme apareixen Dante i l&#x27;ombra de Virgili, aturant-se a la vora)</span><span class="acotacio lit">(Sobre les altures que dominen l&#x27;abisme apareixen Dante i l&#x27;ombra de Virgili, aturant-se a la vora)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Moy sin, tepér’ mï tam,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde svet neméyet.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zdes’ véchnïy vikhr’ v stremlén’ye neustánnom</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vlechót s sobóyu strázhushchiye dúshi,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">j kórchit, i terzáyet ikh, i b’yot...</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"><span class="personatge nat">TENOR VIRGILI</span><span class="personatge lit">TENOR VIRGILI</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Moy sin, tepér’ mï tam,</span></div><div class="c" lang="ca"><span class="vers nat">Fill meu, ara som allà</span><span class="vers lit">Fill meu, ara som allà,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde svet neméyet.</span></div><div class="c" lang="ca"><span class="vers nat">on la llum es cala.</span><span class="vers lit">on la llum es cala.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zdes’ véchnïy vikhr’ v stremlén’ye neustánnom</span></div><div class="c" lang="ca"><span class="vers nat">Aquí un remolí etern, en un gir incessant,</span><span class="vers lit">Aquí un remolí etern en gir incessant</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vlechót s sobóyu strázhushchiye dúshi,</span></div><div class="c" lang="ca"><span class="vers nat">arrossega amb si les ànimes que vigilen,</span><span class="vers lit">arrossega amb si les ànimes que vigilen,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">j kórchit, i terzáyet ikh, i b’yot...</span></div><div class="c" lang="ca"><span class="vers nat">les tortura, les esquinça i les colpeja...</span><span class="vers lit">les tortura, i les esquinça, i les colpeja...</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a…</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a…</span></div><div class="c" lang="ca"><span class="vers nat">A-a…</span><span class="vers lit">A-a…</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">So vsekh storón oni k nemú stremyátsya i,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bez luchá nadyózdï na spasén’ye,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v bezbrézhnoy skórbi stónut i myatútsya.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogó tak chómïy</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vózdukh istyazuyet?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lyudéy, chto podchinyáli</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">rázum strásti lyubví...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto éti dva, chto tak legkí dlya vétra?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, ya khotéi bï s ními govorít...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vo ímya toy lyubví, chto ikh vlechót,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">prosí, oní tvoyú ispólnyat vólyu.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pechál’nïye, izmúchennïye téni!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá vozmózhno vam, priblíz’tes’.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto vi?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stradán’ya véashi vïzïváyut slyózï...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Skazhíte mne,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">poká molchít zloy véter,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">otkúda vï kak syudá nispáli?...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA I PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net bóleye velíkoy skórbi v míre, kak vsominát’</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">o vrémeni schastlívom v neschást’ye...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acte" id="1-kartina-pervaya"><div class="o" lang="ru-Latn"><span class="acte">Kartina Pervaya</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="ru-Latn"><span class="acotacio">(allegro vivace)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Ctsena Iº</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">otvét moy prost.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lanchótto Malatésta,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ne trátya slov, svershít velén’ya Pápï</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vï ne vernyótes’ v Rim yeshchó,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kogdá padút vragí svyatéyshego prestola.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Segódnya v noch’ mï dvínemsya na Fórli.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gotóvit’sya k pokhódu!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smert’ vragám nepogreshímogo vladïki!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smert’! Smert’!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smert’ vragám gibellínam!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Blagoslovíte ímenem vladíki menyá,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">moy mech i vóinstvo moyó.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gotóv’tes’ vistupát’!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pozvát’ moyú suprúgu.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Stsena IIº</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nichtó ne zaglushít revnívïkh dum...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Prizív trubï budíl, bïválo, ogón v kroví.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Voyná, kak pir, vesél’yem dúshu napolnyála...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya vïzïvál na boy ves’ mir!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A nïne… Gde tï, prézhniy pïl?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska! Franchéska, chto tï sdélala so mnoy!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Otéc tvoy, da, otéc vsemú vinóyu!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Proklyátiy Gvído!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">On obmanúl tebyá!… On právdu skrïl!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya Páolo postál, chtobï otkrïto,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">po-rïkarski, nazvát tebyá</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">moyéy zhenóy u altaryá, a on, dityá,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">poddálsya khítrïm ugovóram Gvído</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i skrïl, chto ya – ne Páolo – suprúg tvoy...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I tï povérila!... I tï klyalás’</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pred góspodom bït’ vérnoyu emú...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ne mne!... Zdes’ kóren’ zla...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, yésli bï tï znála, chto ne bráta, menyá,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">menyá suprúgom nazvalá</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pred góspodom – tï, krótkaya,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">na bráta Páolo i ne vzglyanúla b!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lyubví k nemú ne znála bï,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i mne, mne odnomú, ostálas’ bï verná...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tï stráshnikh slov: «Zachém, uvï,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zachém menyá vï obmanúli?» - ne skazála b...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smirénnaya, bït’ mózhet,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tï menyá togdá bui polyubíla... A tepér’?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">omnén’ya net, uvï, tï, lyúbish’ bráta...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I vméste s nim smeyósh’sya nádo mnóyu!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Khrmóy uród, mogú l’ sravnyát’sya s nim?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya mráchen, grub, pred zhénshchinoy robéyu...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A Páolo krasív, vïsók i státen, tak nézhen,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tak lukávo vkrádchiv s ney...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Proklyát’ye!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net, nádo razreshít uzhásnoye somnén’ye i</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kaznít’...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A yésli... yésli éto tól’ko bred bol’nóy dushí?...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I tï ne izmeníla?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Togdá izgnán’ye zaléchit ránu... Da!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Páolo ischéznet navsegdá,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i ya mogú yeshchó bït’ schástliv s ney...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">No kak uznát’?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O bózhe! Kak?... Onéa!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lanchótto, prizoví na pómoshch’ ad,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chtóbï lukáveye rasstávit’ sàti!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Stsena IIIº</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m1"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">moy povelítel’ zval menyá?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Da! zval…</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska, ya segódnya yédu v noch’ v</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pokhód na gibellínov, tï zh odná ostánesh’sya...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">odná...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak mne prikázhet moy vlastelín.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tvoyéy pokórna vóle,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ya v monastïr’</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vrémya udalyús’...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zachém? Okhránoyu tvoyéyu búdet brat Páolo...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Chto zh tï ne otvecháyesh’?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Moy dolg lish’</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ispolnyat’ tvoí velén’ya...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska. O Franchéska!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Neuzhéli mne nikogdá ne slïshat’</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ot tebyá ni slóva láski i privéta? Skazhí,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zachém pri mne tvoy vzor vsegdá tak mráchen?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Sin’yór suprúg moy, ya vsegdá</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bïlá i búdu vam pokórnoyu zhenóy.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya pómnyu dolg i podchinyáyus’ svyáto yemú...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net! Ne podchinén’ya, net!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lyubví tvoyéy khochú ya!... poglyadí,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">na chto pokhózh stal nïne gróznïy Malatésta!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Peredo mnóy vsyo trepetálo prézhde,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">odnim dvizhéniyem rukí ya privodíl v</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">povinovén’ye...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tepér’ zhe, pri tebé, ya róbok, ya bessílen...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, snizoydí, spustís’ s vïsót tvoíkh,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zvezdá moyá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pokín’ éfirnïye selén’ya,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde spit, ne znáya vozhdelén’ya, krasá tvoyá!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Khot’ raz, blestyá luchóm zakáta,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">lyubóvnïm plámenem ob”yáta, padí na grud’!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ognyóm strastéy zemnïkh sogréta,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v sverkán’ye sládostnogo svéta day potonút’!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Proklyát’ye!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tï menyá lyubít’ ne mózhesh’!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Prostíte mne, no lgat’ ya ne uméyu.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ne mózhesh’ lgat’?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nu bog s tobóy!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tebé ya véryu...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Mï prostímsya pósle...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stupáy i pómni...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ya vsegdá lyublyú tebyá i zhdu...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá vernyótsya moy suprúg?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá padút vragí... ne rán’she...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stoy! Net... Net... Stupáy...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá vernús’? Kha, kha, kha!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uznáesh’ skóro!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acte" id="2-kartina-vtoraya"><div class="o" lang="ru-Latn"><span class="acte">Kartina vtoraya</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="ru-Latn"><span class="acotacio">(moderato – allegro vivace)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Ctsena I</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m2"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">«prekrásnaya ginévra, udalív prislúzhnic i</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pazhéy, odná sidéla.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Togdá predstál, blestyá</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vooruzhén’yem, Galégo i, koléno preklonív,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">skazál yey tak:</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">“Dozvól’ slugé krasï tvoyéy</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nebésnoy, koroléva, privést’ geróya. Imenem</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tvoím on sovershíl ryad pódvigov vlíkikh.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">On sïn korolyá Ginevíza, zovút yegó</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">besstráshnïy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nepobedímïy Lanselót, Iz Ozera Prishédshiy.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">On zházhdet past’ k stopám tvoím...”»</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak dúmayesh’,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska, razreshít Ginévra</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">stat’ pred néyu Lanselótu?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O da! ya ne lyubíla bï yeyó</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kogdá b oná yegó ne pozhaléla.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A tï samá, zhestókaya...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Molchí, nevérnïy, tï zabïl,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chto dal mne klyátvu ne pominát’ o tom,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chegó ne sméyu i ne dolzhná ya slúshat’?...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O Franchéska!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">«Kak ránneye predvést’ye útra krásit vostók</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">otténkom nezhnosvétlïkh roz, tak tochno</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shchéki blédnoy korolévï pri ímeni Prishél’ca iz</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ozera vdrug zaigráli sládostnïm rumyáncem.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Yedvá kivnúv golóvkoyu,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ginévra dozvólila priytí</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">geróyu, i Galégo vvyol togó, kto bïl kogdá-to</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yemú vragóm, a nïne,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">boyazlívïy i trépetnïy, ne</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">smel podnyát’ ochéy na korolévu...»</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, kak im bïlo sládostno i zhútko...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Schastlívïye!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Schastlívïye... O da!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">«I vot razdálsya chúdnïy gólos dámï:</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">“Neustrashímïy</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">rïcar’, chto tï khóchesh’?” No prodolzhát’</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bednyázhka ne moglá. Sin Ozera vzglyanúl</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yey pryámo v óchi. Togdá uvídela oná,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chto dál’she ne nádo spráshivat’, chto khóchet</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">on togó zhe, chto i oná: smotrét’ i mlet’ v</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vostórzhennom molchán’ye...»</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, ne glyadí tak</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ne menyá... Chitáy!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Chitát’ li mne o tom, kak on, schastlívïy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pripál k ustám vozlyúblennoy svoyéy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kak, vsyo zabïv, oní otdális’ strásti,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i zálerli v blazhénstve véchnoy láski!?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O Franchéska!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, ne rïdáy, moy Páolo, ne nádo...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pust’ ne danó nam znat’ lobzániy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">puskáy mï zdesh’ razluchenï...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nedólog srok zemnïkh skitániy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">mel’knút, kak mig, zemnïye snï!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ne plach’, cenóy zemnïkh muchéniy</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nas zhdyot s tobóy blazhénstvo tam,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde net tenéy, gde net lishéniy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde u lyubví netlénnïy khram!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tam, v vïsoté,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">za grán’yu míra,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v tvoíkh ob”yátiyakh paryá,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v lazúri svétlogo éfíra</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ya búdu v véchnosti tvoyá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Na chto mne ray s yegó krasóy besstrástnoy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kogdá bushúyet vikhr’ v kroví?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I ya okhváchen vóley vlástnoy</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zemnóy lyubvíl?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, zhárkoye blazhénstvo pocelúya!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Besplótnïkh dúkhov svétlïkh lik,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i ray, i néba krasotú ya otdám za mig...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">za mig odín,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">za mig prikosnovén’ya</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ognyóm goryáshchikh ust k ustám...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsya zhízn’, ves’ mir v odnóm mgnovén’ye,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vsya véchnost’ tam!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uvï! Drugómu otdaná ya!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net! Net! Pred nébom tï moyá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nas bog soyediníl!... Ne mne li tï klyalás</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">s mol’bóy pred sónmon vïshnikh sil</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">svyazát’ vsyu zhízn’ moyéy sud’bóy?...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uydí... Uydí... ostáv’ menyá... ne nádo...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pred nébom tï moyá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nas ozhidáyut múki áda!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">S tobóy tam búdu ya!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O!... Franchéska!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O!... Páolo!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">S tobóyu ad mne lúchshe ráya!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gde tï, tam schást’ye bez koncá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V tvoíkh ob’’yát’yakh zamiráya,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chto mne do ráyskogo vencá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Voz’mí menyá... tvoyá... tvoyá...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gde tï, tam schást’ye bez koncá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">S tobóyu ad mne lúchshe ráya!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Moyá i v schást’ye, i v stradán’yakh…</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vezdé, vsegdá s tobóyu ya!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zamrí, zamrí v moíkh lobzán’yakh/</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Za mig odín, za mig prikosnovén’ya</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ognyóm goryáshchikh ust k ustám...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsya zhízn’, ves’ mir v odnóm mgnovén’ye...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsya véchnost’ tam!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O svétlïy mig!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O svétlïy mig!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O mig blazhénnïy!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O mig blazhénnïy!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zhelánnïy!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Rodnáya!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tvoyá navsegdá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsyo, vsyo otdám!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V tebé blazhénstvo véchnoye!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tvoyá navsegdá!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsyo, vsyo otdám!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V tebé blazhénstvo véchnoye!...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net! Véchnoye proklyát’ye!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ah!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ah!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acte" id="3-epilog"><div class="o" lang="ru-Latn"><span class="acte">EPILOG</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m3"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA I PÁOLO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, v étot den’ mï ból’she ne chitáli!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a…</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net bóleye velíkoy skórbi v míre,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kak vsominát’ o vrémeni</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">schastlívom v neschást’ye...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"></div></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"><span class="personatge nat">TENOR VIRGILI</span><span class="personatge lit">TENOR VIRGILI</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">So vsekh storón oni k nemú stremyátsya i,</span></div><div class="c" lang="ca"><span class="vers nat">Des de tots costats cap a ell s&#x27;hi llancen i,</span><span class="vers lit">Des de tots costats ells cap a ell s&#x27;hi llancen i,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bez luchá nadyózdï na spasén’ye,</span></div><div class="c" lang="ca"><span class="vers nat">sense raig d&#x27;esperança de salvació,</span><span class="vers lit">sense raig d&#x27;esperança de salvació,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v bezbrézhnoy skórbi stónut i myatútsya.</span></div><div class="c" lang="ca"><span class="vers nat">en una pena sense fons gemeguen i es debaten.</span><span class="vers lit">en una pena sense fons gemeguen i es debaten.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"><span class="personatge nat">DANTE</span><span class="personatge lit">DANTE</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogó tak chómïy</span></div><div class="c" lang="ca"><span class="vers nat">A qui així l&#x27;aire</span><span class="vers lit">A qui així l&#x27;aire</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vózdukh istyazuyet?</span></div><div class="c" lang="ca"><span class="vers nat">estira i estira?</span><span class="vers lit">estira i estira?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"><span class="personatge nat">TENOR VIRGILI</span><span class="personatge lit">TENOR VIRGILI</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lyudéy, chto podchinyáli</span></div><div class="c" lang="ca"><span class="vers nat">Els homes que van sotmetre</span><span class="vers lit">Els homes, que van sotmetre</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">rázum strásti lyubví...</span></div><div class="c" lang="ca"><span class="vers nat">la raó a la passió de l&#x27;amor...</span><span class="vers lit">la raó a la passió de l&#x27;amor...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(El remolí s&#x27;apropa apagant les últimes paraules de Virgili. Els espectres passen a una velocitat fulgurant, gemegant i cridant desesperats. Dante, horroritzat, s&#x27;estreny contra la paret rocosa. Virgili li explica les forces que arrosseguen els espectres. A poc a poc el soroll infernal es calma allunyant-se i la multitud dels condemnats es dispersa. Apareixen els espectres de Paolo i Francesca)</span><span class="acotacio lit">(El remolí s&#x27;apropa apagant les últimes paraules de Virgili. Els espectres passen a una velocitat fulgurant, gemegant i cridant desesperats. Dante, horroritzat, s&#x27;estreny contra la paret rocosa. Virgili li explica les forces que arrosseguen els espectres. A poc a poc el soroll infernal es calma allunyant-se i la multitud dels condemnats es dispersa. Apareixen els espectres de Paolo i Francesca)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"><span class="personatge nat">DANTE</span><span class="personatge lit">DANTE</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto éti dva, chto tak legkí dlya vétra?</span></div><div class="c" lang="ca"><span class="vers nat">Qui són aquests dos, tan lleugers per al vent?</span><span class="vers lit">Qui són aquests dos, que tan lleugers per al vent?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, ya khotéi bï s ními govorít...</span></div><div class="c" lang="ca"><span class="vers nat">Oh, hauria volgut parlar amb ells...</span><span class="vers lit">Oh, jo hauria volgut amb ells parlar...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TEN’ VIRGILIYA</span></div><div class="c" lang="ca"><span class="personatge nat">TENOR VIRGILI</span><span class="personatge lit">TENOR VIRGILI</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vo ímya toy lyubví, chto ikh vlechót,</span></div><div class="c" lang="ca"><span class="vers nat">En nom d&#x27;aquell amor que els arrossega,</span><span class="vers lit">En nom d&#x27;aquell amor, que els arrossega,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">prosí, oní tvoyú ispólnyat vólyu.</span></div><div class="c" lang="ca"><span class="vers nat">demana, obeiran la teva voluntat.</span><span class="vers lit">demana, ells la teva obeiran voluntat.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">DANT</span></div><div class="c" lang="ca"><span class="personatge nat">DANTE</span><span class="personatge lit">DANTE</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(als esperits)</span><span class="acotacio lit">(als esperits)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pechál’nïye, izmúchennïye téni!</span></div><div class="c" lang="ca"><span class="vers nat">Ombres tristes, turmentades!</span><span class="vers lit">Tristes, turmentades ombres!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá vozmózhno vam, priblíz’tes’.</span></div><div class="c" lang="ca"><span class="vers nat">Si us és possible, apropeu-vos.</span><span class="vers lit">Quan us és possible, apropeu-vos.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto vi?</span></div><div class="c" lang="ca"><span class="vers nat">Qui sou?</span><span class="vers lit">Qui sou?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stradán’ya véashi vïzïváyut slyózï...</span></div><div class="c" lang="ca"><span class="vers nat">El patiment sempre provoca llàgrimes...</span><span class="vers lit">Patiments sempre provoquen llàgrimes...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Skazhíte mne,</span></div><div class="c" lang="ca"><span class="vers nat">Digueu-me,</span><span class="vers lit">Digueu-me,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">poká molchít zloy véter,</span></div><div class="c" lang="ca"><span class="vers nat">mentre calla el vent malèvol,</span><span class="vers lit">mentre calla el vent malèvol,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">otkúda vï kak syudá nispáli?...</span></div><div class="c" lang="ca"><span class="vers nat">d&#x27;on heu caigut aquí?...</span><span class="vers lit">d&#x27;on vosaltres com aquí heu caigut?...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(Els espectres de Paolo i Francesca volen cap a Dante entre núvols.)</span><span class="acotacio lit">(Els espectres de Paolo i Francesca volen cap a Dante entre núvols.)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA I PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA I PAOLO</span><span class="personatge lit">FRANCESCA I PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net bóleye velíkoy skórbi v míre, kak vsominát’</span></div><div class="c" lang="ca"><span class="vers nat">No hi ha dolor més gran que la gran pena, que recordar</span><span class="vers lit">No hi ha dolor més gran que la gran pena, que recordar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">o vrémeni schastlívom v neschást’ye...</span></div><div class="c" lang="ca"><span class="vers nat">el temps feliç en la desgràcia...</span><span class="vers lit">el temps feliç en la desgràcia...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acte" id="1-kartina-pervaya"><div class="o" lang="ru-Latn"><span class="acte">Kartina Pervaya</span></div><div class="c" lang="ca"><span class="acte nat">Quadre Primer</span><span class="acte lit">Quadre Primer</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"><span class="acotacio">(allegro vivace)</span></div><div class="c" lang="ca"><span class="acotacio nat">(allegro vivace)</span><span class="acotacio lit">(allegro vivace)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Ctsena Iº</span></div><div class="c" lang="ca"><span class="personatge nat">ESCENA I</span><span class="personatge lit">ESCENA I</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">otvét moy prost.</span></div><div class="c" lang="ca"><span class="vers nat">La meva resposta és senzilla.</span><span class="vers lit">La resposta meva és senzilla.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lanchótto Malatésta,</span></div><div class="c" lang="ca"><span class="vers nat">Lançotto Malatesta,</span><span class="vers lit">Lançotto Malatesta,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ne trátya slov, svershít velén’ya Pápï</span></div><div class="c" lang="ca"><span class="vers nat">sense perdre paraules, complirà les ordres del Papa</span><span class="vers lit">sense perdre paraules, complirà les ordres del Papa</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vï ne vernyótes’ v Rim yeshchó,</span></div><div class="c" lang="ca"><span class="vers nat">No tornareu a Roma encara,</span><span class="vers lit">Vosaltres no tornareu a Roma encara,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kogdá padút vragí svyatéyshego prestola.</span></div><div class="c" lang="ca"><span class="vers nat">quan hagin caigut els enemics de la Santa Seu.</span><span class="vers lit">quan hagin caigut enemics de la Santa Seu.</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(al seu seguici)</span><span class="acotacio lit">(al seu seguici)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Segódnya v noch’ mï dvínemsya na Fórli.</span></div><div class="c" lang="ca"><span class="vers nat">Avui a la nit ens posarem en marxa cap a Forlì.</span><span class="vers lit">Avui a la nit ens posarem en marxa cap a Forlì.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gotóvit’sya k pokhódu!</span></div><div class="c" lang="ca"><span class="vers nat">Preparau-vos per a la campanya!</span><span class="vers lit">Preparau-vos per a la campanya!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smert’ vragám nepogreshímogo vladïki!</span></div><div class="c" lang="ca"><span class="vers nat">Mort als enemics del sobirà infal·lible!</span><span class="vers lit">Mort als enemics del sobirà infal·lible!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smert’! Smert’!</span></div><div class="c" lang="ca"><span class="vers nat">Mort! Mort!</span><span class="vers lit">Mort! Mort!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smert’ vragám gibellínam!</span></div><div class="c" lang="ca"><span class="vers nat">Mort als enemics gibel·lins!</span><span class="vers lit">Mort als enemics gibel·lins!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(al cardenal)</span><span class="acotacio lit">(al cardenal)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Blagoslovíte ímenem vladíki menyá,</span></div><div class="c" lang="ca"><span class="vers nat">Beneïu-me en nom del sobirà,</span><span class="vers lit">Beneïu-me en nom del sobirà,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">moy mech i vóinstvo moyó.</span></div><div class="c" lang="ca"><span class="vers nat">la meva espasa i el meu exèrcit.</span><span class="vers lit">la meva espasa i el meu exèrcit.</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(S&#x27;agenolla, el Cardenal el beneeix i s&#x27;allunya lentament amb el seu seguici. Gianciotto es dirigeix als seus homes)</span><span class="acotacio lit">(S&#x27;agenolla, el Cardenal el beneeix i s&#x27;allunya lentament amb el seu seguici. Gianciotto es dirigeix als seus homes)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gotóv’tes’ vistupát’!</span></div><div class="c" lang="ca"><span class="vers nat">Preparau-vos per sortir!</span><span class="vers lit">Preparau-vos per sortir!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(Els soldats s&#x27;allunyen. Es dirigeix a un criat)</span><span class="acotacio lit">(Els soldats s&#x27;allunyen. Es dirigeix a un criat)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pozvát’ moyú suprúgu.</span></div><div class="c" lang="ca"><span class="vers nat">Crideu la meva esposa.</span><span class="vers lit">Crideu la meva esposa.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Stsena IIº</span></div><div class="c" lang="ca"><span class="personatge nat">ESCENA II</span><span class="personatge lit">ESCENA II</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nichtó ne zaglushít revnívïkh dum...</span></div><div class="c" lang="ca"><span class="vers nat">Res no ofega els pensaments gelosos...</span><span class="vers lit">Res no ofega els envejosos pensaments...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Prizív trubï budíl, bïválo, ogón v kroví.</span></div><div class="c" lang="ca"><span class="vers nat">El so de les trompetes despertava, abans, el foc a la sang.</span><span class="vers lit">El so de les trompetes despertava, abans, foc a la sang.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Voyná, kak pir, vesél’yem dúshu napolnyála...</span></div><div class="c" lang="ca"><span class="vers nat">La guerra, com un banquet, omplia l’ànima d’alegria...</span><span class="vers lit">La guerra, com un banquet, amb alegria l’ànima omplia...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya vïzïvál na boy ves’ mir!</span></div><div class="c" lang="ca"><span class="vers nat">He desafiat a combat tot el món!</span><span class="vers lit">He cridat a combat tot el món!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A nïne… Gde tï, prézhniy pïl?</span></div><div class="c" lang="ca"><span class="vers nat">I ara... On ets, antiga passió?</span><span class="vers lit">I ara... On ets, antiga passió?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska! Franchéska, chto tï sdélala so mnoy!</span></div><div class="c" lang="ca"><span class="vers nat">Francesca! Francesca, què m’has fet!</span><span class="vers lit">Francesca! Francesca, què has fet amb mi!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Otéc tvoy, da, otéc vsemú vinóyu!</span></div><div class="c" lang="ca"><span class="vers nat">El teu pare, sí, el teu pare és el culpable de tot!</span><span class="vers lit">El teu pare, sí, el teu pare de tot culpable!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Proklyátiy Gvído!</span></div><div class="c" lang="ca"><span class="vers nat">Maleït Guido!</span><span class="vers lit">Maleït Guido!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">On obmanúl tebyá!… On právdu skrïl!</span></div><div class="c" lang="ca"><span class="vers nat">T’ha enganyat!... Ha amagat la veritat!</span><span class="vers lit">T’ha enganyat!... La veritat ha amagat!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya Páolo postál, chtobï otkrïto,</span></div><div class="c" lang="ca"><span class="vers nat">Jo vaig enviar Paolo perquè, obertament,</span><span class="vers lit">Jo Paolo vaig enviar, perquè obertament,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">po-rïkarski, nazvát tebyá</span></div><div class="c" lang="ca"><span class="vers nat">com a ric, et digués</span><span class="vers lit">com a ric, et digués</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">moyéy zhenóy u altaryá, a on, dityá,</span></div><div class="c" lang="ca"><span class="vers nat">la meva esposa davant l’altar, però ell, criatura,</span><span class="vers lit">la meva esposa davant l’altar, i ell, criatura,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">poddálsya khítrïm ugovóram Gvído</span></div><div class="c" lang="ca"><span class="vers nat">es va sotmetre a les astutes paraules de Guido</span><span class="vers lit">es va sotmetre a les astutes paraules de Guido</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i skrïl, chto ya – ne Páolo – suprúg tvoy...</span></div><div class="c" lang="ca"><span class="vers nat">i va amagar que jo –no Paolo– sóc el teu marit...</span><span class="vers lit">i va amagar que jo –no Paolo– marit teu...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I tï povérila!... I tï klyalás’</span></div><div class="c" lang="ca"><span class="vers nat">I tu vas creure!... I vas jurar</span><span class="vers lit">I tu vas creure!... I vas jurar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pred góspodom bït’ vérnoyu emú...</span></div><div class="c" lang="ca"><span class="vers nat">davant del Senyor ser-li fidel...</span><span class="vers lit">davant del Senyor ser-li fidel...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ne mne!... Zdes’ kóren’ zla...</span></div><div class="c" lang="ca"><span class="vers nat">No a mi!... Aquí és l’arrel del mal...</span><span class="vers lit">No a mi!... Aquí l’arrel del mal...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, yésli bï tï znála, chto ne bráta, menyá,</span></div><div class="c" lang="ca"><span class="vers nat">Oh, si sabessis que no al germà, a mi,</span><span class="vers lit">Oh, si sabessis que no al germà, a mi,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">menyá suprúgom nazvalá</span></div><div class="c" lang="ca"><span class="vers nat">a mi com a marit has dit</span><span class="vers lit">a mi com a marit has dit</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pred góspodom – tï, krótkaya,</span></div><div class="c" lang="ca"><span class="vers nat">davant del Senyor – tu, pobra,</span><span class="vers lit">davant del Senyor – tu, pobra,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">na bráta Páolo i ne vzglyanúla b!</span></div><div class="c" lang="ca"><span class="vers nat">al germà Paolo ni tan sols hauries mirat!</span><span class="vers lit">al germà Paolo ni tan sols hauries mirat!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lyubví k nemú ne znála bï,</span></div><div class="c" lang="ca"><span class="vers nat">No hauries conegut l’amor per ell,</span><span class="vers lit">No hauries conegut l’amor per ell,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i mne, mne odnomú, ostálas’ bï verná...</span></div><div class="c" lang="ca"><span class="vers nat">i a mi, només a mi, hauries estat fidel...</span><span class="vers lit">i a mi, només a mi, hauries estat fidel...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tï stráshnikh slov: «Zachém, uvï,</span></div><div class="c" lang="ca"><span class="vers nat">Les terribles paraules: «Per què, ai las,</span><span class="vers lit">Les terribles paraules: «Per què, ai las,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zachém menyá vï obmanúli?» - ne skazála b...</span></div><div class="c" lang="ca"><span class="vers nat">per què m’heu enganyat?» – no les hauries dit...</span><span class="vers lit">per què m’heu enganyat?» – no les hauries dit...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Smirénnaya, bït’ mózhet,</span></div><div class="c" lang="ca"><span class="vers nat">Humil, potser,</span><span class="vers lit">Humil, potser,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tï menyá togdá bui polyubíla... A tepér’?</span></div><div class="c" lang="ca"><span class="vers nat">aleshores m’hauries estimat... I ara?</span><span class="vers lit">aleshores m’hauries estimat... I ara?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">omnén’ya net, uvï, tï, lyúbish’ bráta...</span></div><div class="c" lang="ca"><span class="vers nat">No hi ha oblit, ai las, estimes el germà...</span><span class="vers lit">No hi ha oblit, ai las, estimes el germà...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I vméste s nim smeyósh’sya nádo mnóyu!</span></div><div class="c" lang="ca"><span class="vers nat">I amb ell rius de mi!</span><span class="vers lit">I amb ell rius de mi!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Khrmóy uród, mogú l’ sravnyát’sya s nim?</span></div><div class="c" lang="ca"><span class="vers nat">Monstre, puc comparar-me amb ell?</span><span class="vers lit">Monstre, puc comparar-me amb ell?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya mráchen, grub, pred zhénshchinoy robéyu...</span></div><div class="c" lang="ca"><span class="vers nat">Sóc trist, rude, davant les dones sóc tímid...</span><span class="vers lit">Jo trist, rude, davant la dona tímid...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A Páolo krasív, vïsók i státen, tak nézhen,</span></div><div class="c" lang="ca"><span class="vers nat">I en Paolo és bell, alt i ben plantat, tan delicat,</span><span class="vers lit">I Paolo bell, alt i ben plantat, tan delicat,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tak lukávo vkrádchiv s ney...</span></div><div class="c" lang="ca"><span class="vers nat">tan astut s&#x27;insinua amb ella...</span><span class="vers lit">tan astut s&#x27;insinua amb ella...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Proklyát’ye!</span></div><div class="c" lang="ca"><span class="vers nat">Maleïció!</span><span class="vers lit">Maleïció!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net, nádo razreshít uzhásnoye somnén’ye i</span></div><div class="c" lang="ca"><span class="vers nat">No, cal resoldre el terrible dubte i</span><span class="vers lit">No, cal resoldre terrible dubte i</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kaznít’...</span></div><div class="c" lang="ca"><span class="vers nat">castigar...</span><span class="vers lit">castigar...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A yésli... yésli éto tól’ko bred bol’nóy dushí?...</span></div><div class="c" lang="ca"><span class="vers nat">I si... si això només és el deliri d&#x27;una ànima malalta?...</span><span class="vers lit">I si... si això només deliri d&#x27;una ànima malalta?...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I tï ne izmeníla?</span></div><div class="c" lang="ca"><span class="vers nat">I tu no m&#x27;has estat infidel?</span><span class="vers lit">I tu no infidel?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Togdá izgnán’ye zaléchit ránu... Da!</span></div><div class="c" lang="ca"><span class="vers nat">Llavors l&#x27;exili curarà la ferida... Sí!</span><span class="vers lit">Llavors l&#x27;exili curarà la ferida... Sí!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Páolo ischéznet navsegdá,</span></div><div class="c" lang="ca"><span class="vers nat">En Paolo desapareixerà per sempre,</span><span class="vers lit">Paolo desapareixerà per sempre,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i ya mogú yeshchó bït’ schástliv s ney...</span></div><div class="c" lang="ca"><span class="vers nat">i encara puc ser feliç amb ella...</span><span class="vers lit">i jo encara puc ser feliç amb ella...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">No kak uznát’?</span></div><div class="c" lang="ca"><span class="vers nat">Però com saber-ho?</span><span class="vers lit">Però com saber?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O bózhe! Kak?... Onéa!...</span></div><div class="c" lang="ca"><span class="vers nat">Oh Déu! Com?... Onéa!...</span><span class="vers lit">Oh Déu! Com?... Onéa!...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lanchótto, prizoví na pómoshch’ ad,</span></div><div class="c" lang="ca"><span class="vers nat">Lançotto, crida en ajut el diable,</span><span class="vers lit">Lançotto, crida en ajut el diable,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chtóbï lukáveye rasstávit’ sàti!...</span></div><div class="c" lang="ca"><span class="vers nat">per tal de desfermar les astutes xarxes!...</span><span class="vers lit">per tal de desfermar astutes xarxes!...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Stsena IIIº</span></div><div class="c" lang="ca"><span class="personatge nat">ESCENA III</span><span class="personatge lit">ESCENA III</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m1"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(entrant)</span><span class="acotacio lit">(entrant)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">moy povelítel’ zval menyá?</span></div><div class="c" lang="ca"><span class="vers nat">El meu senyor m&#x27;ha cridat?</span><span class="vers lit">El meu senyor m&#x27;ha cridat?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Da! zval…</span></div><div class="c" lang="ca"><span class="vers nat">Sí! m&#x27;ha cridat...</span><span class="vers lit">Sí! m&#x27;ha cridat...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska, ya segódnya yédu v noch’ v</span></div><div class="c" lang="ca"><span class="vers nat">Francesca, avui marxo a la nit a</span><span class="vers lit">Francesca, jo avui marxo a la nit a</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pokhód na gibellínov, tï zh odná ostánesh’sya...</span></div><div class="c" lang="ca"><span class="vers nat">campanya contra els gibel·lins, tu, però, quedaràs sola...</span><span class="vers lit">campanya contra els gibel·lins, tu però sola quedaràs...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">odná...</span></div><div class="c" lang="ca"><span class="vers nat">sola...</span><span class="vers lit">sola...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak mne prikázhet moy vlastelín.</span></div><div class="c" lang="ca"><span class="vers nat">Com m&#x27;ho mani el meu senyor.</span><span class="vers lit">Com m&#x27;ho mani el meu senyor.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tvoyéy pokórna vóle,</span></div><div class="c" lang="ca"><span class="vers nat">A la teva voluntat sotmesa,</span><span class="vers lit">A la teva voluntat sotmesa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ya v monastïr’</span></div><div class="c" lang="ca"><span class="vers nat">al monestir</span><span class="vers lit">al monestir</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vrémya udalyús’...</span></div><div class="c" lang="ca"><span class="vers nat">m&#x27;allunyaré un temps...</span><span class="vers lit">m&#x27;allunyaré un temps...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zachém? Okhránoyu tvoyéyu búdet brat Páolo...</span></div><div class="c" lang="ca"><span class="vers nat">Per què? El teu guardià serà el teu germà Paolo...</span><span class="vers lit">Per què? El teu guardià serà el germà Paolo...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(la mira atentament)</span><span class="acotacio lit">(la mira atentament)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Chto zh tï ne otvecháyesh’?</span></div><div class="c" lang="ca"><span class="vers nat">Per què no respons?</span><span class="vers lit">Per què tu no respons?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Moy dolg lish’</span></div><div class="c" lang="ca"><span class="vers nat">El meu deure és només</span><span class="vers lit">El meu deure només</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ispolnyat’ tvoí velén’ya...</span></div><div class="c" lang="ca"><span class="vers nat">complir les teves ordres...</span><span class="vers lit">complir les teves ordres...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska. O Franchéska!</span></div><div class="c" lang="ca"><span class="vers nat">Francesca. Oh Francesca!</span><span class="vers lit">Francesca. Oh Francesca!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Neuzhéli mne nikogdá ne slïshat’</span></div><div class="c" lang="ca"><span class="vers nat">No podré mai escoltar-me</span><span class="vers lit">No podré mai a mi escoltar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ot tebyá ni slóva láski i privéta? Skazhí,</span></div><div class="c" lang="ca"><span class="vers nat">Cap paraula de tendresa ni de cortesia de part teva? Digues,</span><span class="vers lit">De tu ni una paraula de tendresa i cortesia? Digues,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zachém pri mne tvoy vzor vsegdá tak mráchen?</span></div><div class="c" lang="ca"><span class="vers nat">per què en la meva presència el teu esguard és sempre tan tenebrós?</span><span class="vers lit">per què en la meva presència el teu esguard sempre tan tenebrós?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Sin’yór suprúg moy, ya vsegdá</span></div><div class="c" lang="ca"><span class="vers nat">Senyor marit meu, jo sempre</span><span class="vers lit">Senyor marit meu, jo sempre</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bïlá i búdu vam pokórnoyu zhenóy.</span></div><div class="c" lang="ca"><span class="vers nat">he estat i seré la vostra esposa obedient.</span><span class="vers lit">he estat i seré a vosaltres esposa obedient.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya pómnyu dolg i podchinyáyus’ svyáto yemú...</span></div><div class="c" lang="ca"><span class="vers nat">Recordo el deure i m&#x27;hi sotmeto sagradament...</span><span class="vers lit">Jo recordo el deure i m&#x27;hi sotmeto sagradament...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net! Ne podchinén’ya, net!</span></div><div class="c" lang="ca"><span class="vers nat">No! No és sotmissió, no!</span><span class="vers lit">No! No sotmissió, no!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Lyubví tvoyéy khochú ya!... poglyadí,</span></div><div class="c" lang="ca"><span class="vers nat">Vull el teu amor!... Mira,</span><span class="vers lit">El teu amor vull jo!... Mira,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">na chto pokhózh stal nïne gróznïy Malatésta!</span></div><div class="c" lang="ca"><span class="vers nat">en què s&#x27;ha convertit avui el temible Malatesta!</span><span class="vers lit">en què semblant s&#x27;ha fet avui el temible Malatesta!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Peredo mnóy vsyo trepetálo prézhde,</span></div><div class="c" lang="ca"><span class="vers nat">Davant meu tot tremolava abans,</span><span class="vers lit">Davant meu tot tremolava abans,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">odnim dvizhéniyem rukí ya privodíl v</span></div><div class="c" lang="ca"><span class="vers nat">amb un sol moviment de mà jo posava en</span><span class="vers lit">amb un moviment de mà jo posava en</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">povinovén’ye...</span></div><div class="c" lang="ca"><span class="vers nat">obeïment...</span><span class="vers lit">obeïment...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tepér’ zhe, pri tebé, ya róbok, ya bessílen...</span></div><div class="c" lang="ca"><span class="vers nat">Ara, en canvi, al teu costat, sóc tímid, sóc impotent...</span><span class="vers lit">Ara però, amb tu, sóc tímid, sóc impotent...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, snizoydí, spustís’ s vïsót tvoíkh,</span></div><div class="c" lang="ca"><span class="vers nat">Oh, baixa, descendeix de les teves altures,</span><span class="vers lit">Oh, baixa, descendeix de les teves altures,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zvezdá moyá!</span></div><div class="c" lang="ca"><span class="vers nat">estrella meva!</span><span class="vers lit">estrella meva!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pokín’ éfirnïye selén’ya,</span></div><div class="c" lang="ca"><span class="vers nat">Deixa les regions etèries,</span><span class="vers lit">Deixa les etèries regions,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde spit, ne znáya vozhdelén’ya, krasá tvoyá!...</span></div><div class="c" lang="ca"><span class="vers nat">on la teva bellesa dorm, sense conèixer el desig!...</span><span class="vers lit">on dorm, no coneixent el desig, la bellesa teva!...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Khot’ raz, blestyá luchóm zakáta,</span></div><div class="c" lang="ca"><span class="vers nat">Encara que sigui una vegada, brillant amb el raig de la posta,</span><span class="vers lit">Encara que una vegada, brillant amb raig de la posta,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">lyubóvnïm plámenem ob”yáta, padí na grud’!</span></div><div class="c" lang="ca"><span class="vers nat">abraçada amb flama amorosa, cau sobre el pit!</span><span class="vers lit">abraçada amb flama amorosa, cau sobre el pit!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ognyóm strastéy zemnïkh sogréta,</span></div><div class="c" lang="ca"><span class="vers nat">Escalfada amb el foc de les passions terrenals,</span><span class="vers lit">Amb foc de passions terrenals escalfada,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v sverkán’ye sládostnogo svéta day potonút’!</span></div><div class="c" lang="ca"><span class="vers nat">deixa&#x27;m ofegar-me en l&#x27;esclat de la dolçor de la llum!</span><span class="vers lit">en l&#x27;esclat de dolçor de la llum deixa&#x27;m ofegar-me!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Proklyát’ye!</span></div><div class="c" lang="ca"><span class="vers nat">Maledicció!</span><span class="vers lit">Maledicció!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tï menyá lyubít’ ne mózhesh’!</span></div><div class="c" lang="ca"><span class="vers nat">No em pots estimar!</span><span class="vers lit">Tu a mi estimar no pots!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Prostíte mne, no lgat’ ya ne uméyu.</span></div><div class="c" lang="ca"><span class="vers nat">Perdoneu-me, però no sé mentir.</span><span class="vers lit">Perdoneu-me, però mentir no sé.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ne mózhesh’ lgat’?</span></div><div class="c" lang="ca"><span class="vers nat">No pots mentir?</span><span class="vers lit">No pots mentir?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nu bog s tobóy!</span></div><div class="c" lang="ca"><span class="vers nat">Bé, Déu sigui amb tu!</span><span class="vers lit">Bé, Déu amb tu!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tebé ya véryu...</span></div><div class="c" lang="ca"><span class="vers nat">Et crec...</span><span class="vers lit">A tu crec...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Mï prostímsya pósle...</span></div><div class="c" lang="ca"><span class="vers nat">Ens acomiadarem després...</span><span class="vers lit">Ens acomiadarem després...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stupáy i pómni...</span></div><div class="c" lang="ca"><span class="vers nat">Vés-te&#x27;n i recorda...</span><span class="vers lit">Vés-te&#x27;n i recorda...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ya vsegdá lyublyú tebyá i zhdu...</span></div><div class="c" lang="ca"><span class="vers nat">que sempre t&#x27;estimo i t&#x27;espero...</span><span class="vers lit">jo sempre t&#x27;estimo i t&#x27;espero...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá vernyótsya moy suprúg?</span></div><div class="c" lang="ca"><span class="vers nat">Quan tornarà el meu marit?</span><span class="vers lit">Quan tornarà el meu marit?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(mirant Francesca amb insistència)</span><span class="acotacio lit">(mirant Francesca amb insistència)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá padút vragí... ne rán’she...</span></div><div class="c" lang="ca"><span class="vers nat">Quan caiguin els enemics... no abans...</span><span class="vers lit">Quan caiguin enemics... no abans...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stoy! Net... Net... Stupáy...</span></div><div class="c" lang="ca"><span class="vers nat">Atura&#x27;t! No... No... Vés-te&#x27;n...</span><span class="vers lit">Atura&#x27;t! No... No... Vés-te&#x27;n...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kogdá vernús’? Kha, kha, kha!...</span></div><div class="c" lang="ca"><span class="vers nat">Quan tornaré? Ha, ha, ha!...</span><span class="vers lit">Quan tornaré? Ha, ha, ha!...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uznáesh’ skóro!</span></div><div class="c" lang="ca"><span class="vers nat">Ho sabràs aviat!</span><span class="vers lit">Sabràs aviat!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acte" id="2-kartina-vtoraya"><div class="o" lang="ru-Latn"><span class="acte">Kartina vtoraya</span></div><div class="c" lang="ca"><span class="acte nat">Quadre II</span><span class="acte lit">Quadre II</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"><span class="acotacio">(moderato – allegro vivace)</span></div><div class="c" lang="ca"><span class="acotacio nat">(moderato – allegro vivace)</span><span class="acotacio lit">(moderato – allegro vivace)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">Ctsena I</span></div><div class="c" lang="ca"><span class="personatge nat">ESCENA I</span><span class="personatge lit">ESCENA I</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m2"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">«prekrásnaya ginévra, udalív prislúzhnic i</span></div><div class="c" lang="ca"><span class="vers nat">«La bella Ginévra, havent acomiadat les serventes,</span><span class="vers lit">«Bella Ginévra, havent acomiadat serventes</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pazhéy, odná sidéla.</span></div><div class="c" lang="ca"><span class="vers nat">restava sola.</span><span class="vers lit">restava, sola.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Togdá predstál, blestyá</span></div><div class="c" lang="ca"><span class="vers nat">Llavors es presentà, resplendent</span><span class="vers lit">Llavors es presentà, resplendent</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vooruzhén’yem, Galégo i, koléno preklonív,</span></div><div class="c" lang="ca"><span class="vers nat">amb les armes, Galahad i, agenollant-se,</span><span class="vers lit">amb armament, Galahad i, genoll doblegant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">skazál yey tak:</span></div><div class="c" lang="ca"><span class="vers nat">li digué així:</span><span class="vers lit">digué a ella així:</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">“Dozvól’ slugé krasï tvoyéy</span></div><div class="c" lang="ca"><span class="vers nat">«Permet que el teu esclau</span><span class="vers lit">«Permet esclau bellesa teva</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nebésnoy, koroléva, privést’ geróya. Imenem</span></div><div class="c" lang="ca"><span class="vers nat">celestial, reina, guiï l&#x27;heroi. En nom teu</span><span class="vers lit">celestial, reina, guiï heroi. Amb nom</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tvoím on sovershíl ryad pódvigov vlíkikh.</span></div><div class="c" lang="ca"><span class="vers nat">ha portat a terme una sèrie de grans gestes.</span><span class="vers lit">teva ell ha complit sèrie gestes grans.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">On sïn korolyá Ginevíza, zovút yegó</span></div><div class="c" lang="ca"><span class="vers nat">És fill del rei Ginés, el diuen</span><span class="vers lit">Ell fill rei Ginés, anomenen ell</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">besstráshnïy,</span></div><div class="c" lang="ca"><span class="vers nat">el temerari,</span><span class="vers lit">infern,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nepobedímïy Lanselót, Iz Ozera Prishédshiy.</span></div><div class="c" lang="ca"><span class="vers nat">invencible Lancelot, el del Llac.</span><span class="vers lit">invencible Lancelot, del Llac Vingut.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">On zházhdet past’ k stopám tvoím...”»</span></div><div class="c" lang="ca"><span class="vers nat">Desitja besar els teus peus...»»</span><span class="vers lit">Ell desitja petó als peus teus...»»</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak dúmayesh’,</span></div><div class="c" lang="ca"><span class="vers nat">Què en penses,</span><span class="vers lit">Com penses,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Franchéska, razreshít Ginévra</span></div><div class="c" lang="ca"><span class="vers nat">Francesca, que Ginévra permeti</span><span class="vers lit">Francesca, permetre Ginévra</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">stat’ pred néyu Lanselótu?</span></div><div class="c" lang="ca"><span class="vers nat">que Lancelot es presenti davant seu?</span><span class="vers lit">ser davant ella Lancelot?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O da! ya ne lyubíla bï yeyó</span></div><div class="c" lang="ca"><span class="vers nat">Oh sí! No l&#x27;hauria estimada</span><span class="vers lit">Oh sí! jo no hauria estimat ella</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kogdá b oná yegó ne pozhaléla.</span></div><div class="c" lang="ca"><span class="vers nat">si ella no hagués tingut pietat d&#x27;ell.</span><span class="vers lit">si ella ell no hagués compadit.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A tï samá, zhestókaya...</span></div><div class="c" lang="ca"><span class="vers nat">I tu mateixa, cruel...</span><span class="vers lit">I tu mateixa, cruel...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Molchí, nevérnïy, tï zabïl,</span></div><div class="c" lang="ca"><span class="vers nat">Calla, infidel, has oblidat</span><span class="vers lit">Calla, infidel, tu has oblidat,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chto dal mne klyátvu ne pominát’ o tom,</span></div><div class="c" lang="ca"><span class="vers nat">que em vas jurar no recordar-me d&#x27;això,</span><span class="vers lit">que vas donar a mi jurament no recordar d&#x27;això,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chegó ne sméyu i ne dolzhná ya slúshat’?...</span></div><div class="c" lang="ca"><span class="vers nat">que no puc ni he de sentir?...</span><span class="vers lit">què no puc i no he de jo sentir?...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O Franchéska!</span></div><div class="c" lang="ca"><span class="vers nat">Oh Francesca!</span><span class="vers lit">Oh Francesca!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(Francesca li fa senyals perquè calli, ell reprèn la lectura)</span><span class="acotacio lit">(Francesca li fa senyals perquè calli, ell reprèn la lectura)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">«Kak ránneye predvést’ye útra krásit vostók</span></div><div class="c" lang="ca"><span class="vers nat">«Com la fresca aurora tenyeix l&#x27;est amb</span><span class="vers lit">«Com fresca aurora tenyeix est amb</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">otténkom nezhnosvétlïkh roz, tak tochno</span></div><div class="c" lang="ca"><span class="vers nat">el matís de les roses de llum tendra, així mateix</span><span class="vers lit">matís de roses de llum tendra, així mateix</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shchéki blédnoy korolévï pri ímeni Prishél’ca iz</span></div><div class="c" lang="ca"><span class="vers nat">les galtes pàl·lides de la reina, en sentir el nom de l&#x27;Arribat, van</span><span class="vers lit">les galtes pàl·lides de la reina, en el nom de l&#x27;Arribat van</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ozera vdrug zaigráli sládostnïm rumyáncem.</span></div><div class="c" lang="ca"><span class="vers nat">de l&#x27;Estany, de sobte, il·luminar-se amb un rubor dolç.</span><span class="vers lit">de l&#x27;Estany, de sobte, van jugar amb un rubor dolç.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Yedvá kivnúv golóvkoyu,</span></div><div class="c" lang="ca"><span class="vers nat">Amb prou feines havent mogut el cap,</span><span class="vers lit">Amb prou feines havent assentit amb el cap,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ginévra dozvólila priytí</span></div><div class="c" lang="ca"><span class="vers nat">Ginebra va permetre que s&#x27;acostés</span><span class="vers lit">Ginebra va permetre que s&#x27;acostés</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">geróyu, i Galégo vvyol togó, kto bïl kogdá-to</span></div><div class="c" lang="ca"><span class="vers nat">l&#x27;heroi, i Galeot va portar qui abans</span><span class="vers lit">l&#x27;heroi, i Galeot va portar qui era abans</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yemú vragóm, a nïne,</span></div><div class="c" lang="ca"><span class="vers nat">era el seu enemic, i ara,</span><span class="vers lit">era el seu enemic, i ara,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">boyazlívïy i trépetnïy, ne</span></div><div class="c" lang="ca"><span class="vers nat">tímid i tremolós, no</span><span class="vers lit">tímid i tremolós, no</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">smel podnyát’ ochéy na korolévu...»</span></div><div class="c" lang="ca"><span class="vers nat">s&#x27;atrevia a aixecar els ulls cap a la reina...»</span><span class="vers lit">s&#x27;atrevia a aixecar els ulls cap a la reina...»</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, kak im bïlo sládostno i zhútko...</span></div><div class="c" lang="ca"><span class="vers nat">Oh, com els era dolç i terrible...</span><span class="vers lit">Oh, com els era dolç i terrible...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Schastlívïye!...</span></div><div class="c" lang="ca"><span class="vers nat">Feliços!...</span><span class="vers lit">Feliços!...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Schastlívïye... O da!</span></div><div class="c" lang="ca"><span class="vers nat">Feliços... Oh, sí!</span><span class="vers lit">Feliços... Oh, sí!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(continuant la lectura)</span><span class="acotacio lit">(continuant la lectura)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">«I vot razdálsya chúdnïy gólos dámï:</span></div><div class="c" lang="ca"><span class="vers nat">«I llavors va ressonar la veu meravellosa de la dama:</span><span class="vers lit">«I llavors va ressonar la veu meravellosa de la dama:</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">“Neustrashímïy</span></div><div class="c" lang="ca"><span class="vers nat">«Intrèpid</span><span class="vers lit">«Intrèpid</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">rïcar’, chto tï khóchesh’?” No prodolzhát’</span></div><div class="c" lang="ca"><span class="vers nat">cavaller, què vols?» Però la pobra</span><span class="vers lit">cavaller, què vols?» Però la pobra</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bednyázhka ne moglá. Sin Ozera vzglyanúl</span></div><div class="c" lang="ca"><span class="vers nat">no va poder continuar. L&#x27;Home de l&#x27;Estany va mirar</span><span class="vers lit">no va poder continuar. L&#x27;Home de l&#x27;Estany va mirar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yey pryámo v óchi. Togdá uvídela oná,</span></div><div class="c" lang="ca"><span class="vers nat">directament als seus ulls. Llavors ella va veure</span><span class="vers lit">directament als seus ulls. Llavors ella va veure</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chto dál’she ne nádo spráshivat’, chto khóchet</span></div><div class="c" lang="ca"><span class="vers nat">que no calia preguntar més, que ell volia</span><span class="vers lit">que no calia preguntar més, que ell volia</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">on togó zhe, chto i oná: smotrét’ i mlet’ v</span></div><div class="c" lang="ca"><span class="vers nat">el mateix que ella: mirar i desferrar-se en</span><span class="vers lit">el mateix que ella: mirar i desferrar-se en</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vostórzhennom molchán’ye...»</span></div><div class="c" lang="ca"><span class="vers nat">un silenci extàtic...»</span><span class="vers lit">un silenci extàtic...»</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, ne glyadí tak</span></div><div class="c" lang="ca"><span class="vers nat">Oh, no miris així</span><span class="vers lit">Oh, no miris així</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ne menyá... Chitáy!</span></div><div class="c" lang="ca"><span class="vers nat">no em miris... Llegeix!</span><span class="vers lit">no em miris... Llegeix!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(llançant el llibre)</span><span class="acotacio lit">(llançant el llibre)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Chitát’ li mne o tom, kak on, schastlívïy,</span></div><div class="c" lang="ca"><span class="vers nat">He de llegir sobre com ell, feliç,</span><span class="vers lit">He de llegir sobre com ell, feliç,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pripál k ustám vozlyúblennoy svoyéy,</span></div><div class="c" lang="ca"><span class="vers nat">va aplicar els llavis als dels de la seva estimada,</span><span class="vers lit">va aplicar als llavis dels de la seva estimada,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kak, vsyo zabïv, oní otdális’ strásti,</span></div><div class="c" lang="ca"><span class="vers nat">com, oblidant-ho tot, es van entregar a la passió,</span><span class="vers lit">com, oblidant-ho tot, es van entregar a la passió,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i zálerli v blazhénstve véchnoy láski!?</span></div><div class="c" lang="ca"><span class="vers nat">i van embriagar-se en la benaurança d&#x27;una carícia eterna!?</span><span class="vers lit">i van embriagar-se en la benaurança d&#x27;una carícia eterna!?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O Franchéska!</span></div><div class="c" lang="ca"><span class="vers nat">Oh, Francesca!</span><span class="vers lit">Oh, Francesca!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(cau de genolls davant seu i esclata en plor)</span><span class="acotacio lit">(cau de genolls davant seu i esclata en plor)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, ne rïdáy, moy Páolo, ne nádo...</span></div><div class="c" lang="ca"><span class="vers nat">Oh, no ploris, el meu Paolo, no cal...</span><span class="vers lit">Oh, no ploris, el meu Paolo, no cal...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pust’ ne danó nam znat’ lobzániy,</span></div><div class="c" lang="ca"><span class="vers nat">Que no ens sigui donat conèixer els petons,</span><span class="vers lit">Que no ens sigui donat conèixer els petons,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">puskáy mï zdesh’ razluchenï...</span></div><div class="c" lang="ca"><span class="vers nat">que aquí ens separin...</span><span class="vers lit">que aquí ens separin...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nedólog srok zemnïkh skitániy,</span></div><div class="c" lang="ca"><span class="vers nat">Breu és el termini de les nostres peregrinacions terrenals,</span><span class="vers lit">Breu és el termini de les peregrinacions terrenals,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">mel’knút, kak mig, zemnïye snï!</span></div><div class="c" lang="ca"><span class="vers nat">passaran com un instant els somnis terrenals!</span><span class="vers lit">passaran, com un instant, els somnis terrenals!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ne plach’, cenóy zemnïkh muchéniy</span></div><div class="c" lang="ca"><span class="vers nat">No ploris, pel preu dels patiments terrenals</span><span class="vers lit">No ploris, pel preu dels patiments terrenals</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nas zhdyot s tobóy blazhénstvo tam,</span></div><div class="c" lang="ca"><span class="vers nat">ens espera amb tu la beatitud allà,</span><span class="vers lit">ens espera amb tu la beatitud allà,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde net tenéy, gde net lishéniy,</span></div><div class="c" lang="ca"><span class="vers nat">on no hi ha ombres, on no hi ha privacions,</span><span class="vers lit">on no hi ha ombres, on no hi ha privacions,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">gde u lyubví netlénnïy khram!</span></div><div class="c" lang="ca"><span class="vers nat">on l&#x27;amor té un temple incorruptible!</span><span class="vers lit">on de l&#x27;amor el temple és incorruptible!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tam, v vïsoté,</span></div><div class="c" lang="ca"><span class="vers nat">Allà, en l&#x27;altura,</span><span class="vers lit">Allà, en l&#x27;altura,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">za grán’yu míra,</span></div><div class="c" lang="ca"><span class="vers nat">més enllà del món,</span><span class="vers lit">més enllà del món,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v tvoíkh ob”yátiyakh paryá,</span></div><div class="c" lang="ca"><span class="vers nat">volant entre els teus braços,</span><span class="vers lit">volant entre els teus braços,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v lazúri svétlogo éfíra</span></div><div class="c" lang="ca"><span class="vers nat">en el blau de la llum de l&#x27;èter</span><span class="vers lit">en el blau de la llum de l&#x27;èter</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ya búdu v véchnosti tvoyá!</span></div><div class="c" lang="ca"><span class="vers nat">seré teva per a l&#x27;eternitat!</span><span class="vers lit">seré a l&#x27;eternitat teva!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Na chto mne ray s yegó krasóy besstrástnoy,</span></div><div class="c" lang="ca"><span class="vers nat">Què m&#x27;importa el cel amb la seva bellesa impassible,</span><span class="vers lit">Per a què m&#x27;és el cel amb la seva bellesa impassible,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kogdá bushúyet vikhr’ v kroví?</span></div><div class="c" lang="ca"><span class="vers nat">quan la tempesta es desferma en la sang?</span><span class="vers lit">quan es desferma el vòrtex en la sang?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">I ya okhváchen vóley vlástnoy</span></div><div class="c" lang="ca"><span class="vers nat">I estic posseïda per la voluntat poderosa</span><span class="vers lit">I jo estic posseïda per la voluntat poderosa</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zemnóy lyubvíl?</span></div><div class="c" lang="ca"><span class="vers nat">de l&#x27;amor terrenal?</span><span class="vers lit">de l&#x27;amor terrenal?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, zhárkoye blazhénstvo pocelúya!...</span></div><div class="c" lang="ca"><span class="vers nat">Oh, ardor de la beatitud del bes!...</span><span class="vers lit">Oh, ardor de la beatitud del bes!...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Besplótnïkh dúkhov svétlïkh lik,</span></div><div class="c" lang="ca"><span class="vers nat">El rostre lluminós dels esperits incorpòris,</span><span class="vers lit">Dels esperits incorpòris el rostre lluminós,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i ray, i néba krasotú ya otdám za mig...</span></div><div class="c" lang="ca"><span class="vers nat">i el cel, i la bellesa dels cels, els dono per un instant...</span><span class="vers lit">i el cel, i dels cels la bellesa jo dono per un instant...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">za mig odín,</span></div><div class="c" lang="ca"><span class="vers nat">per un sol instant,</span><span class="vers lit">per un sol instant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">za mig prikosnovén’ya</span></div><div class="c" lang="ca"><span class="vers nat">per un instant de contacte</span><span class="vers lit">per un instant de contacte</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ognyóm goryáshchikh ust k ustám...</span></div><div class="c" lang="ca"><span class="vers nat">de llavis ardents amb llavis...</span><span class="vers lit">de llavis ardents amb llavis...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsya zhízn’, ves’ mir v odnóm mgnovén’ye,</span></div><div class="c" lang="ca"><span class="vers nat">Tota la vida, tot el món en un sol instant,</span><span class="vers lit">Tota la vida, tot el món en un sol instant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vsya véchnost’ tam!</span></div><div class="c" lang="ca"><span class="vers nat">tota l&#x27;eternitat hi és!</span><span class="vers lit">tota l&#x27;eternitat allà!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(intenta abraçar Francesca, però ella l&#x27;eludeix)</span><span class="acotacio lit">(intenta abraçar Francesca, però ella l&#x27;eludeix)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uvï! Drugómu otdaná ya!</span></div><div class="c" lang="ca"><span class="vers nat">Ai! Sóc donada a un altre!</span><span class="vers lit">Ai! A un altre donada sóc!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net! Net! Pred nébom tï moyá!</span></div><div class="c" lang="ca"><span class="vers nat">No! No! Davant del cel ets meva!</span><span class="vers lit">No! No! Davant del cel tu ets meva!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nas bog soyediníl!... Ne mne li tï klyalás</span></div><div class="c" lang="ca"><span class="vers nat">Déu ens ha unit!... No és a mi que vas jurar</span><span class="vers lit">Déu ens ha unit!... No és a mi que tu vas jurar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">s mol’bóy pred sónmon vïshnikh sil</span></div><div class="c" lang="ca"><span class="vers nat">amb suplica davant del conjunt de forces superiors</span><span class="vers lit">amb suplica davant del conjunt de forces superiors</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">svyazát’ vsyu zhízn’ moyéy sud’bóy?...</span></div><div class="c" lang="ca"><span class="vers nat">lligar tota la vida al meu destí?...</span><span class="vers lit">lligar tota la vida amb el meu destí?...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uydí... Uydí... ostáv’ menyá... ne nádo...</span></div><div class="c" lang="ca"><span class="vers nat">Vés-te&#x27;n... Vés-te&#x27;n... deixa&#x27;m... no cal...</span><span class="vers lit">Vés-te&#x27;n... Vés-te&#x27;n... deixa&#x27;m... no cal...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Pred nébom tï moyá!</span></div><div class="c" lang="ca"><span class="vers nat">Davant del cel ets meva!</span><span class="vers lit">Davant del cel tu ets meva!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nas ozhidáyut múki áda!...</span></div><div class="c" lang="ca"><span class="vers nat">Ens esperen els turments de l&#x27;infern!...</span><span class="vers lit">Ens esperen els turments de l&#x27;infern!...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">S tobóy tam búdu ya!...</span></div><div class="c" lang="ca"><span class="vers nat">Amb tu hi seré jo!...</span><span class="vers lit">Amb tu allà seré jo!...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(abraça Francesca, que s&#x27;abandona a ell)</span><span class="acotacio lit">(abraça Francesca, que s&#x27;abandona a ell)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O!... Franchéska!</span></div><div class="c" lang="ca"><span class="vers nat">Oh!... Francesca!</span><span class="vers lit">Oh!... Francesca!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O!... Páolo!...</span></div><div class="c" lang="ca"><span class="vers nat">Oh!... Paolo!...</span><span class="vers lit">Oh!... Paolo!...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(es miren, enlleernats, en silenci)</span><span class="acotacio lit">(es miren, enlleernats, en silenci)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">S tobóyu ad mne lúchshe ráya!</span></div><div class="c" lang="ca"><span class="vers nat">Amb tu l&#x27;infern m&#x27;és millor que el paradís!</span><span class="vers lit">Amb tu l&#x27;infern a mi millor que el paradís!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gde tï, tam schást’ye bez koncá!</span></div><div class="c" lang="ca"><span class="vers nat">On tu ets, la felicitat sense fi!</span><span class="vers lit">On tu, allà felicitat sense fi!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V tvoíkh ob’’yát’yakh zamiráya,</span></div><div class="c" lang="ca"><span class="vers nat">Morint en els teus braços,</span><span class="vers lit">En els teus braços morint,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chto mne do ráyskogo vencá!</span></div><div class="c" lang="ca"><span class="vers nat">què m&#x27;importa la corona celestial!</span><span class="vers lit">què a mi fins a la corona celestial!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Voz’mí menyá... tvoyá... tvoyá...</span></div><div class="c" lang="ca"><span class="vers nat">Pren-me... teva... teva...</span><span class="vers lit">Pren-me... teva... teva...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Gde tï, tam schást’ye bez koncá!</span></div><div class="c" lang="ca"><span class="vers nat">On tu ets, la felicitat sense fi!</span><span class="vers lit">On tu, allà felicitat sense fi!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">S tobóyu ad mne lúchshe ráya!</span></div><div class="c" lang="ca"><span class="vers nat">Amb tu l&#x27;infern m&#x27;és millor que el paradís!</span><span class="vers lit">Amb tu l&#x27;infern a mi millor que el paradís!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Moyá i v schást’ye, i v stradán’yakh…</span></div><div class="c" lang="ca"><span class="vers nat">Meva en la felicitat i en el patiment…</span><span class="vers lit">Meva i en la felicitat, i en el patiment…</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vezdé, vsegdá s tobóyu ya!</span></div><div class="c" lang="ca"><span class="vers nat">pertot, sempre amb tu sóc jo!</span><span class="vers lit">pertot, sempre amb tu jo!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zamrí, zamrí v moíkh lobzán’yakh/</span></div><div class="c" lang="ca"><span class="vers nat">Mor, mor en els meus petons/</span><span class="vers lit">Mor, mor en els meus petons/</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA, PAOLO</span><span class="personatge lit">FRANCESCA, PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Za mig odín, za mig prikosnovén’ya</span></div><div class="c" lang="ca"><span class="vers nat">per un instant, per un instant de contacte</span><span class="vers lit">per un instant, per un instant de contacte</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ognyóm goryáshchikh ust k ustám...</span></div><div class="c" lang="ca"><span class="vers nat">de llavis ardents amb llavis...</span><span class="vers lit">amb llavis ardents a llavis...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsya zhízn’, ves’ mir v odnóm mgnovén’ye...</span></div><div class="c" lang="ca"><span class="vers nat">Tota la vida, tot el món en un sol instant...</span><span class="vers lit">Tota la vida, tot el món en un sol instant...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsya véchnost’ tam!...</span></div><div class="c" lang="ca"><span class="vers nat">Tota l&#x27;eternitat hi és!...</span><span class="vers lit">Tota l&#x27;eternitat allà!...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O svétlïy mig!</span></div><div class="c" lang="ca"><span class="vers nat">Oh, instant lluminós!</span><span class="vers lit">Oh, instant lluminós!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O svétlïy mig!</span></div><div class="c" lang="ca"><span class="vers nat">Oh, instant lluminós!</span><span class="vers lit">Oh, instant lluminós!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O mig blazhénnïy!</span></div><div class="c" lang="ca"><span class="vers nat">Oh, instant beatífic!</span><span class="vers lit">Oh, instant beatífic!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O mig blazhénnïy!</span></div><div class="c" lang="ca"><span class="vers nat">Oh, instant beatífic!</span><span class="vers lit">Oh, instant beatífic!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zhelánnïy!...</span></div><div class="c" lang="ca"><span class="vers nat">Desitjat!...</span><span class="vers lit">Desitjat!...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Rodnáya!...</span></div><div class="c" lang="ca"><span class="vers nat">Estimada!...</span><span class="vers lit">Estimada!...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tvoyá navsegdá!</span></div><div class="c" lang="ca"><span class="vers nat">Teva per sempre!</span><span class="vers lit">Teva per sempre!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsyo, vsyo otdám!</span></div><div class="c" lang="ca"><span class="vers nat">Tot, tot ho donaré!</span><span class="vers lit">Tot, tot donaré!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA, PAOLO</span><span class="personatge lit">FRANCESCA, PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V tebé blazhénstvo véchnoye!...</span></div><div class="c" lang="ca"><span class="vers nat">En tu hi ha la felicitat eterna!...</span><span class="vers lit">En tu felicitat eterna!...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA</span><span class="personatge lit">FRANCESCA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tvoyá navsegdá!</span></div><div class="c" lang="ca"><span class="vers nat">Teva per sempre!</span><span class="vers lit">Teva per sempre!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">PAOLO</span><span class="personatge lit">PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vsyo, vsyo otdám!</span></div><div class="c" lang="ca"><span class="vers nat">Tot, tot ho donaré!</span><span class="vers lit">Tot, tot donaré!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA, PAOLO</span><span class="personatge lit">FRANCESCA, PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V tebé blazhénstvo véchnoye!...</span></div><div class="c" lang="ca"><span class="vers nat">En tu hi ha la felicitat eterna!...</span><span class="vers lit">En tu felicitat eterna!...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(S&#x27;uneixen en un bes. Els núvols comencen a cobrir el cel. Gianciotto apareix al fons, darrere dels dos amants)</span><span class="acotacio lit">(S&#x27;uneixen en un bes. Els núvols comencen a cobrir el cel. Gianciotto apareix al fons, darrere dels dos amants)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">LANCHÓTTO</span></div><div class="c" lang="ca"><span class="personatge nat">LANCIOTTO</span><span class="personatge lit">LANCIOTTO</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(brandant un punyal)</span><span class="acotacio lit">(brandant un punyal)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net! Véchnoye proklyát’ye!</span></div><div class="c" lang="ca"><span class="vers nat">No! Maleïció eterna!</span><span class="vers lit">No! Eterna maledicció!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA, PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA, PAOLO</span><span class="personatge lit">FRANCESCA, PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ah!</span></div><div class="c" lang="ca"><span class="vers nat">Ah!</span><span class="vers lit">Ah!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(fora d&#x27;escena)</span><span class="acotacio lit">(fora d&#x27;escena)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ah!</span></div><div class="c" lang="ca"><span class="vers nat">Ah!</span><span class="vers lit">Ah!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acte" id="3-epilog"><div class="o" lang="ru-Latn"><span class="acte">EPILOG</span></div><div class="c" lang="ca"><span class="acte nat">EPÍLEG</span><span class="acte lit">EPÍLEG</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(Mateixa escena de la segona part del pròleg. Dante i l&#x27;ombra de Virgili)</span><span class="acotacio lit">(Mateixa escena de la segona part del pròleg. Dante i l&#x27;ombra de Virgili)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(El remolí dels condemnats s&#x27;allunya. Els esperits de Paolo i Francesca apareixen)</span><span class="acotacio lit">(El remolí dels condemnats s&#x27;allunya. Els esperits de Paolo i Francesca apareixen)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m3"><div class="o" lang="ru-Latn"><span class="personatge">FRANCHÉSKA I PÁOLO</span></div><div class="c" lang="ca"><span class="personatge nat">FRANCESCA I PAOLO</span><span class="personatge lit">FRANCESCA I PAOLO</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O, v étot den’ mï ból’she ne chitáli!</span></div><div class="c" lang="ca"><span class="vers nat">Oh, aquest dia ja no el llegíem més!</span><span class="vers lit">Oh, aquest dia ja més no llegíem!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(Es desvaneixen. Dante estén les mans cap a ells, després cau inconscient, com mort)</span><span class="acotacio lit">(Es desvaneixen. Dante estén les mans cap a ells, després cau inconscient, com mort)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a…</span></div><div class="c" lang="ca"><span class="vers nat">A-a…</span><span class="vers lit">A-a…</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Net bóleye velíkoy skórbi v míre,</span></div><div class="c" lang="ca"><span class="vers nat">No hi ha al món dolor més gran</span><span class="vers lit">No més gran dolor al món,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kak vsominát’ o vrémeni</span></div><div class="c" lang="ca"><span class="vers nat">que recordar el temps</span><span class="vers lit">com recordar el temps</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">schastlívom v neschást’ye...</span></div><div class="c" lang="ca"><span class="vers nat">feliç en la desgràcia...</span><span class="vers lit">feliç en la desgràcia...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">A-a...</span></div><div class="c" lang="ca"><span class="vers nat">A-a...</span><span class="vers lit">A-a...</span></div></div></div>
     </article>
   </div>
 </main>

@@ -15,7 +15,7 @@
   <a class="marca" href="../index.html">Òpera per llegir <span>Llibrets d'òpera en català</span></a>
 </header>
 
-<main class="obra sense-ca">
+<main class="obra">
   <div class="capcalera-obra">
     <p class="compositor">Paul Hindemith</p>
     <h1>Mörder, Hoffnung der Frauen <span class="t-ca">Assassí, esperança de les dones</span></h1>
@@ -26,19 +26,19 @@
     <aside class="lateral">
       <dl class="dades"><dt>Compositor</dt><dd>Paul Hindemith <span class="anys">(1895–1963)</span></dd><dt>Llibret</dt><dd>Oskar Kokoschka <span class="anys">(1886–1980)</span></dd><dt>Idioma</dt><dd>alemany</dd><dt>Estrena</dt><dd>1921, Staatstheater Stuttgart</dd></dl>
       <nav class="moments" aria-label="Moments destacats"><h2>Moments destacats</h2><ol><li><a href="#m0"><span class="mt">Wir waren das flammende Rad</span><span class="mm">cor</span></a></li><li><a href="#m1"><span class="mt">Mit meinem Atem</span><span class="mm">escena</span></a></li><li><a href="#m2"><span class="mt">Was sprach der Schatten?</span><span class="mm">escena</span></a></li><li><a href="#m3"><span class="mt">Wer ist der bleiche Mann?</span><span class="mm">escena</span></a></li></ol></nav>
-      <nav class="index-obra" aria-label="Actes i escenes"><h2>Actes i escenes</h2><ol></ol></nav>
+      <nav class="index-obra" aria-label="Actes i escenes"><h2>Actes i escenes</h2><ol><li class="n-escena"><a href="#0-primera-doncella">PRIMERA DONZELLA</a></li><li class="n-escena"><a href="#1-segunda-doncella">SEGONA DONZELLA</a></li><li class="n-escena"><a href="#2-tercera-doncella">TERCERA DONZELLA</a></li><li class="n-acte"><a href="#3-single-akt">ACTE ÚNIC</a></li></ol></nav>
       <p class="boto-contacte"><a href="../contacte.html?obra=M%C3%B6rder%2C%20Hoffnung%20der%20Frauen%20%28Assass%C3%AD%2C%20esperan%C3%A7a%20de%20les%20dones%29">Comunica una errada o un suggeriment</a></p>
     </aside>
     <article class="llibret" aria-label="Llibret">
       <section class="personatges" aria-labelledby="t-pers"><h2 id="t-pers">Personatges</h2><table><thead><tr><th scope="col">Personatge</th><th scope="col">Qui és</th><th scope="col">Veu</th></tr></thead><tbody><tr><th scope="row">L&#x27;Home</th><td>guerrer, cap dels guerrers</td><td class="veu">baríton</td></tr><tr><th scope="row">La Dona</th><td>dona que s&#x27;enfronta a l&#x27;Home</td><td class="veu">soprano</td></tr></tbody></table><p class="ambientacio">L&#x27;acció passa durant una nit, en un lloc indeterminat, a l&#x27;«antiguitat».</p></section>
-      <p class="avis">Aquesta obra encara no té traducció catalana.</p>
+      
       <div class="barra">
         <div class="controls" role="group" aria-label="Què vols veure">
           <button type="button" data-mode="tots" aria-pressed="true">Tots dos</button>
           <button type="button" data-mode="o" aria-pressed="false">Original</button>
           <button type="button" data-mode="c" aria-pressed="false">Català</button>
         </div>
-        
+        <div class="controls versio" role="group" aria-label="Quina traducció"><button type="button" data-versio="natural" aria-pressed="true">Natural</button><button type="button" data-versio="literal" aria-pressed="false">Literal</button></div>
         <button type="button" class="obre-cerca" aria-label="Cerca dins del llibret" aria-expanded="false" aria-controls="cerca-llibret"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
         <form class="cerca-llibret" id="cerca-llibret" role="search" onsubmit="return false">
           <label class="visualment-amagat" for="cl">Cerca dins del llibret</label>
@@ -48,349 +48,367 @@
           <button type="button" class="seg" aria-label="Resultat següent" disabled>↓</button>
         </form>
       </div>
-      
+      <p class="nota-literal">Versió literal: segueix l&#x27;ordre de paraules de l&#x27;original, encara que el català no soni natural. Els títols, els noms i les acotacions són iguals que a la natural.</p>
       <div class="columnes-cap"><div>Alemany</div><div>Català<span class="nom-lit"> literal</span></div></div>
-      <div class="text"><div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">EL HOMBRE</span></div><div class="c" lang="ca"></div></div>
+      <div class="text"><div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">EL HOMBRE</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;HOMEN</span><span class="personatge lit">L&#x27;HOMEN</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">LA MUJER</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">LA MUJER</span></div><div class="c" lang="ca"><span class="personatge nat">LA DONA</span><span class="personatge lit">LA DONA</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-escena" id="0-primera-doncella"><div class="o" lang="de"><span class="escena">PRIMERA DONCELLA</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-escena" id="0-primera-doncella"><div class="o" lang="de"><span class="escena">PRIMERA DONCELLA</span></div><div class="c" lang="ca"><span class="escena nat">PRIMERA DONZELLA</span><span class="escena lit">PRIMERA DONZELLA</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-escena" id="1-segunda-doncella"><div class="o" lang="de"><span class="escena">SEGUNDA DONCELLA</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-escena" id="1-segunda-doncella"><div class="o" lang="de"><span class="escena">SEGUNDA DONCELLA</span></div><div class="c" lang="ca"><span class="escena nat">SEGONA DONZELLA</span><span class="escena lit">SEGONA DONZELLA</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-escena" id="2-tercera-doncella"><div class="o" lang="de"><span class="escena">TERCERA DONCELLA</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-escena" id="2-tercera-doncella"><div class="o" lang="de"><span class="escena">TERCERA DONCELLA</span></div><div class="c" lang="ca"><span class="escena nat">TERCERA DONZELLA</span><span class="escena lit">TERCERA DONZELLA</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">PRIMER GUERRERO</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">PRIMER GUERRERO</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMER GUERRER</span><span class="personatge lit">PRIMER GUERRER</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">SEGUNDO GUERRERO</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">SEGUNDO GUERRERO</span></div><div class="c" lang="ca"><span class="personatge nat">SEGON GUERRER</span><span class="personatge lit">SEGON GUERRER</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">TERCER GUERRERO</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acte" id="3-single-akt"><div class="o" lang="de"><span class="acte">SINGLE AKT</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">TERCER GUERRERO</span></div><div class="c" lang="ca"><span class="personatge nat">TERCER GUERRER</span><span class="personatge lit">TERCER GUERRER</span></div></div>
+<div class="fila f-acte" id="3-single-akt"><div class="o" lang="de"><span class="acte">SINGLE AKT</span></div><div class="c" lang="ca"><span class="acte nat">ACTE ÚNIC</span><span class="acte lit">ACTE ÚNIC</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Die Handlung spielt im Altertum. Nachthimmel. Turm mit großer gitterner Eisentür. Fackellicht. Boden zum Turm ansteigend)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Die Handlung spielt im Altertum. Nachthimmel. Turm mit großer gitterner Eisentür. Fackellicht. Boden zum Turm ansteigend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;acció té lloc a l&#x27;antiguitat. Cel nocturn. Torre amb una gran porta de ferro amb reixes. Llum de torxes. Terra que puja cap a la torre)</span><span class="acotacio lit">(L&#x27;acció té lloc a l&#x27;antiguitat. Cel nocturn. Torre amb una gran porta de ferro amb reixes. Llum de torxes. Terra que puja cap a la torre)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann weißes Gesicht, blaugepanzert, Stirntuch, das eine Wunde bedeckt,mit der Schar der Krieger, wilde Köpfe, graue und rote Kopftücher, weiße, schwarze und braune Kleider, Zeichen auf den Kleidern, nackte Beine, hohe Fackelstangen, Schellen, Getöse. Die kriechen herauf mit vorgestreckten Stangen und Lichtern, versuchen müde und unwillig den fortstürmenden Abenteurer zurückzuhalten, reißen sein Pferd nieder. Er geht vor. Sie lösen den Kreis um ihn, während sie mit langsamer Steigerung aufschreien)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann weißes Gesicht, blaugepanzert, Stirntuch, das eine Wunde bedeckt,mit der Schar der Krieger, wilde Köpfe, graue und rote Kopftücher, weiße, schwarze und braune Kleider, Zeichen auf den Kleidern, nackte Beine, hohe Fackelstangen, Schellen, Getöse. Die kriechen herauf mit vorgestreckten Stangen und Lichtern, versuchen müde und unwillig den fortstürmenden Abenteurer zurückzuhalten, reißen sein Pferd nieder. Er geht vor. Sie lösen den Kreis um ihn, während sie mit langsamer Steigerung aufschreien)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;home, cara blanca, armadura blava, mocador al front que cobreix una ferida, amb la tropa de guerrers, caps salvatges, mocadors de cap grisos i vermells, robes blanques, negres i marrons, signes a les robes, cames nues, altes piques de torxa, cascavells, soroll. S&#x27;arrosseguen amunt amb piques i llums estirades, intenten cansats i a contracor aturar l&#x27;aventurer que s&#x27;afanya, derroquen el seu cavall. Ell avança. Ells desfan el cercle al seu voltant, mentre criden amb una intensitat creixent)</span><span class="acotacio lit">(L&#x27;home, cara blanca, armadura blava, mocador al front que cobreix una ferida, amb la tropa de guerrers, caps salvatges, mocadors de cap grisos i vermells, robes blanques, negres i marrons, signes a les robes, cames nues, altes piques de torxa, cascavells, soroll. S&#x27;arrosseguen amunt amb piques i llums estirades, intenten cansats i a contracor aturar l&#x27;aventurer que s&#x27;afanya, derroquen el seu cavall. Ell avança. Ells desfan el cercle al seu voltant, mentre criden amb una intensitat creixent)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m0"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir waren das flammende Rad um ihn.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir waren das flammende Rad um dich,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bestürmer verschlossener Festungen!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge" id="m0"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">GUERRERS</span><span class="personatge lit">GUERRERS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir waren das flammende Rad um ihn.</span></div><div class="c" lang="ca"><span class="vers nat">Érem la roda flamejant al seu voltant.</span><span class="vers lit">Érem la roda flamejant al voltant d&#x27;ell.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir waren das flammende Rad um dich,</span></div><div class="c" lang="ca"><span class="vers nat">Érem la roda flamejant al teu voltant,</span><span class="vers lit">Érem la roda flamejant al voltant de tu,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bestürmer verschlossener Festungen!</span></div><div class="c" lang="ca"><span class="vers nat">Assaltant de fortaleses tancades!</span><span class="vers lit">Assaltant de fortaleses tancades!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Gehen zögernd wieder als Kette nach; er, mit dem Fackelträger vor sich, geht voran)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Gehen zögernd wieder als Kette nach; er, mit dem Fackelträger vor sich, geht voran)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Tornen a caminar dubtosos com una cadena darrere; ell, amb el portador de torxa davant, avança)</span><span class="acotacio lit">(Tornen a caminar dubtosos com una cadena darrere; ell, amb el portador de torxa davant, avança)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Führ’ uns, Blasser!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">GUERRERS</span><span class="personatge lit">GUERRERS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Führ’ uns, Blasser!</span></div><div class="c" lang="ca"><span class="vers nat">Condueix-nos, pàl·lid!</span><span class="vers lit">Condueix-nos, pàl·lid!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Während sie sein Pferd niederreißen wollen, steigen Mädchen mit der Führerin die rechts liegende Stiege herab, die aus der Burgmauer führt)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Während sie sein Pferd niederreißen wollen, steigen Mädchen mit der Führerin die rechts liegende Stiege herab, die aus der Burgmauer führt)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Mentre intenten derrocar el seu cavall, unes noies amb la guia baixen per l&#x27;escala que hi ha a la dreta, que surt de la muralla del castell)</span><span class="acotacio lit">(Mentre intenten derrocar el seu cavall, unes noies amb la guia baixen per l&#x27;escala que hi ha a la dreta, que surt de la muralla del castell)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m1"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(rote Kleider, offene gelbe Haare, groß. Laut)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mit meinem Atem erflackert die blonde</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Scheibe der Sonne.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mein Auge sammelt der Männer Frohlocken.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ihre stammelnde Lust kriecht</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wie eine Bestie um mich.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge" id="m1"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(rote Kleider, offene gelbe Haare, groß. Laut)</span></div><div class="c" lang="ca"><span class="acotacio nat">(robes vermelles, cabells grocs oberts, altes. En veu alta)</span><span class="acotacio lit">(robes vermelles, cabells grocs oberts, altes. En veu alta)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mit meinem Atem erflackert die blonde</span></div><div class="c" lang="ca"><span class="vers nat">Amb el meu alè s&#x27;apaga la daurada</span><span class="vers lit">Amb el meu alè s&#x27;apaga la daurada</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Scheibe der Sonne.</span></div><div class="c" lang="ca"><span class="vers nat">disc del sol.</span><span class="vers lit">disc del sol.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mein Auge sammelt der Männer Frohlocken.</span></div><div class="c" lang="ca"><span class="vers nat">El meu ull recull l&#x27;alegria dels homes.</span><span class="vers lit">El meu ull recull dels homes l&#x27;alegria.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ihre stammelnde Lust kriecht</span></div><div class="c" lang="ca"><span class="vers nat">El seu desig balbucejant s&#x27;arrossega</span><span class="vers lit">El seu balbucejant desig s&#x27;arrossega</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wie eine Bestie um mich.</span></div><div class="c" lang="ca"><span class="vers nat">com una bèstia al meu voltant.</span><span class="vers lit">com una bèstia al voltant meu.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Mädchen lösen sich von ihr los, sehen jetzt erst den Fremden)</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Mädchen lösen sich von ihr los, sehen jetzt erst den Fremden)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Les noies se separen d&#x27;ella, ara per primer cop veuen l&#x27;estranger)</span><span class="acotacio lit">(Les noies se separen d&#x27;ella, ara per primer cop veuen l&#x27;estranger)</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(neugierig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sein Atem hängt ihr an.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMERA NOIA</span><span class="personatge lit">PRIMERA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(neugierig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(curioses)</span><span class="acotacio lit">(curioses)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau!</span></div><div class="c" lang="ca"><span class="vers nat">La nostra senyora!</span><span class="vers lit">La nostra senyora!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sein Atem hängt ihr an.</span></div><div class="c" lang="ca"><span class="vers nat">El seu alè s&#x27;hi enganxa.</span><span class="vers lit">El seu alè li penja.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(darauf zu den andern)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unser Herr kommt wie der Tag,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">der im Osten aufgeht.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMER GUERRER</span><span class="personatge lit">PRIMER GUERRER</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(darauf zu den andern)</span></div><div class="c" lang="ca"><span class="acotacio nat">(després a les altres)</span><span class="acotacio lit">(després a les altres)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unser Herr kommt wie der Tag,</span></div><div class="c" lang="ca"><span class="vers nat">El nostre senyor ve com el dia,</span><span class="vers lit">El nostre senyor ve com el dia,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">der im Osten aufgeht.</span></div><div class="c" lang="ca"><span class="vers nat">que neix a l&#x27;est.</span><span class="vers lit">que a l&#x27;est s&#x27;aixeca.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(einfältig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wann wird mit Wonne sie umfangen!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">SEGONA NOIA</span><span class="personatge lit">SEGONA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(einfältig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(ingènua)</span><span class="acotacio lit">(ingènua)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wann wird mit Wonne sie umfangen!</span></div><div class="c" lang="ca"><span class="vers nat">Quan serà abraçada amb delit!</span><span class="vers lit">Quan serà amb delit abraçada!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(sieht den Mann fest an)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wer ist der Fremde, der mich ansah?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(sieht den Mann fest an)</span></div><div class="c" lang="ca"><span class="acotacio nat">(mira fixament l&#x27;home)</span><span class="acotacio lit">(mira fixament l&#x27;home)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wer ist der Fremde, der mich ansah?</span></div><div class="c" lang="ca"><span class="vers nat">Qui és l&#x27;estranger que em va mirar?</span><span class="vers lit">Qui és l&#x27;estranger, que em va mirar?</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zeigt ihn, schreit)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der Schmerzensmutter verscheuchter Knabe,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">mit Schlangen um die Stirn, entsprang.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Kennt ihr ihn wieder?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMERA NOIA</span><span class="personatge lit">PRIMERA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zeigt ihn, schreit)</span></div><div class="c" lang="ca"><span class="acotacio nat">(el senyala, crida)</span><span class="acotacio lit">(el senyala, crida)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der Schmerzensmutter verscheuchter Knabe,</span></div><div class="c" lang="ca"><span class="vers nat">El noi espantat de la mare dels dolors,</span><span class="vers lit">El noi espantat de la mare dels dolors,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">mit Schlangen um die Stirn, entsprang.</span></div><div class="c" lang="ca"><span class="vers nat">amb serps al front, va fugir.</span><span class="vers lit">amb serps al voltant del front, va fugir.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Kennt ihr ihn wieder?</span></div><div class="c" lang="ca"><span class="vers nat">El reconeixeu?</span><span class="vers lit">El coneixeu de nou?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">SEGONA NOIA</span><span class="personatge lit">SEGONA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(lächelnd)</span></div><div class="c" lang="ca"><span class="acotacio nat">(somrient)</span><span class="acotacio lit">(somrient)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Untiefe schwankt.</span></div><div class="c" lang="ca"><span class="vers nat">L&#x27;abisme tremola.</span><span class="vers lit">L&#x27;abisme tremola.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ob sie den lieben Gast vertreibt?</span></div><div class="c" lang="ca"><span class="vers nat">Si ella espanta l&#x27;estimat hoste?</span><span class="vers lit">Si ella l&#x27;estimat hoste espanta?</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(lächelnd)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Untiefe schwankt.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ob sie den lieben Gast vertreibt?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m2"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(erstaunt, sein Zug hält an)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Was sprach der Schatten?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Das Gesicht hebend, zur Frau)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sahst du mich an, sah ich dich?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m3"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(fürchtend und verlangend )</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wer ist der bleiche Mann?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Haltet ihn zurück!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(gell schreiend, läuft zurück)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Laßt ihr ihn ein? Der wittert,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">daß wir unbeschützt?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die Festung offen steht!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ihm ist, was Luft und Wasser teilt,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Haut und Feder, Schuppen trägt;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">haarig und nackt Gespenst</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">gleich unterthan.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mit einer Falte weint und lacht</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">die Goldgelockte da.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Jäger fang uns schon...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Gelächter)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum Mann)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Umarm sie!Das Wiehern hetzt die Stute irr.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Gib dem Tier die Schenkel!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(listig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau ist eingesponnen,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">hat noch nicht Gestalt erreicht.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(großtuend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau steigt auf und sinkt,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Doch kommt nie auf die Erde.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DRITTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau ist nackt und glatt,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Auch schließt sie nie die Augen.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DRITTER KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum dritten Mädchen, höhnisch)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">An Haken fängt sich Fischlein.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Fischin hakt sich Fischer!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITER KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum zweiten Mädchen; er hat verstanden)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Locken fliegen! Ihr Gesicht befreit...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die Spinne ist aus dem Netz gestiegen.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(hat der Frau den Schleier gelüftet; zornig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wer ist sie?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(aufreizend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sie scheint dir bange, fang sie!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verfängt doch nur die Angst.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bang du, was du dir erfangst!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(ängstlich)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Frau, laß uns fliehen!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verlöscht die Lichter des Führers!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(eigensinnig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Herrin, hier laß mich den Tag erwarten...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Heiß mich nicht schlafen gehen,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die Unruh in den Gliedern!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DRITTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(flehend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er soll nicht unser Gast sein,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">unsre Luft atmen!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Laßt ihn nicht übernachten.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er schreckt uns den Schlaf!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der hat kein Glück!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die hat keine Scham!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Warum bannst du mich, Mann,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">mit deinem Blick?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Fressendes Licht, verwirrst meine Flamme!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verzehrendes Leben kommt über mich.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">O nimm mir entsetzliche Hoffnung —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(fährt wütend auf)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ihr Männer! Brennt ihr mein Zeichen</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">mit heißem Eisen ins rote Fleisch!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Krieger führen den Befehl aus. Zuerst der Haufen mit den Lichtern mit ihr raufend, dann der Alte mit dem Eisen, reißt ihr das Kleid auf und brandmarkt sie)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(in furchtbaren Schmerzen schreiend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Schlagt die zurück, die böse Seuche.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Sie springt mit einem Messer auf den Mann los und schlägt ihm eine Wunde in die Seite. Der Mann fällt)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Flieht den Besessenen, erschlagt den Teufel!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wehe uns Unschuldigen,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">verscharrt den Eroberer.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Wundkrampf, singend mit blutender, sichtbarer Wunde)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sinnlose Begehr von Grauen zu Grauen,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unstillbares Kreisen im Leeren.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Gebären ohne Geburt, Sonnensturz,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wankender Raum.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ende derer, die mich priesen.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">O, euer unbarmherzig Wort.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum Mann)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir kennen ihn nicht.Verschon uns!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Kommt, ihr Griechenmädchen, laßt uns</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Hochzeit halten auf seinem Notbett.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ALLE MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er erschreckt uns,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Euch liebten wir, als ihr kamt.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Die Mädchen legen sich zu den Kriegern kosend rechts auf den Boden. Drei Krieger machen aus Stricken und Ästen eine Bahre, und stellen sie mit dem schwach sich Bewegenden, in den Turm hinein. Weiber werfen das Gittertor zu und ziehen sich wieder zu den Männern zurück)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Alte steht auf und sperrt ab. Alles dunkel, wenig Licht im Käfig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(allein, jammernd, trotzig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er kann nicht leben, nicht sterben,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er ist ganz weiß.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Sie schleicht im Kreis um den Käfig. Greift gezwungen nach dem Gitter. Droht mit der Faust)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(trotzig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Macht das Tor auf, ich muß zu ihm!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Rüttelt verzweifelt)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER, WEIBER</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(die sich ergötzen, im Schatten, verwirrt)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir haben den Schlüssel verloren — —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wir finden ihn — Hast du ihn? —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">sahst du ihn — — wir sind nicht schuldig.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir kennen euch nicht — —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Was wissen wir von euch!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der Streit ist unverständlich</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">und dauert eine Ewigkeit.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Gehen wieder zurück. Hahnenschrei, es lichtet im Hintergrund)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(langt mit dem Arm durchs Gitter, böswillig keuchend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Blasser!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Schrickst du? Furcht kennst du?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Schläfst du bloß? Wachst du?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Hörst du mich?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(drinnen, schwer atmend, hebt mühsam den Kopf, bewegt später eine Hand, dann beide Hände, hebt sich langsam, singend, entrückend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wind der zieht, Zeit um Zeit.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Einsamkeit, Ruhe und Hunger verwirren mich.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Vorbeikreisende Welten,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">keine Luft, abendlang wird es.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(mit beginnender Furcht)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">So viel Leben fließt aus der Fuge,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">So viel Kraft aus dem Tor,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bleich wie eine Leiche ist er.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Schleicht wieder auf die Stiege hinauf, zitternd am Körper, wieder laut lachend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann ist langsam aufgestanden, lehnt am Gitter)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(schwächer werdend, grimmig)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ein wildes Tier zähm ich im Käfig hier,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bellt dein Gesang vor Hunger?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann öffnet den Mund zum sprechen)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Hahnenschrei)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zitternd)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Du, stirbst nicht?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(kraftvoll)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sterne und Mond! Frau!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Hell leuchten im Träumen</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">oder Wachen sah ich ein singendes Wesen...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Atmend entwirrt sich mir Dunkles.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mutter...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Du verlorst mich hier.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(liegt ganz auf ihm; getrennt durch das Gitter, schließt langsam das Tor auf. Leise)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Vergiß mich nicht...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(wischt sich über die Augen)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Rostgedanken klebt sich auf die Stirn...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zart)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Es ist dein Weib!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(sanft)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Eine Spanne scheues Licht! —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(bittend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mann!! Schlaf mir...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(lauter)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ruhe, Ruhe Truggedanke, laß mich...</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Frau öffnet den Mund zum sprechen)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(einsam)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich fürchte mich —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(immer heftiger, aufschreiend)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich will dich nicht leben lassen. Du!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Du schwächst mich —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich töte dich — du fesselst mich!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Dich fing ich ein — und du hälst mich!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Laß los von mir — umklammerst mich —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wie mit eisernen Ketten —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">erdrosselt — los — Hilfe!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich verlor den Schlüssel — der dich festhielt.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Läßt das Gitter, fällt auf der Stiege zusammen)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann steht ganz, reißt das Tor auf, berührt die sich starr Aufbäumende, die ganz weiß ist, mit den Fingern der ausgestreckten Hand. Sie spürt ihr Ende, spannt die Glieder, löst sie in einem langsam abfallenden Schrei. Die Frau fällt um, entreißt im Fallen dem aufstehenden Alten die Fackel, die ausgeht und alles in einen Funkenregen hüllt)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann steht auf der obersten Stufe, Krieger und Mädchen, die vor ihm fliehen wollen, laufen ihm schreiend in den Weg)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER, MÄDCHEN</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der Teufel!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bändigt ihn, rettet euch!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Rette wer kann —</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verloren!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann geht ihnen gerade entgegen. Wie Mücken erschlägt er sie. Die Flamme greift auf den Turm über und reißt ihn von unten nach oben auf. Durch die Feuergasse enteilt der Mann. Ganz ferne Hahnenschrei)</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Hahnenschrei in der Nähe)</span></div><div class="c" lang="ca"></div></div></div>
+<div class="fila f-personatge" id="m2"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;HOMEN</span><span class="personatge lit">L&#x27;HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(erstaunt, sein Zug hält an)</span></div><div class="c" lang="ca"><span class="acotacio nat">(sorprès, el seu tren s&#x27;atura)</span><span class="acotacio lit">(sorprès, el seu tren s&#x27;atura)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Was sprach der Schatten?</span></div><div class="c" lang="ca"><span class="vers nat">Què ha dit l&#x27;ombra?</span><span class="vers lit">Què ha dit l&#x27;ombra?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Das Gesicht hebend, zur Frau)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Alçant el rostre, cap a la dona)</span><span class="acotacio lit">(Alçant el rostre, cap a la dona)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sahst du mich an, sah ich dich?</span></div><div class="c" lang="ca"><span class="vers nat">M&#x27;has mirat, t&#x27;he vist?</span><span class="vers lit">M&#x27;has mirat, t&#x27;he vist?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge" id="m3"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(fürchtend und verlangend )</span></div><div class="c" lang="ca"><span class="acotacio nat">(temorosa i desitjosa)</span><span class="acotacio lit">(temorosa i desitjosa)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wer ist der bleiche Mann?</span></div><div class="c" lang="ca"><span class="vers nat">Qui és l&#x27;home pàl·lid?</span><span class="vers lit">Qui és l&#x27;home pàl·lid?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Haltet ihn zurück!</span></div><div class="c" lang="ca"><span class="vers nat">Atureu-lo!</span><span class="vers lit">Atureu-lo!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMERA NOIA</span><span class="personatge lit">PRIMERA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(gell schreiend, läuft zurück)</span></div><div class="c" lang="ca"><span class="acotacio nat">(cridant agudament, corre enrere)</span><span class="acotacio lit">(cridant agudament, corre enrere)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Laßt ihr ihn ein? Der wittert,</span></div><div class="c" lang="ca"><span class="vers nat">El deixeu entrar? Ell endevina</span><span class="vers lit">El deixeu entrar? Ell endevina,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">daß wir unbeschützt?</span></div><div class="c" lang="ca"><span class="vers nat">que nosaltres estem desprotegides?</span><span class="vers lit">que nosaltres desprotegides?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die Festung offen steht!</span></div><div class="c" lang="ca"><span class="vers nat">Que la fortalesa està oberta!</span><span class="vers lit">Que la fortalesa oberta està!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMER GUERRER</span><span class="personatge lit">PRIMER GUERRER</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ihm ist, was Luft und Wasser teilt,</span></div><div class="c" lang="ca"><span class="vers nat">Per a ell, el que separa l&#x27;aire i l&#x27;aigua,</span><span class="vers lit">Per a ell, el que l&#x27;aire i l&#x27;aigua separa,</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(mira fixament l&#x27;home)</span><span class="acotacio lit">(mira fixament l&#x27;home)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Haut und Feder, Schuppen trägt;</span></div><div class="c" lang="ca"><span class="vers nat">pell i plomes, porta escates;</span><span class="vers lit">pell i plomes, escates porta;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">haarig und nackt Gespenst</span></div><div class="c" lang="ca"><span class="vers nat">pelut i nu, fantasma</span><span class="vers lit">pelut i nu, fantasma</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(l&#x27;assenyala i plora)</span><span class="acotacio lit">(l&#x27;assenyala i plora)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">gleich unterthan.</span></div><div class="c" lang="ca"><span class="vers nat">li està igualment sotmès.</span><span class="vers lit">igual sotmès.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">SEGONA NOIA</span><span class="personatge lit">SEGONA NOIA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mit einer Falte weint und lacht</span></div><div class="c" lang="ca"><span class="vers nat">Amb un arrufament plora i riu</span><span class="vers lit">Amb un arrufament plora i riu</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">die Goldgelockte da.</span></div><div class="c" lang="ca"><span class="vers nat">allà la de cabells d&#x27;or.</span><span class="vers lit">allà la de cabells d&#x27;or.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Jäger fang uns schon...</span></div><div class="c" lang="ca"><span class="vers nat">Els caçadors ja ens atrapen...</span><span class="vers lit">Caçadors ens atrapen ja...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Gelächter)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Riures)</span><span class="acotacio lit">(Riures)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMER GUERRER</span><span class="personatge lit">PRIMER GUERRER</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum Mann)</span></div><div class="c" lang="ca"><span class="acotacio nat">(cap a l&#x27;home)</span><span class="acotacio lit">(cap a l&#x27;home)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Umarm sie!Das Wiehern hetzt die Stute irr.</span></div><div class="c" lang="ca"><span class="vers nat">Abraça-la! El renill fa fugir la egua.</span><span class="vers lit">Abraça-la! El renill fa fugir la egua.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Gib dem Tier die Schenkel!</span></div><div class="c" lang="ca"><span class="vers nat">Dóna les cuixes a la bèstia!</span><span class="vers lit">Dóna a la bèstia les cuixes!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMERA NOIA</span><span class="personatge lit">PRIMERA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(listig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(astutament)</span><span class="acotacio lit">(astutament)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau ist eingesponnen,</span></div><div class="c" lang="ca"><span class="vers nat">La nostra dona està embolicada,</span><span class="vers lit">La nostra dona està embolicada,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">hat noch nicht Gestalt erreicht.</span></div><div class="c" lang="ca"><span class="vers nat">encara no ha assolit forma.</span><span class="vers lit">encara no forma assolit ha.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">SEGONA NOIA</span><span class="personatge lit">SEGONA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(großtuend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(pomposament)</span><span class="acotacio lit">(pomposament)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau steigt auf und sinkt,</span></div><div class="c" lang="ca"><span class="vers nat">La nostra dona puja i baixa,</span><span class="vers lit">La nostra dona puja i baixa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Doch kommt nie auf die Erde.</span></div><div class="c" lang="ca"><span class="vers nat">però mai no arriba a terra.</span><span class="vers lit">però mai arriba a la terra.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DRITTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">TERCERA NOIA</span><span class="personatge lit">TERCERA NOIA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unsre Frau ist nackt und glatt,</span></div><div class="c" lang="ca"><span class="vers nat">La nostra dona és nua i llisa,</span><span class="vers lit">La nostra dona és nua i llisa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Auch schließt sie nie die Augen.</span></div><div class="c" lang="ca"><span class="vers nat">i mai no es tanca els ulls.</span><span class="vers lit">i mai tanca ella els ulls.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DRITTER KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">TERCER GUERRER</span><span class="personatge lit">TERCER GUERRER</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum dritten Mädchen, höhnisch)</span></div><div class="c" lang="ca"><span class="acotacio nat">(a la tercera noia, burleta)</span><span class="acotacio lit">(a la tercera noia, burleta)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">An Haken fängt sich Fischlein.</span></div><div class="c" lang="ca"><span class="vers nat">El peixet s&#x27;enfila a l&#x27;ham.</span><span class="vers lit">A l&#x27;ham s&#x27;enfila el peixet.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Fischin hakt sich Fischer!</span></div><div class="c" lang="ca"><span class="vers nat">La peixera enfila el pescador!</span><span class="vers lit">Enfila la peixera el pescador!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITER KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">SEGON GUERRER</span><span class="personatge lit">SEGON GUERRER</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum zweiten Mädchen; er hat verstanden)</span></div><div class="c" lang="ca"><span class="acotacio nat">(a la segona noia; ha entès)</span><span class="acotacio lit">(a la segona noia; ha entès)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Locken fliegen! Ihr Gesicht befreit...</span></div><div class="c" lang="ca"><span class="vers nat">Els rínxols volen! El seu rostre s&#x27;allibera...</span><span class="vers lit">Els rínxols volen! El seu rostre allibera...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die Spinne ist aus dem Netz gestiegen.</span></div><div class="c" lang="ca"><span class="vers nat">L&#x27;aranya ha sortit de la teranyina.</span><span class="vers lit">L&#x27;aranya és de la teranyina sortida.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;HOMEN</span><span class="personatge lit">L&#x27;HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(hat der Frau den Schleier gelüftet; zornig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(ha aixecat el vel a la dona; irat)</span><span class="acotacio lit">(ha aixecat el vel a la dona; irat)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wer ist sie?</span></div><div class="c" lang="ca"><span class="vers nat">Qui és ella?</span><span class="vers lit">Qui és ella?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMER GUERRER</span><span class="personatge lit">PRIMER GUERRER</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(aufreizend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(provocadorament)</span><span class="acotacio lit">(provocadorament)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sie scheint dir bange, fang sie!</span></div><div class="c" lang="ca"><span class="vers nat">Sembla que et fa por, atrapa-la!</span><span class="vers lit">Sembla a tu por, atrapa-la!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verfängt doch nur die Angst.</span></div><div class="c" lang="ca"><span class="vers nat">Només la por atrapa.</span><span class="vers lit">Només atrapa la por.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bang du, was du dir erfangst!</span></div><div class="c" lang="ca"><span class="vers nat">Tingues por del que atrapis!</span><span class="vers lit">Por tingues, el que t&#x27;atrapis!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMERA NOIA</span><span class="personatge lit">PRIMERA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(ängstlich)</span></div><div class="c" lang="ca"><span class="acotacio nat">(poruc)</span><span class="acotacio lit">(poruc)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Frau, laß uns fliehen!</span></div><div class="c" lang="ca"><span class="vers nat">Dona, deixa&#x27;ns fugir!</span><span class="vers lit">Dona, deixa&#x27;ns fugir!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verlöscht die Lichter des Führers!</span></div><div class="c" lang="ca"><span class="vers nat">Apaga els llums del guia!</span><span class="vers lit">Apaga els llums del guia!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ZWEITES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">SEGONA NOIA</span><span class="personatge lit">SEGONA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(eigensinnig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(capritxós)</span><span class="acotacio lit">(capritxós)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Herrin, hier laß mich den Tag erwarten...</span></div><div class="c" lang="ca"><span class="vers nat">Senyora, aquí deixa&#x27;m esperar el dia...</span><span class="vers lit">Senyora, aquí deixa&#x27;m esperar el dia...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Heiß mich nicht schlafen gehen,</span></div><div class="c" lang="ca"><span class="vers nat">No em manis anar a dormir,</span><span class="vers lit">No em manis anar a dormir,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die Unruh in den Gliedern!</span></div><div class="c" lang="ca"><span class="vers nat">la intranquil·litat als membres!</span><span class="vers lit">la intranquil·litat als membres!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DRITTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">TERCERA NOIA</span><span class="personatge lit">TERCERA NOIA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(flehend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(suplicant)</span><span class="acotacio lit">(suplicant)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er soll nicht unser Gast sein,</span></div><div class="c" lang="ca"><span class="vers nat">Que no sigui el nostre hoste,</span><span class="vers lit">Que no sigui el nostre hoste,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">unsre Luft atmen!</span></div><div class="c" lang="ca"><span class="vers nat">que respiri la nostra aire!</span><span class="vers lit">que respiri la nostra aire!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Laßt ihn nicht übernachten.</span></div><div class="c" lang="ca"><span class="vers nat">No el deixeu passar la nit.</span><span class="vers lit">No el deixeu passar la nit.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er schreckt uns den Schlaf!</span></div><div class="c" lang="ca"><span class="vers nat">Ens espanta el son!</span><span class="vers lit">Ens espanta el son!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTES MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMERA NOIA</span><span class="personatge lit">PRIMERA NOIA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der hat kein Glück!</span></div><div class="c" lang="ca"><span class="vers nat">Aquest no té sort!</span><span class="vers lit">Aquest no té sort!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(aixecant el vel de la dona; enfadat)</span><span class="acotacio lit">(aixecant el vel de la dona; enfadat)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ERSTER KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">PRIMER GUERRER</span><span class="personatge lit">PRIMER GUERRER</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Die hat keine Scham!</span></div><div class="c" lang="ca"><span class="vers nat">Aquesta no té vergonya!</span><span class="vers lit">Aquesta no té vergonya!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(instant-lo)</span><span class="acotacio lit">(instant-lo)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Warum bannst du mich, Mann,</span></div><div class="c" lang="ca"><span class="vers nat">Per què m&#x27;exorcitzes, home,</span><span class="vers lit">Per què m&#x27;exorcitzes, home,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">mit deinem Blick?</span></div><div class="c" lang="ca"><span class="vers nat">amb la teva mirada?</span><span class="vers lit">amb la teva mirada?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Fressendes Licht, verwirrst meine Flamme!</span></div><div class="c" lang="ca"><span class="vers nat">Llum devoradora, confons la meva flama!</span><span class="vers lit">Llum devoradora, confons la meva flama!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verzehrendes Leben kommt über mich.</span></div><div class="c" lang="ca"><span class="vers nat">Una vida consumidora s&#x27;apodera de mi.</span><span class="vers lit">Vida consumidora ve sobre mi.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">O nimm mir entsetzliche Hoffnung —</span></div><div class="c" lang="ca"><span class="vers nat">Oh, arrenca&#x27;m l&#x27;esperança terrible —</span><span class="vers lit">Oh, pren-me l&#x27;esperança terrible —</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;HOMEN</span><span class="personatge lit">L&#x27;HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(fährt wütend auf)</span></div><div class="c" lang="ca"><span class="acotacio nat">(s&#x27;aixeca furiosa)</span><span class="acotacio lit">(s&#x27;aixeca furiosa)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ihr Männer! Brennt ihr mein Zeichen</span></div><div class="c" lang="ca"><span class="vers nat">Homes! Si us marqueu el meu senyal</span><span class="vers lit">Vosaltres homes! Si us marqueu el meu senyal</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">mit heißem Eisen ins rote Fleisch!</span></div><div class="c" lang="ca"><span class="vers nat">amb ferro roent a la carn vermella!</span><span class="vers lit">amb ferro roent a la carn vermella!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Krieger führen den Befehl aus. Zuerst der Haufen mit den Lichtern mit ihr raufend, dann der Alte mit dem Eisen, reißt ihr das Kleid auf und brandmarkt sie)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Els guerrers compleixen l&#x27;ordre. Primer la multitud amb les llums barallant-se amb ella, després el vell amb el ferro, li arrenca el vestit i la marca amb ferro roent)</span><span class="acotacio lit">(Els guerrers compleixen l&#x27;ordre. Primer la multitud amb les llums barallant-se amb ella, després el vell amb el ferro, li arrenca el vestit i la marca amb ferro roent)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(in furchtbaren Schmerzen schreiend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(cridant en dolors terribles)</span><span class="acotacio lit">(cridant en dolors terribles)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Schlagt die zurück, die böse Seuche.</span></div><div class="c" lang="ca"><span class="vers nat">Colpegeu la que és la pesta maligna.</span><span class="vers lit">Colpegeu la que és la pesta maligna.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Sie springt mit einem Messer auf den Mann los und schlägt ihm eine Wunde in die Seite. Der Mann fällt)</span></div><div class="c" lang="ca"><span class="acotacio nat">(S&#x27;abalança sobre l&#x27;home amb un ganivet i li fa una ferida al costat. L&#x27;home cau)</span><span class="acotacio lit">(S&#x27;abalança sobre l&#x27;home amb un ganivet i li fa una ferida al costat. L&#x27;home cau)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">GUERRERS</span><span class="personatge lit">GUERRERS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Flieht den Besessenen, erschlagt den Teufel!</span></div><div class="c" lang="ca"><span class="vers nat">Fuig del posseït, mata el dimoni!</span><span class="vers lit">Fuig del posseït, mata el dimoni!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wehe uns Unschuldigen,</span></div><div class="c" lang="ca"><span class="vers nat">Ai de nosaltres, innocents,</span><span class="vers lit">Ai de nosaltres, innocents,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">verscharrt den Eroberer.</span></div><div class="c" lang="ca"><span class="vers nat">enterra el conqueridor.</span><span class="vers lit">enterra el conqueridor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;HOMEN</span><span class="personatge lit">L&#x27;HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Wundkrampf, singend mit blutender, sichtbarer Wunde)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Espasme de ferida, cantant amb una ferida sagnant, visible)</span><span class="acotacio lit">(Espasme de ferida, cantant amb una ferida sagnant, visible)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sinnlose Begehr von Grauen zu Grauen,</span></div><div class="c" lang="ca"><span class="vers nat">Desig insensat d&#x27;horror en horror,</span><span class="vers lit">Desig insensat d&#x27;horror en horror,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Unstillbares Kreisen im Leeren.</span></div><div class="c" lang="ca"><span class="vers nat">Gir insaciable en el buit.</span><span class="vers lit">Gir insaciable en el buit.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Gebären ohne Geburt, Sonnensturz,</span></div><div class="c" lang="ca"><span class="vers nat">Part sense naixement, caiguda del sol,</span><span class="vers lit">Part sense naixement, caiguda del sol,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wankender Raum.</span></div><div class="c" lang="ca"><span class="vers nat">espai vacil·lant.</span><span class="vers lit">espai vacil·lant.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ende derer, die mich priesen.</span></div><div class="c" lang="ca"><span class="vers nat">Fi dels que em lloaven.</span><span class="vers lit">Fi dels que em lloaven.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">O, euer unbarmherzig Wort.</span></div><div class="c" lang="ca"><span class="vers nat">Oh, la vostra paraula implacable.</span><span class="vers lit">Oh, la vostra paraula implacable.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER</span></div><div class="c" lang="ca"><span class="personatge nat">GUERRERS</span><span class="personatge lit">GUERRERS</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zum Mann)</span></div><div class="c" lang="ca"><span class="acotacio nat">(a l&#x27;home)</span><span class="acotacio lit">(a l&#x27;home)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir kennen ihn nicht.Verschon uns!</span></div><div class="c" lang="ca"><span class="vers nat">No el coneixem. Perdonau-nos!</span><span class="vers lit">No el coneixem. Perdonau-nos!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Kommt, ihr Griechenmädchen, laßt uns</span></div><div class="c" lang="ca"><span class="vers nat">Veniu, noies gregues, deixeu-nos</span><span class="vers lit">Veniu, noies gregues, deixeu-nos</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Hochzeit halten auf seinem Notbett.</span></div><div class="c" lang="ca"><span class="vers nat">celebrar noces al seu llit de dolor.</span><span class="vers lit">celebrar noces al seu llit de dolor.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">ALLE MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">TOTES LES NOIES</span><span class="personatge lit">TOTES LES NOIES</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er erschreckt uns,</span></div><div class="c" lang="ca"><span class="vers nat">Ell ens espanta,</span><span class="vers lit">Ell ens espanta,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Euch liebten wir, als ihr kamt.</span></div><div class="c" lang="ca"><span class="vers nat">Vosaltres ens estimàveu, quan vau venir.</span><span class="vers lit">Vosaltres ens estimàveu, quan vau venir.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Die Mädchen legen sich zu den Kriegern kosend rechts auf den Boden. Drei Krieger machen aus Stricken und Ästen eine Bahre, und stellen sie mit dem schwach sich Bewegenden, in den Turm hinein. Weiber werfen das Gittertor zu und ziehen sich wieder zu den Männern zurück)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Les noies es posen a terra, a la dreta, acariciant els guerrers. Tres guerrers fan una llitera amb cordes i branques, i hi col·loquen el que es mou feblement, dins de la torre. Les dones tanquen la porta de reixes i tornen amb els homes)</span><span class="acotacio lit">(Les noies es posen a terra, a la dreta, acariciant els guerrers. Tres guerrers fan una llitera amb cordes i branques, i hi col·loquen el que es mou feblement, dins de la torre. Les dones tanquen la porta de reixes i tornen amb els homes)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Alte steht auf und sperrt ab. Alles dunkel, wenig Licht im Käfig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;home gran es posa dret i tanca amb clau. Tot fosc, poca llum a la gàbia)</span><span class="acotacio lit">(L&#x27;home gran es posa dret i tanca amb clau. Tot fosc, poca llum a la gàbia)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(allein, jammernd, trotzig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(sol, plorant, desafiant)</span><span class="acotacio lit">(sol, plorant, desafiant)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er kann nicht leben, nicht sterben,</span></div><div class="c" lang="ca"><span class="vers nat">No pot viure, no pot morir,</span><span class="vers lit">Ell no pot viure, no pot morir,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Er ist ganz weiß.</span></div><div class="c" lang="ca"><span class="vers nat">És tot blanc.</span><span class="vers lit">Ell és tot blanc.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Sie schleicht im Kreis um den Käfig. Greift gezwungen nach dem Gitter. Droht mit der Faust)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Ella camina en cercle al voltant de la gàbia. Agafa la reixa forçadament. Amenaça amb el puny)</span><span class="acotacio lit">(Ella camina en cercle al voltant de la gàbia. Agafa la reixa forçadament. Amenaça amb el puny)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(trotzig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(desafiant)</span><span class="acotacio lit">(desafiant)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Macht das Tor auf, ich muß zu ihm!</span></div><div class="c" lang="ca"><span class="vers nat">Obriu la porta, he d&#x27;anar amb ell!</span><span class="vers lit">Feu la porta oberta, jo he d&#x27;anar a ell!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Rüttelt verzweifelt)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Sacseja desesperadament)</span><span class="acotacio lit">(Sacseja desesperadament)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER, WEIBER</span></div><div class="c" lang="ca"><span class="personatge nat">GUERRERS, DONES</span><span class="personatge lit">GUERRERS, DONES</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(die sich ergötzen, im Schatten, verwirrt)</span></div><div class="c" lang="ca"><span class="acotacio nat">(les que es diverteixen, a l&#x27;ombra, confuses)</span><span class="acotacio lit">(les que es diverteixen, a l&#x27;ombra, confuses)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir haben den Schlüssel verloren — —</span></div><div class="c" lang="ca"><span class="vers nat">Hem perdut la clau — —</span><span class="vers lit">Nosaltres hem perdut la clau — —</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wir finden ihn — Hast du ihn? —</span></div><div class="c" lang="ca"><span class="vers nat">la trobarem — La tens tu? —</span><span class="vers lit">nosaltres la trobem — Tu la tens? —</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">sahst du ihn — — wir sind nicht schuldig.</span></div><div class="c" lang="ca"><span class="vers nat">l&#x27;has vist — — no som culpables.</span><span class="vers lit">tu l&#x27;has vist — — nosaltres no som culpables.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wir kennen euch nicht — —</span></div><div class="c" lang="ca"><span class="vers nat">No us coneixem — —</span><span class="vers lit">Nosaltres no us coneixem — —</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Was wissen wir von euch!</span></div><div class="c" lang="ca"><span class="vers nat">Què sabem nosaltres de vosaltres!</span><span class="vers lit">Què sabem nosaltres de vosaltres!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der Streit ist unverständlich</span></div><div class="c" lang="ca"><span class="vers nat">La disputa és incomprensible</span><span class="vers lit">La disputa és incomprensible</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">und dauert eine Ewigkeit.</span></div><div class="c" lang="ca"><span class="vers nat">i dura una eternitat.</span><span class="vers lit">i dura una eternitat.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Gehen wieder zurück. Hahnenschrei, es lichtet im Hintergrund)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Tornen enrere. Cant del gall, s&#x27;il·lumina el fons)</span><span class="acotacio lit">(Tornen enrere. Cant del gall, s&#x27;il·lumina el fons)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(langt mit dem Arm durchs Gitter, böswillig keuchend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(allarga el braç a través de la reixa, respirant amb dificultat maliciosament)</span><span class="acotacio lit">(allarga el braç a través de la reixa, respirant amb dificultat maliciosament)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Blasser!</span></div><div class="c" lang="ca"><span class="vers nat">Pàl·lid!</span><span class="vers lit">Pàl·lid!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Schrickst du? Furcht kennst du?</span></div><div class="c" lang="ca"><span class="vers nat">T&#x27;espantes? Coneixes la por?</span><span class="vers lit">Tu t&#x27;espantes? Tu coneixes la por?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Schläfst du bloß? Wachst du?</span></div><div class="c" lang="ca"><span class="vers nat">Només dorms? Estàs despert?</span><span class="vers lit">Tu només dorms? Tu estàs despert?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Hörst du mich?</span></div><div class="c" lang="ca"><span class="vers nat">Em sents?</span><span class="vers lit">Tu em sents?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;HOMEN</span><span class="personatge lit">L&#x27;HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(drinnen, schwer atmend, hebt mühsam den Kopf, bewegt später eine Hand, dann beide Hände, hebt sich langsam, singend, entrückend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(a dins, respirant amb dificultat, aixeca el cap amb esforç, mou després una mà, després les dues mans, s&#x27;aixeca lentament, cantant, extasiat)</span><span class="acotacio lit">(a dins, respirant amb dificultat, aixeca el cap amb esforç, mou després una mà, després les dues mans, s&#x27;aixeca lentament, cantant, extasiat)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Wind der zieht, Zeit um Zeit.</span></div><div class="c" lang="ca"><span class="vers nat">Vent que bufa, temps rere temps.</span><span class="vers lit">Vent que bufa, temps rere temps.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Einsamkeit, Ruhe und Hunger verwirren mich.</span></div><div class="c" lang="ca"><span class="vers nat">La solitud, la calma i la gana em confonen.</span><span class="vers lit">Solitud, calma i gana em confonen.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Vorbeikreisende Welten,</span></div><div class="c" lang="ca"><span class="vers nat">Móns que passen en cercle,</span><span class="vers lit">Móns que passen en cercle,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">keine Luft, abendlang wird es.</span></div><div class="c" lang="ca"><span class="vers nat">cap aire, es fa de nit.</span><span class="vers lit">cap aire, es fa de nit.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(mit beginnender Furcht)</span></div><div class="c" lang="ca"><span class="acotacio nat">(amb por creixent)</span><span class="acotacio lit">(amb por creixent)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">So viel Leben fließt aus der Fuge,</span></div><div class="c" lang="ca"><span class="vers nat">Tanta vida brolla de la fuita,</span><span class="vers lit">Tanta vida brolla de la fuita,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">So viel Kraft aus dem Tor,</span></div><div class="c" lang="ca"><span class="vers nat">Tanta força de la porta,</span><span class="vers lit">Tanta força de la porta,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bleich wie eine Leiche ist er.</span></div><div class="c" lang="ca"><span class="vers nat">Pàl·lid com un cadàver és ell.</span><span class="vers lit">Pàl·lid com un cadàver és ell.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Schleicht wieder auf die Stiege hinauf, zitternd am Körper, wieder laut lachend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Torna a pujar l&#x27;escala, tremolant de tot el cos, rient fortament de nou)</span><span class="acotacio lit">(Torna a pujar l&#x27;escala, tremolant de tot el cos, rient fortament de nou)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann ist langsam aufgestanden, lehnt am Gitter)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;home s&#x27;ha aixecat a poc a poc, recolzat a la reixa)</span><span class="acotacio lit">(L&#x27;home s&#x27;ha aixecat a poc a poc, recolzat a la reixa)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(schwächer werdend, grimmig)</span></div><div class="c" lang="ca"><span class="acotacio nat">(amb veu més feble, ferotge)</span><span class="acotacio lit">(amb veu més feble, ferotge)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ein wildes Tier zähm ich im Käfig hier,</span></div><div class="c" lang="ca"><span class="vers nat">Domestico una bèstia salvatge en aquesta gàbia,</span><span class="vers lit">Domestico una bèstia salvatge en aquesta gàbia,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bellt dein Gesang vor Hunger?</span></div><div class="c" lang="ca"><span class="vers nat">Lladra el teu cant de gana?</span><span class="vers lit">Lladra el teu cant de gana?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann öffnet den Mund zum sprechen)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;home obre la boca per parlar)</span><span class="acotacio lit">(L&#x27;home obre la boca per parlar)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Hahnenschrei)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Cant del gall)</span><span class="acotacio lit">(Cant del gall)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zitternd)</span></div><div class="c" lang="ca"><span class="acotacio nat">(tremolant)</span><span class="acotacio lit">(tremolant)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Du, stirbst nicht?</span></div><div class="c" lang="ca"><span class="vers nat">Tu, no moriràs?</span><span class="vers lit">Tu, no moriràs?</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">DER MANN</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;HOMEN</span><span class="personatge lit">L&#x27;HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(kraftvoll)</span></div><div class="c" lang="ca"><span class="acotacio nat">(amb força)</span><span class="acotacio lit">(amb força)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Sterne und Mond! Frau!</span></div><div class="c" lang="ca"><span class="vers nat">Estrelles i lluna! Dona!</span><span class="vers lit">Estrelles i lluna! Dona!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Hell leuchten im Träumen</span></div><div class="c" lang="ca"><span class="vers nat">Brillen clarament en somiar</span><span class="vers lit">Brillen clarament en somiar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">oder Wachen sah ich ein singendes Wesen...</span></div><div class="c" lang="ca"><span class="vers nat">o en vetllar vaig veure un ésser que cantava...</span><span class="vers lit">o en vetllar vaig veure un ésser que cantava...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Atmend entwirrt sich mir Dunkles.</span></div><div class="c" lang="ca"><span class="vers nat">Respirant es desfà per a mi la foscor.</span><span class="vers lit">Respirant es desfà per a mi la foscor.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mutter...</span></div><div class="c" lang="ca"><span class="vers nat">Mare...</span><span class="vers lit">Mare...</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Du verlorst mich hier.</span></div><div class="c" lang="ca"><span class="vers nat">Tu em vas perdre aquí.</span><span class="vers lit">Tu em vas perdre aquí.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(liegt ganz auf ihm; getrennt durch das Gitter, schließt langsam das Tor auf. Leise)</span></div><div class="c" lang="ca"><span class="acotacio nat">(està completament sobre ell; separats per la reixa, obre lentament la porta. En veu baixa)</span><span class="acotacio lit">(està completament sobre ell; separats per la reixa, obre lentament la porta. En veu baixa)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Vergiß mich nicht...</span></div><div class="c" lang="ca"><span class="vers nat">No m&#x27;oblidis...</span><span class="vers lit">No m&#x27;oblidis...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"><span class="personatge nat">HOMEN</span><span class="personatge lit">HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(wischt sich über die Augen)</span></div><div class="c" lang="ca"><span class="acotacio nat">(s&#x27;eixuga els ulls)</span><span class="acotacio lit">(s&#x27;eixuga els ulls)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Rostgedanken klebt sich auf die Stirn...</span></div><div class="c" lang="ca"><span class="vers nat">Pensaments rovellats s&#x27;enganxen al front...</span><span class="vers lit">Pensaments rovellats s&#x27;enganxen al front...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(zart)</span></div><div class="c" lang="ca"><span class="acotacio nat">(tendrement)</span><span class="acotacio lit">(tendrement)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Es ist dein Weib!</span></div><div class="c" lang="ca"><span class="vers nat">És la teva dona!</span><span class="vers lit">És la teva dona!</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"><span class="personatge nat">HOMEN</span><span class="personatge lit">HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(sanft)</span></div><div class="c" lang="ca"><span class="acotacio nat">(dolçament)</span><span class="acotacio lit">(dolçament)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Eine Spanne scheues Licht! —</span></div><div class="c" lang="ca"><span class="vers nat">Un pam de llum tímida! —</span><span class="vers lit">Un pam de llum tímida! —</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(bittend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(suplicant)</span><span class="acotacio lit">(suplicant)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Mann!! Schlaf mir...</span></div><div class="c" lang="ca"><span class="vers nat">Home!! Dorm-me...</span><span class="vers lit">Home!! Dorm-me...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"><span class="personatge nat">HOMEN</span><span class="personatge lit">HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(lauter)</span></div><div class="c" lang="ca"><span class="acotacio nat">(més fort)</span><span class="acotacio lit">(més fort)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ruhe, Ruhe Truggedanke, laß mich...</span></div><div class="c" lang="ca"><span class="vers nat">Calma, calma pensament enganyós, deixa&#x27;m...</span><span class="vers lit">Calma, calma pensament enganyós, deixa&#x27;m...</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Frau öffnet den Mund zum sprechen)</span></div><div class="c" lang="ca"><span class="acotacio nat">(La dona obre la boca per parlar)</span><span class="acotacio lit">(La dona obre la boca per parlar)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">MANN</span></div><div class="c" lang="ca"><span class="personatge nat">HOMEN</span><span class="personatge lit">HOMEN</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(einsam)</span></div><div class="c" lang="ca"><span class="acotacio nat">(sola)</span><span class="acotacio lit">(sola)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich fürchte mich —</span></div><div class="c" lang="ca"><span class="vers nat">Tinc por —</span><span class="vers lit">Jo tinc por —</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">FRAU</span></div><div class="c" lang="ca"><span class="personatge nat">DONA</span><span class="personatge lit">DONA</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(immer heftiger, aufschreiend)</span></div><div class="c" lang="ca"><span class="acotacio nat">(cada cop més violenta, cridant)</span><span class="acotacio lit">(cada cop més violenta, cridant)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich will dich nicht leben lassen. Du!</span></div><div class="c" lang="ca"><span class="vers nat">No et vull deixar viure. Tu!</span><span class="vers lit">No jo et vull deixar viure. Tu!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Du schwächst mich —</span></div><div class="c" lang="ca"><span class="vers nat">Tu m&#x27;afebleixes —</span><span class="vers lit">Tu m&#x27;afebleixes —</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich töte dich — du fesselst mich!</span></div><div class="c" lang="ca"><span class="vers nat">Et mataré — tu m&#x27;encadenes!</span><span class="vers lit">Jo et mataré — tu m&#x27;encadenes!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Dich fing ich ein — und du hälst mich!</span></div><div class="c" lang="ca"><span class="vers nat">T&#x27;he atrapat — i tu em retenes!</span><span class="vers lit">Jo t&#x27;he atrapat — i tu em retenes!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(comença a tenir por)</span><span class="acotacio lit">(comença a tenir por)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Laß los von mir — umklammerst mich —</span></div><div class="c" lang="ca"><span class="vers nat">Deixa&#x27;m anar — m&#x27;abraones —</span><span class="vers lit">Deixa&#x27;m anar — m&#x27;abraones —</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">wie mit eisernen Ketten —</span></div><div class="c" lang="ca"><span class="vers nat">com amb cadenes de ferro —</span><span class="vers lit">com amb cadenes de ferro —</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">erdrosselt — los — Hilfe!</span></div><div class="c" lang="ca"><span class="vers nat">m&#x27;ofegues — deixa&#x27;m — Ajuda!</span><span class="vers lit">m&#x27;ofegues — deixa&#x27;m — Ajuda!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Ich verlor den Schlüssel — der dich festhielt.</span></div><div class="c" lang="ca"><span class="vers nat">He perdut la clau — que et retenia.</span><span class="vers lit">Jo he perdut la clau — que et retenia.</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Läßt das Gitter, fällt auf der Stiege zusammen)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Deixa la reixa, cau desplomada a l&#x27;escala)</span><span class="acotacio lit">(Deixa la reixa, cau desplomada a l&#x27;escala)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann steht ganz, reißt das Tor auf, berührt die sich starr Aufbäumende, die ganz weiß ist, mit den Fingern der ausgestreckten Hand. Sie spürt ihr Ende, spannt die Glieder, löst sie in einem langsam abfallenden Schrei. Die Frau fällt um, entreißt im Fallen dem aufstehenden Alten die Fackel, die ausgeht und alles in einen Funkenregen hüllt)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;home es posa dret, obre la porta, toca amb els dits de la mà estesa la dona que s&#x27;enrera rígida, tota blanca. Ella sent el seu final, tensa els membres, els relaxa en un crit que baixa lentament. La dona cau, arrenca en caure la torxa a l&#x27;ancià que s&#x27;aixeca, la qual s&#x27;apaga i ho cobreix tot amb una pluja d&#x27;espurnes)</span><span class="acotacio lit">(L&#x27;home es posa dret, obre la porta, toca amb els dits de la mà estesa la dona que s&#x27;enrera rígida, tota blanca. Ella sent el seu final, tensa els membres, els relaxa en un crit que baixa lentament. La dona cau, arrenca en caure la torxa a l&#x27;ancià que s&#x27;aixeca, la qual s&#x27;apaga i ho cobreix tot amb una pluja d&#x27;espurnes)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann steht auf der obersten Stufe, Krieger und Mädchen, die vor ihm fliehen wollen, laufen ihm schreiend in den Weg)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;home està a l&#x27;últim graó; els guerrers i les noies, que volen fugir d&#x27;ell, li corren cridant al pas)</span><span class="acotacio lit">(L&#x27;home està a l&#x27;últim graó; els guerrers i les noies, que volen fugir d&#x27;ell, li corren cridant al pas)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-personatge"><div class="o" lang="de"><span class="personatge">KRIEGER, MÄDCHEN</span></div><div class="c" lang="ca"><span class="personatge nat">GUERRERS, NOIES</span><span class="personatge lit">GUERRERS, NOIES</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Der Teufel!</span></div><div class="c" lang="ca"><span class="vers nat">El dimoni!</span><span class="vers lit">El dimoni!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Bändigt ihn, rettet euch!</span></div><div class="c" lang="ca"><span class="vers nat">Atureu-lo, salveu-vos!</span><span class="vers lit">Atureu-lo, salveu-vos!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Rette wer kann —</span></div><div class="c" lang="ca"><span class="vers nat">Salvi&#x27;s qui pugui —</span><span class="vers lit">Salvi&#x27;s qui pugui —</span></div></div>
+<div class="fila f-vers"><div class="o" lang="de"><span class="vers">Verloren!</span></div><div class="c" lang="ca"><span class="vers nat">Perduts!</span><span class="vers lit">Perduts!</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(jeu sobre ell, després, a través)</span><span class="acotacio lit">(jeu sobre ell, després, a través)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(es neteja els ulls)</span><span class="acotacio lit">(es neteja els ulls)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(tendra)</span><span class="acotacio lit">(tendra)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(dolçament)</span><span class="acotacio lit">(dolçament)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(suplicant)</span><span class="acotacio lit">(suplicant)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(més fort)</span><span class="acotacio lit">(més fort)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(Dona obre la boca per parlar)</span><span class="acotacio lit">(Dona obre la boca per parlar)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(solitari)</span><span class="acotacio lit">(solitari)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(cada vegada més violenta, plorant)</span><span class="acotacio lit">(cada vegada més violenta, plorant)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(Surten de la gàbia i)</span><span class="acotacio lit">(Surten de la gàbia i)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;Home es posa dret, obre la)</span><span class="acotacio lit">(L&#x27;Home es posa dret, obre la)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;Home puja al més alt)</span><span class="acotacio lit">(L&#x27;Home puja al més alt)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;Home s&#x27;acosta a ells)</span><span class="acotacio lit">(L&#x27;Home s&#x27;acosta a ells)</span></div></div>
+<div class="fila buit" aria-hidden="true"></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Der Mann geht ihnen gerade entgegen. Wie Mücken erschlägt er sie. Die Flamme greift auf den Turm über und reißt ihn von unten nach oben auf. Durch die Feuergasse enteilt der Mann. Ganz ferne Hahnenschrei)</span></div><div class="c" lang="ca"><span class="acotacio nat">(L&#x27;home els va directament a l&#x27;encontre. Com mosquits els mata. La flama s&#x27;estén a la torre i l&#x27;esquerda de baix a dalt. L&#x27;home s&#x27;escapa per la calçada de foc. Molt lluny, cant del gall)</span><span class="acotacio lit">(L&#x27;home els va directament a l&#x27;encontre. Com mosquits els mata. La flama s&#x27;estén a la torre i l&#x27;esquerda de baix a dalt. L&#x27;home s&#x27;escapa per la calçada de foc. Molt lluny, cant del gall)</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="de"><span class="acotacio">(Hahnenschrei in der Nähe)</span></div><div class="c" lang="ca"><span class="acotacio nat">(Cant del gall a prop)</span><span class="acotacio lit">(Cant del gall a prop)</span></div></div></div>
     </article>
   </div>
 </main>

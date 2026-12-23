@@ -15,7 +15,7 @@
   <a class="marca" href="../index.html">Òpera per llegir <span>Llibrets d'òpera en català</span></a>
 </header>
 
-<main class="obra sense-ca">
+<main class="obra">
   <div class="capcalera-obra">
     <p class="compositor">Dmitri Xostakóvitx</p>
     <h1>Bolshaya molniya <span class="t-ca">El gran llamp</span></h1>
@@ -31,14 +31,14 @@
     </aside>
     <article class="llibret" aria-label="Llibret">
       <section class="personatges" aria-labelledby="t-pers"><h2 id="t-pers">Personatges</h2><table><thead><tr><th scope="col">Personatge</th><th scope="col">Qui és</th><th scope="col">Veu</th></tr></thead><tbody><tr><th scope="row">Mayofel</th><td>delegat soviètic</td><td class="veu">baríton</td></tr><tr><th scope="row">Semyon</th><td>delegat soviètic</td><td class="veu">baix</td></tr><tr><th scope="row">Yegor</th><td>delegat soviètic</td><td class="veu">tenor</td></tr><tr><th scope="row">Arquitecte</th><td>arquitecte</td><td class="veu">tenor</td></tr><tr><th scope="row">Gerent</th><td>gerent de l&#x27;hotel</td><td class="veu">baix</td></tr><tr><th scope="row">Tommi</th><td></td><td class="veu">tenor</td></tr><tr><th scope="row">Velleta</th><td></td><td class="veu">soprano</td></tr><tr><th scope="row">Veu de megàfon</th><td></td><td class="veu">baix</td></tr></tbody></table><p class="ambientacio">L&#x27;acció passa en una ciutat occidental i capitalista, durant el primer terç del segle XX.</p></section>
-      <p class="avis">Aquesta obra encara no té traducció catalana.</p>
+      
       <div class="barra">
         <div class="controls" role="group" aria-label="Què vols veure">
           <button type="button" data-mode="tots" aria-pressed="true">Tots dos</button>
           <button type="button" data-mode="o" aria-pressed="false">Original</button>
           <button type="button" data-mode="c" aria-pressed="false">Català</button>
         </div>
-        
+        <div class="controls versio" role="group" aria-label="Quina traducció"><button type="button" data-versio="natural" aria-pressed="true">Natural</button><button type="button" data-versio="literal" aria-pressed="false">Literal</button></div>
         <button type="button" class="obre-cerca" aria-label="Cerca dins del llibret" aria-expanded="false" aria-controls="cerca-llibret"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
         <form class="cerca-llibret" id="cerca-llibret" role="search" onsubmit="return false">
           <label class="visualment-amagat" for="cl">Cerca dins del llibret</label>
@@ -48,206 +48,209 @@
           <button type="button" class="seg" aria-label="Resultat següent" disabled>↓</button>
         </form>
       </div>
-      
+      <p class="nota-literal">Versió literal: segueix l&#x27;ordre de paraules de l&#x27;original, encara que el català no soni natural. Els títols, els noms i les acotacions són iguals que a la natural.</p>
       <div class="columnes-cap"><div>Rus</div><div>Català<span class="nom-lit"> literal</span></div></div>
-      <div class="text"><div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.1 UVERTYURA</span></div><div class="c" lang="ca"></div></div>
+      <div class="text"><div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.1 UVERTYURA</span></div><div class="c" lang="ca"><span class="numero nat">N. 1 OBERTURA</span><span class="numero lit">N. 1 OBERTURA</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero" id="m0"><div class="o" lang="ru-Latn"><span class="numero">No.2 Stsena</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-numero" id="m0"><div class="o" lang="ru-Latn"><span class="numero">No.2 Stsena</span></div><div class="c" lang="ca"><span class="numero nat">N. 2 ESCENA</span><span class="numero lit">N. 2 ESCENA</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Dzhonni, skorey, Dzhonni, bïstrey,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shchyotka, melkay.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyetay, chist,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ubiray, toropis, podmyetay.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Dzhonni, skorey, Dzhonni, bïstrey,</span></div><div class="c" lang="ca"><span class="vers nat">Johnny, més ràpid, Johnny, més de pressa,</span><span class="vers lit">Johnny, més ràpid, Johnny, més de pressa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"><span class="vers nat">un visitant és a la porta.</span><span class="vers lit">visitant està a la porta.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shchyotka, melkay.</span></div><div class="c" lang="ca"><span class="vers nat">Escombra, escombra.</span><span class="vers lit">Escombra, escombra.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyetay, chist,</span></div><div class="c" lang="ca"><span class="vers nat">Drap, vola, net,</span><span class="vers lit">Drap, vola, net,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ubiray, toropis, podmyetay.</span></div><div class="c" lang="ca"><span class="vers nat">recull, afanya&#x27;t, escombra.</span><span class="vers lit">recull, afanya&#x27;t, escombra.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TENOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Fritskhen, skorey, Minkhen, bïstrey,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Mïlo, skolzi, shvarba, myeti vsyo,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">TENOR</span></div><div class="c" lang="ca"><span class="personatge nat">TENOR</span><span class="personatge lit">TENOR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Fritskhen, skorey, Minkhen, bïstrey,</span></div><div class="c" lang="ca"><span class="vers nat">Fritchen, més ràpid, Minchen, més de pressa,</span><span class="vers lit">Fritchen, més ràpid, Minchen, més de pressa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"><span class="vers nat">un visitant és a la porta.</span><span class="vers lit">visitant està a la porta.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Mïlo, skolzi, shvarba, myeti vsyo,</span></div><div class="c" lang="ca"><span class="vers nat">Milo, llisca, escombra, neteja tot,</span><span class="vers lit">Milo, llisca, escombra, neteja tot,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"><span class="vers nat">que com una polseta jeu al camí.</span><span class="vers lit">que com polseta jeu al camí.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Mïlo, skolzi, shvarba, myeti vsyo,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Enni, druzhnyey, Minni,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bodrey posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Enni, druzhnyey, Minni,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bodrey posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Mïlo, skolzi, shvarba, myeti vsyo,</span></div><div class="c" lang="ca"><span class="vers nat">Milo, llisca, escombra, neteja tot,</span><span class="vers lit">Milo, llisca, escombra, neteja tot,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"><span class="vers nat">que com una polseta jeu al camí.</span><span class="vers lit">que com polseta jeu al camí.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Enni, druzhnyey, Minni,</span></div><div class="c" lang="ca"><span class="vers nat">Enni, més amigable, Minni,</span><span class="vers lit">Enni, més amigable, Minni,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bodrey posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"><span class="vers nat">més alegre, un visitant és a la porta.</span><span class="vers lit">més alegre visitant està a la porta.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Enni, druzhnyey, Minni,</span></div><div class="c" lang="ca"><span class="vers nat">Enni, més amigable, Minni,</span><span class="vers lit">Enni, més amigable, Minni,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">bodrey posetityel stoit u dvyerey.</span></div><div class="c" lang="ca"><span class="vers nat">més alegre, un visitant és a la porta.</span><span class="vers lit">més alegre visitant està a la porta.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge" id="m1"><div class="o" lang="ru-Latn"><span class="personatge">TOMMI</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kuda vï toropityes, peshaya konnitsa?</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Guber, shto-li, za vami gonitsya?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge" id="m1"><div class="o" lang="ru-Latn"><span class="personatge">TOMMI</span></div><div class="c" lang="ca"><span class="personatge nat">TOMMI</span><span class="personatge lit">TOMMI</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kuda vï toropityes, peshaya konnitsa?</span></div><div class="c" lang="ca"><span class="vers nat">On aneu tan de pressa, cavalleria a peu?</span><span class="vers lit">On us afanyeu, cavalleria a peu?</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Guber, shto-li, za vami gonitsya?</span></div><div class="c" lang="ca"><span class="vers nat">Guber, què és el que us persegueix?</span><span class="vers lit">Guber, què és, darrere vostre corre?</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">UPRAVLYAYUSHCHIY</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stoit u dvyerey byezrabotitsa s</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zhelyeznïm oskalyennïm rtom.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto spravitsya s nyey nye zabotitsya,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ochutitsya vmig za bortom.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">UPRAVLYAYUSHCHIY</span></div><div class="c" lang="ca"><span class="personatge nat">EL DIRECTOR</span><span class="personatge lit">EL DIRECTOR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stoit u dvyerey byezrabotitsa s</span></div><div class="c" lang="ca"><span class="vers nat">És a la porta la desocupació amb</span><span class="vers lit">Està a la porta la desocupació amb</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zhelyeznïm oskalyennïm rtom.</span></div><div class="c" lang="ca"><span class="vers nat">una boca de ferro somrient.</span><span class="vers lit">boca de ferro somrient.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto spravitsya s nyey nye zabotitsya,</span></div><div class="c" lang="ca"><span class="vers nat">Qui no s&#x27;hi ocupa amb ella,</span><span class="vers lit">Qui amb ella no s&#x27;ocupa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ochutitsya vmig za bortom.</span></div><div class="c" lang="ca"><span class="vers nat">es trobarà a l&#x27;instant fora de bord.</span><span class="vers lit">trobarà a l&#x27;instant fora de bord.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyeti, shchyotka, myeti vsyo,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyeti, shchyotka, myeti vsyo,</span></div><div class="c" lang="ca"><span class="vers nat">Drap, vola, escombra, neteja tot,</span><span class="vers lit">Drap, vola, escombra, neteja tot,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"><span class="vers nat">que com una polseta jeu al camí.</span><span class="vers lit">que com polseta jeu al camí.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">UPRAVLYAYUSHCHIY</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Millionï na ulitsakh topchutsya byez khleba,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">byez krova, byez sil.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto khochet popast v eto obshchestvo,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">togo b ya spyeshit poprosil.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">UPRAVLYAYUSHCHIY</span></div><div class="c" lang="ca"><span class="personatge nat">EL DIRECTOR</span><span class="personatge lit">EL DIRECTOR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Millionï na ulitsakh topchutsya byez khleba,</span></div><div class="c" lang="ca"><span class="vers nat">Milions pels carrers es calpegen sense pa,</span><span class="vers lit">Milions als carrers es calpegen sense pa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">byez krova, byez sil.</span></div><div class="c" lang="ca"><span class="vers nat">sense sang, sense forces.</span><span class="vers lit">sense sang, sense forces.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto khochet popast v eto obshchestvo,</span></div><div class="c" lang="ca"><span class="vers nat">Qui vulgui entrar en aquesta societat,</span><span class="vers lit">Qui vulgui entrar en aquesta societat,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">togo b ya spyeshit poprosil.</span></div><div class="c" lang="ca"><span class="vers nat">a aquest jo l&#x27;hi demanaria de pressa.</span><span class="vers lit">a aquest jo l&#x27;hi demanaria de pressa.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyeti, shchyotka, myeti vsyo,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyeti, shchyotka, myeti vsyo,</span></div><div class="c" lang="ca"><span class="vers nat">Drap, vola, escombra, neteja tot,</span><span class="vers lit">Drap, vola, escombra, neteja tot,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pïlinkoy lyezhit na puti.</span></div><div class="c" lang="ca"><span class="vers nat">que jeuen al camí com una brossa.</span><span class="vers lit">que com brossa jeuen al camí.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">UPRAVLYAYUSHCHIY</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">UPRAVLYAYUSHCHIY</span></div><div class="c" lang="ca"><span class="personatge nat">EL DIRECTOR</span><span class="personatge lit">EL DIRECTOR</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stoit u dvyerey byezrabotitsa s</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zhelyeznïm oskalyennïm rtom.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto past yey zatknut nye zabotitsya</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ochutitsya vmig za bortom.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Stoit u dvyerey byezrabotitsa s</span></div><div class="c" lang="ca"><span class="vers nat">Hi ha a la porta una aturista amb</span><span class="vers lit">Hi ha a la porta una aturista amb</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zhelyeznïm oskalyennïm rtom.</span></div><div class="c" lang="ca"><span class="vers nat">una boca de ferro somrient.</span><span class="vers lit">una boca de ferro somrient.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kto past yey zatknut nye zabotitsya</span></div><div class="c" lang="ca"><span class="vers nat">Qui no s&#x27;ocupi de tapar-li la boca</span><span class="vers lit">Qui no s&#x27;ocupi de tapar-li la boca</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ochutitsya vmig za bortom.</span></div><div class="c" lang="ca"><span class="vers nat">es trobarà de seguida fora.</span><span class="vers lit">es trobarà de seguida fora.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyeti, shchyotka, myeti vsyo,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pribïlyam lyezhit na puti.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tryapka, lyeti, shchyotka, myeti vsyo,</span></div><div class="c" lang="ca"><span class="vers nat">Trap, escombra, raspall, tot el que</span><span class="vers lit">Trap, escombra, raspall, tot el que</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">shto pribïlyam lyezhit na puti.</span></div><div class="c" lang="ca"><span class="vers nat">jeu al camí com una brossa.</span><span class="vers lit">jeu al camí com una brossa.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero" id="m2"><div class="o" lang="ru-Latn"><span class="numero">No.3 Pesenka arkhitektora Arkhitektor</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-numero" id="m2"><div class="o" lang="ru-Latn"><span class="numero">No.3 Pesenka arkhitektora Arkhitektor</span></div><div class="c" lang="ca"><span class="numero nat">N. 3 Cançó de l&#x27;arquitecte L&#x27;arquitecte</span><span class="numero lit">N. 3 Cançó de l&#x27;arquitecte L&#x27;arquitecte</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Postavte syuda etot tsennïy gruz,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nomyer ubat &quot;a la russe&quot;.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya k russkomu stilyu davno privïk,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">no sdyes ostanovitsya bolshevik.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;ARQUITECTE</span><span class="personatge lit">L&#x27;ARQUITECTE</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Postavte syuda etot tsennïy gruz,</span></div><div class="c" lang="ca"><span class="vers nat">Poseu aquí aquesta valuosa càrrega,</span><span class="vers lit">Poseu aquí aquesta valuosa càrrega,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nomyer ubat &quot;a la russe&quot;.</span></div><div class="c" lang="ca"><span class="vers nat">el número «a la russa».</span><span class="vers lit">el número «a la russa».</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya k russkomu stilyu davno privïk,</span></div><div class="c" lang="ca"><span class="vers nat">Fa temps que m&#x27;he acostumat a l&#x27;estil rus,</span><span class="vers lit">Fa temps que m&#x27;he acostumat a l&#x27;estil rus,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">no sdyes ostanovitsya bolshevik.</span></div><div class="c" lang="ca"><span class="vers nat">però aquí s&#x27;aturarà un bolxevic.</span><span class="vers lit">però aquí s&#x27;aturarà un bolxevic.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Bolshevik, bolshevik.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Bolshevik, bolshevik.</span></div><div class="c" lang="ca"><span class="vers nat">Bolxevic, bolxevic.</span><span class="vers lit">Bolxevic, bolxevic.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ni kapli nye strashno, nichut nye opasno:</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">oni rasplachivayutsya pryeskrasno!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;ARQUITECTE</span><span class="personatge lit">L&#x27;ARQUITECTE</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ni kapli nye strashno, nichut nye opasno:</span></div><div class="c" lang="ca"><span class="vers nat">No tinc ni una mica de por, no és gens perillós:</span><span class="vers lit">No tinc ni una mica de por, no és gens perillós:</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">oni rasplachivayutsya pryeskrasno!</span></div><div class="c" lang="ca"><span class="vers nat">es paguen de manera excel·lent!</span><span class="vers lit">es paguen de manera excel·lent!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">BAS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Yasno!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">BAS</span></div><div class="c" lang="ca"><span class="personatge nat">BAS</span><span class="personatge lit">BAS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Yasno!</span></div><div class="c" lang="ca"><span class="vers nat">Clarament!</span><span class="vers lit">Clarament!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shtob srazu surovïy zhilyets obmyak,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">razvyesim lyubimïy im krasnïy mak.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shotb vsyakïy konyets polozhit vrazhdye,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">povesim povsyudu portretï vozhdyey.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V protivovyes bolshevistskoy zarazye podsunyem</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yemu velikovo knyaznya.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Rasstavim pobolshe povsyudu kustarshchinï,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ona imi vsyudu v Evorpe rastashchyena.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vot kruzhku yemu dlya khlebnogo kvasu –</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">oni yego vïpivayut massu.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tyeper elektricheskaya chesalka –</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v Rossii lyubyat po tri chasa.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shtob mïsli shli ni shatko, ni valko, yazïk,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zatïlok i spinu chesat.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;ARQUITECTE</span><span class="personatge lit">L&#x27;ARQUITECTE</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shtob srazu surovïy zhilyets obmyak,</span></div><div class="c" lang="ca"><span class="vers nat">Perquè el rígid habitant es torni tou de seguida,</span><span class="vers lit">Perquè el rígid habitant es torni tou de seguida,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">razvyesim lyubimïy im krasnïy mak.</span></div><div class="c" lang="ca"><span class="vers nat">penjarem la seva estimada rosella vermella.</span><span class="vers lit">penjarem la seva estimada rosella vermella.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shotb vsyakïy konyets polozhit vrazhdye,</span></div><div class="c" lang="ca"><span class="vers nat">Perquè tota hostilitat posi fi a qualsevol final,</span><span class="vers lit">Perquè tota hostilitat posi fi a qualsevol final,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">povesim povsyudu portretï vozhdyey.</span></div><div class="c" lang="ca"><span class="vers nat">penjarem arreu els retrats dels líders.</span><span class="vers lit">penjarem arreu els retrats dels líders.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V protivovyes bolshevistskoy zarazye podsunyem</span></div><div class="c" lang="ca"><span class="vers nat">Com a contrapeso a la plaga bolxevic, li posarem</span><span class="vers lit">Com a contrapeso a la plaga bolxevic, li posarem</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yemu velikovo knyaznya.</span></div><div class="c" lang="ca"><span class="vers nat">el gran príncep.</span><span class="vers lit">el gran príncep.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Rasstavim pobolshe povsyudu kustarshchinï,</span></div><div class="c" lang="ca"><span class="vers nat">Posarem arreu molta artesania,</span><span class="vers lit">Posarem arreu molta artesania,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ona imi vsyudu v Evorpe rastashchyena.</span></div><div class="c" lang="ca"><span class="vers nat">que ells han estès per tota Europa.</span><span class="vers lit">que ells han estès per tota Europa.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Vot kruzhku yemu dlya khlebnogo kvasu –</span></div><div class="c" lang="ca"><span class="vers nat">Aquí, una gerra per a la cervesa de pa –</span><span class="vers lit">Aquí, una gerra per a la cervesa de pa –</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">oni yego vïpivayut massu.</span></div><div class="c" lang="ca"><span class="vers nat">en beuen una massa.</span><span class="vers lit">en beuen una massa.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tyeper elektricheskaya chesalka –</span></div><div class="c" lang="ca"><span class="vers nat">Ara, una raspalladora elèctrica –</span><span class="vers lit">Ara, una raspalladora elèctrica –</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v Rossii lyubyat po tri chasa.</span></div><div class="c" lang="ca"><span class="vers nat">a Rússia els agrada durant tres hores.</span><span class="vers lit">a Rússia els agrada durant tres hores.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shtob mïsli shli ni shatko, ni valko, yazïk,</span></div><div class="c" lang="ca"><span class="vers nat">Perquè els pensaments vagin amb fermesa, la llengua,</span><span class="vers lit">Perquè els pensaments vagin amb fermesa, la llengua,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">zatïlok i spinu chesat.</span></div><div class="c" lang="ca"><span class="vers nat">el clatell i l&#x27;esquena, raspallar.</span><span class="vers lit">el clatell i l&#x27;esquena, raspallar.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">BAS</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Maestro, o russkikh v rabochyem</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vyeddinge khodyat drugiye svyedenya:</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tam nyet bolshe myesta ni lyeni, ni skuki,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">u nikh na rabotu cheshutsya ruki.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">BAS</span></div><div class="c" lang="ca"><span class="personatge nat">BAS</span><span class="personatge lit">BAS</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Maestro, o russkikh v rabochyem</span></div><div class="c" lang="ca"><span class="vers nat">Mestre, entre els russos, en la vida laboral</span><span class="vers lit">Mestre, dels russos en la laboral</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vyeddinge khodyat drugiye svyedenya:</span></div><div class="c" lang="ca"><span class="vers nat">corren altres notícies:</span><span class="vers lit">corren altres notícies:</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tam nyet bolshe myesta ni lyeni, ni skuki,</span></div><div class="c" lang="ca"><span class="vers nat">allà no hi ha lloc ni per a la mandra ni per a l&#x27;avorriment,</span><span class="vers lit">allà no hi ha més lloc ni per a la mandra ni per a l&#x27;avorriment,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">u nikh na rabotu cheshutsya ruki.</span></div><div class="c" lang="ca"><span class="vers nat">a ells els piquen les mans de ganes de treballar.</span><span class="vers lit">a ells per al treball es piquen les mans.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tsïts! Molchat!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Eto rasprostranyayet bolshevistskaya pyechat.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ukrasim vsyo, shtob popast yemu v tochku,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">girlyandoy serpochkov i molotochkov.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uborka zakonchyena &quot;a la russe&quot;,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">byezmolvnaya shir i byezmernaya grust.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tyeper, kak po-russki govoritsya,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pozhaluyte mïtsya, strichsya i britsya!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">ARKHITEKTOR</span></div><div class="c" lang="ca"><span class="personatge nat">L&#x27;ARQUITECTE</span><span class="personatge lit">L&#x27;ARQUITECTE</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tsïts! Molchat!</span></div><div class="c" lang="ca"><span class="vers nat">Tss! Silenci!</span><span class="vers lit">Tss! Silenci!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Eto rasprostranyayet bolshevistskaya pyechat.</span></div><div class="c" lang="ca"><span class="vers nat">Això ho difon la premsa bolxevic.</span><span class="vers lit">Això difon la premsa bolxevic.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ukrasim vsyo, shtob popast yemu v tochku,</span></div><div class="c" lang="ca"><span class="vers nat">Adornem-ho tot, per encertar-hi de ple,</span><span class="vers lit">Adornem-ho tot, per encertar-hi de ple,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">girlyandoy serpochkov i molotochkov.</span></div><div class="c" lang="ca"><span class="vers nat">amb una garlanda de falçs i martells.</span><span class="vers lit">amb una garlanda de falçs i martells.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Uborka zakonchyena &quot;a la russe&quot;,</span></div><div class="c" lang="ca"><span class="vers nat">L&#x27;adornament s&#x27;ha acabat &quot;a la russa&quot;:</span><span class="vers lit">L&#x27;adornament s&#x27;ha acabat &quot;a la russa&quot;,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">byezmolvnaya shir i byezmernaya grust.</span></div><div class="c" lang="ca"><span class="vers nat">espai immens i tristesa infinita.</span><span class="vers lit">espai mut i tristesa sense mesura.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tyeper, kak po-russki govoritsya,</span></div><div class="c" lang="ca"><span class="vers nat">Ara, com es diu en rus,</span><span class="vers lit">Ara, com en rus es diu,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pozhaluyte mïtsya, strichsya i britsya!</span></div><div class="c" lang="ca"><span class="vers nat">que es rentin, es pentinin i s&#x27;afaitin!</span><span class="vers lit">que es rentin, es pentinin i s&#x27;afaitin!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zhivey, zhivey, konchayte skorey!</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Posetitel stoit u dvyerey!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">COR</span><span class="personatge lit">COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Zhivey, zhivey, konchayte skorey!</span></div><div class="c" lang="ca"><span class="vers nat">De pressa, de pressa, acabeu aviat!</span><span class="vers lit">De pressa, de pressa, acabeu aviat!</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Posetitel stoit u dvyerey!</span></div><div class="c" lang="ca"><span class="vers nat">El client és a la porta!</span><span class="vers lit">El visitant és a la porta!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.4 Stsena s amerikantsem</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.4 Stsena s amerikantsem</span></div><div class="c" lang="ca"><span class="numero nat">NÚM. 4 Escena amb l&#x27;americà</span><span class="numero lit">NÚM. 4 Escena amb l&#x27;americà</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.5 Pesenka Mayofelya</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.5 Pesenka Mayofelya</span></div><div class="c" lang="ca"><span class="numero nat">NÚM. 5 Cançó de Mayofeli</span><span class="numero lit">NÚM. 5 Cançó de Mayofeli</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">MAYOFEL</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">1. Avtomobil &quot;Serebryanaya pulya&quot;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pobil rekord vsyemirnoy bïstrotï,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vletyev na tryek, kak babochka v iyule,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vzletayet na drozhashchiye tsvyetï,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vsyokh konkurentov tshchetnïye potugi</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yemu dano na gibel obrekat,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yego dvizhenya ,moshchnï i uprugi,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i eto nashey firmï fabrikat.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">MAYOFEL</span></div><div class="c" lang="ca"><span class="personatge nat">MAYOFEL</span><span class="personatge lit">MAYOFEL</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">1. Avtomobil &quot;Serebryanaya pulya&quot;</span></div><div class="c" lang="ca"><span class="vers nat">1. L&#x27;automòbil &quot;Bala de Plata&quot;</span><span class="vers lit">1. L&#x27;automòbil &quot;Bala de Plata&quot;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pobil rekord vsyemirnoy bïstrotï,</span></div><div class="c" lang="ca"><span class="vers nat">va batre el rècord de velocitat mundial,</span><span class="vers lit">va batre el rècord de la velocitat mundial,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vletyev na tryek, kak babochka v iyule,</span></div><div class="c" lang="ca"><span class="vers nat">com una papallona a l&#x27;agost, va entrar en tercera,</span><span class="vers lit">com una papallona a l&#x27;agost, va entrar en tercera,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vzletayet na drozhashchiye tsvyetï,</span></div><div class="c" lang="ca"><span class="vers nat">s&#x27;enlaira amb les llumetes tremoloses,</span><span class="vers lit">s&#x27;enlaira amb les llumetes tremoloses,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vsyokh konkurentov tshchetnïye potugi</span></div><div class="c" lang="ca"><span class="vers nat">els intents vanitosos de tots els competidors</span><span class="vers lit">de tots els competidors els intents vanitosos</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yemu dano na gibel obrekat,</span></div><div class="c" lang="ca"><span class="vers nat">li és donat condemnar-los a la ruïna,</span><span class="vers lit">li és donat condemnar-los a la ruïna,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">yego dvizhenya ,moshchnï i uprugi,</span></div><div class="c" lang="ca"><span class="vers nat">els seus moviments són potents i elàstics,</span><span class="vers lit">els seus moviments són potents i elàstics,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i eto nashey firmï fabrikat.</span></div><div class="c" lang="ca"><span class="vers nat">i això és un producte de la nostra firma.</span><span class="vers lit">i això és de la nostra firma el producte.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">2. Pïkhtit vdali otstavnoy Byuik</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i tyayetsya za nim ulitkoy Ford.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya byez truda vsyekh na golovu byu ikh</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i stavlyu za rekordami rekord. Avtomovbil</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">&quot;Serebryanaya pulya&quot;</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pobil rekord vsyemirnoy bïstrotï,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vlyetev na tryek, kak babochka b iyule,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vzletayet na drozhashchiye tsvyetï.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">2. Pïkhtit vdali otstavnoy Byuik</span></div><div class="c" lang="ca"><span class="vers nat">2. Bufa lluny el Buick retardat</span><span class="vers lit">2. Bufa lluny el Buick retardat</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i tyayetsya za nim ulitkoy Ford.</span></div><div class="c" lang="ca"><span class="vers nat">i el Ford s&#x27;arrossega darrere seu com un caragol.</span><span class="vers lit">i el Ford s&#x27;arrossega darrere seu com un caragol.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya byez truda vsyekh na golovu byu ikh</span></div><div class="c" lang="ca"><span class="vers nat">Jo, sense esforç, els guanyo a tots per un cap</span><span class="vers lit">Jo, sense esforç, a tots els guanyo per un cap</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">i stavlyu za rekordami rekord. Avtomovbil</span></div><div class="c" lang="ca"><span class="vers nat">i bato rècord rere rècord. L&#x27;automòbil</span><span class="vers lit">i poso per darrere de rècord el rècord. L&#x27;automòbil</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">&quot;Serebryanaya pulya&quot;</span></div><div class="c" lang="ca"><span class="vers nat">&quot;Bala de Plata&quot;</span><span class="vers lit">&quot;Bala de Plata&quot;</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">pobil rekord vsyemirnoy bïstrotï,</span></div><div class="c" lang="ca"><span class="vers nat">va batre el rècord de velocitat mundial,</span><span class="vers lit">va batre el rècord de la velocitat mundial,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vlyetev na tryek, kak babochka b iyule,</span></div><div class="c" lang="ca"><span class="vers nat">Vola sobre el tres, com una papallona que gira,</span><span class="vers lit">Vola sobre el tres, com una papallona que gira,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">vzletayet na drozhashchiye tsvyetï.</span></div><div class="c" lang="ca"><span class="vers nat">s&#x27;enlaira cap a les flors tremoloses.</span><span class="vers lit">s&#x27;enlaira cap a les tremoloses flors.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.6 Zvonki po telefonu</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.6 Zvonki po telefonu</span></div><div class="c" lang="ca"><span class="numero nat">Núm. 6 Sonant per telèfon</span><span class="numero lit">Núm. 6 Sonant per telèfon</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Allo, vinovat. Apparat polpryedstva?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"><span class="personatge nat">SEMION</span><span class="personatge lit">SEMION</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(parlat)</span><span class="acotacio lit">(parlat)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Allo, vinovat. Apparat polpryedstva?</span></div><div class="c" lang="ca"><span class="vers nat">Al·lo, disculpi. Aparell de semàfor?</span><span class="vers lit">Al·lo, culpable. Aparell de semàfor?</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">STARUSHKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shto? Ot mozolyey vyerneysheye sredstvo.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">STARUSHKA</span></div><div class="c" lang="ca"><span class="personatge nat">STARUSHKA</span><span class="personatge lit">STARUSHKA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Shto? Ot mozolyey vyerneysheye sredstvo.</span></div><div class="c" lang="ca"><span class="vers nat">Què? Un remei infal·lible per a les berrugues.</span><span class="vers lit">Què? De les berrugues el més corbat remei.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kakiye mozoli?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"><span class="personatge nat">SEMION</span><span class="personatge lit">SEMION</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(parlat)</span><span class="acotacio lit">(parlat)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kakiye mozoli?</span></div><div class="c" lang="ca"><span class="vers nat">Quines berrugues?</span><span class="vers lit">Quines berrugues?</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">STARUSHKA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O da, udalyayu v srok i byez boli.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">STARUSHKA</span></div><div class="c" lang="ca"><span class="personatge nat">STARUSHKA</span><span class="personatge lit">STARUSHKA</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">O da, udalyayu v srok i byez boli.</span></div><div class="c" lang="ca"><span class="vers nat">Oh sí, les elimino en el termini i sense dolor.</span><span class="vers lit">Oh sí, elimino en termini i sense dolor.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Prostite, grazhdanka.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya kak budto nomyer vash peryeputal.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Eto knopka menya podkachala. Nachnyom snachala.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Poprobuyu snova. Trinadtsat dvyesti.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nu-ka, kakiye polpryedstve vyesti?</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"><span class="personatge nat">SEMION</span><span class="personatge lit">SEMION</span></div></div>
+<div class="fila f-acotacio"><div class="o" lang="ru-Latn"></div><div class="c" lang="ca"><span class="acotacio nat">(parlat)</span><span class="acotacio lit">(parlat)</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Prostite, grazhdanka.</span></div><div class="c" lang="ca"><span class="vers nat">Perdoni, ciutadana.</span><span class="vers lit">Perdoni, ciutadana.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ya kak budto nomyer vash peryeputal.</span></div><div class="c" lang="ca"><span class="vers nat">Sembla que he marcat malament el seu número.</span><span class="vers lit">Jo com si el seu número hagués marcat malament.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Eto knopka menya podkachala. Nachnyom snachala.</span></div><div class="c" lang="ca"><span class="vers nat">El botó m&#x27;ha jugat una mala passada. Comencem de nou.</span><span class="vers lit">Aquest botó m&#x27;ha aixecat. Comencem de nou.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Poprobuyu snova. Trinadtsat dvyesti.</span></div><div class="c" lang="ca"><span class="vers nat">Provaré de nou. Cent trenta-dos.</span><span class="vers lit">Provaré de nou. Cent trenta-dos.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Nu-ka, kakiye polpryedstve vyesti?</span></div><div class="c" lang="ca"><span class="vers nat">A veure, quins semàfors ha tret?</span><span class="vers lit">A veure, quins semàfors ha tret?</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">GOLOS IZ RUPORA</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Allo! Dyezhurnïy okhrannogo vzvoda</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">u dyuralyuminiyevogo zavoda.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">GOLOS IZ RUPORA</span></div><div class="c" lang="ca"><span class="personatge nat">VEU DEL RUPOR</span><span class="personatge lit">VEU DEL RUPOR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Allo! Dyezhurnïy okhrannogo vzvoda</span></div><div class="c" lang="ca"><span class="vers nat">Al·lo! Guàrdia de la guàrdia de seguretat</span><span class="vers lit">Al·lo! Guàrdia de la guàrdia de seguretat</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">u dyuralyuminiyevogo zavoda.</span></div><div class="c" lang="ca"><span class="vers nat">de la fàbrica de duralumini.</span><span class="vers lit">de la fàbrica de duralumini.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.7 Pesenka Semyona</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.7 Pesenka Semyona</span></div><div class="c" lang="ca"><span class="numero nat">Núm. 7 Cançó de Semió</span><span class="numero lit">Núm. 7 Cançó de Semió</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Sovyetskiy Soyuz – strana moikh dnyey,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nikovo nye boyus ya s nyey.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tam lyudi pryamey i proshche,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chyem zdyes, rabota – ikh doblyest i chest.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tebya ostoyast na sotnyakh frontov</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tam kazhdïy rabochiy gotov.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tam krepkuyu vlast v rabochikh rukakh ni vïbit,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ni vïkrast nikak.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON</span></div><div class="c" lang="ca"><span class="personatge nat">SEMION</span><span class="personatge lit">SEMION</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Sovyetskiy Soyuz – strana moikh dnyey,</span></div><div class="c" lang="ca"><span class="vers nat">La Unió Soviètica és el país dels meus dies,</span><span class="vers lit">La Unió Soviètica – país dels meus dies,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">nikovo nye boyus ya s nyey.</span></div><div class="c" lang="ca"><span class="vers nat">no temo ningú amb ella.</span><span class="vers lit">ningú no temo jo amb ella.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tam lyudi pryamey i proshche,</span></div><div class="c" lang="ca"><span class="vers nat">Allà la gent és més directa i senzilla</span><span class="vers lit">Allà gent més directa i més senzilla</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">chyem zdyes, rabota – ikh doblyest i chest.</span></div><div class="c" lang="ca"><span class="vers nat">que aquí; la feina és la seva glòria i honor.</span><span class="vers lit">que aquí, feina – la seva glòria i honor.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tebya ostoyast na sotnyakh frontov</span></div><div class="c" lang="ca"><span class="vers nat">Et defensarà en centenars de fronts</span><span class="vers lit">Et defensaran en centenars de fronts</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tam kazhdïy rabochiy gotov.</span></div><div class="c" lang="ca"><span class="vers nat">allà cada treballador està preparat.</span><span class="vers lit">allà cada treballador està preparat.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tam krepkuyu vlast v rabochikh rukakh ni vïbit,</span></div><div class="c" lang="ca"><span class="vers nat">Allà el poder ferm, en mans dels treballadors, ni s&#x27;arrencarà</span><span class="vers lit">Allà el poder ferm en mans dels treballadors ni arrencar</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ni vïkrast nikak.</span></div><div class="c" lang="ca"><span class="vers nat">ni robar de cap manera.</span><span class="vers lit">ni robar de cap manera.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON I KHOR</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ni vïbit,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ni vïkrast nikak. Sovyetskiy Soyuz –</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">strana moikh dnyey, nichevo tebye radostnyey nyet.</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">SEMYON I KHOR</span></div><div class="c" lang="ca"><span class="personatge nat">SEMION I COR</span><span class="personatge lit">SEMION I COR</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Ni vïbit,</span></div><div class="c" lang="ca"><span class="vers nat">Ni arrencar,</span><span class="vers lit">Ni arrencar,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">ni vïkrast nikak. Sovyetskiy Soyuz –</span></div><div class="c" lang="ca"><span class="vers nat">ni robar de cap manera. La Unió Soviètica –</span><span class="vers lit">ni robar de cap manera. La Unió Soviètica –</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">strana moikh dnyey, nichevo tebye radostnyey nyet.</span></div><div class="c" lang="ca"><span class="vers nat">el país dels meus dies, no n&#x27;hi ha cap de més alegre per a tu.</span><span class="vers lit">país dels meus dies, res més alegre per a tu no hi ha.</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.8 Duet Semyona i Yegor</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.8 Duet Semyona i Yegor</span></div><div class="c" lang="ca"><span class="numero nat">Núm. 8 Duet de Semió i Iegó</span><span class="numero lit">Núm. 8 Duet de Semió i Iegó</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">YEGOR I SEMYON</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V strane vrazhdebnïkh liliputov stomi,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">boytsï vyelikh dnyey,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kak sosnï, lapï pyereputav,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">semyenïkh blizhe i rodnyey.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tï pomnish li,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tovarishch starïy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kronshtadskiy lyod,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kursantov vzvod,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tï pomnish dyelo pod Samaroy,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tyeper tam nash gigant zavod.</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak sosnï, lapï pyereputav,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">stoim, boytsï vyelikikh dnyey,</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v strane vrazhdebnïkh liliputov</span></div><div class="c" lang="ca"></div></div>
-<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">semyenïkh blizhe i rodnyey!</span></div><div class="c" lang="ca"></div></div>
+<div class="fila f-personatge"><div class="o" lang="ru-Latn"><span class="personatge">YEGOR I SEMYON</span></div><div class="c" lang="ca"><span class="personatge nat">EGOR I SEMION</span><span class="personatge lit">EGOR I SEMION</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">V strane vrazhdebnïkh liliputov stomi,</span></div><div class="c" lang="ca"><span class="vers nat">Al país dels liliputs hostils, cansats,</span><span class="vers lit">Al país dels liliputs hostils cansats,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">boytsï vyelikh dnyey,</span></div><div class="c" lang="ca"><span class="vers nat">temen els grans dies,</span><span class="vers lit">temen els grans dies,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kak sosnï, lapï pyereputav,</span></div><div class="c" lang="ca"><span class="vers nat">com pins, amb les branques entrellaçades,</span><span class="vers lit">com pins, les branques entrellaçant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">semyenïkh blizhe i rodnyey.</span></div><div class="c" lang="ca"><span class="vers nat">més a prop i més properes que les de Semyon.</span><span class="vers lit">de Semyon més a prop i més properes.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Tï pomnish li,</span></div><div class="c" lang="ca"><span class="vers nat">T&#x27;ho recordes,</span><span class="vers lit">Tu recordes si,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tovarishch starïy,</span></div><div class="c" lang="ca"><span class="vers nat">company vell,</span><span class="vers lit">company vell,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kronshtadskiy lyod,</span></div><div class="c" lang="ca"><span class="vers nat">el gel de Kronstadt,</span><span class="vers lit">gel de Kronstadt,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">kursantov vzvod,</span></div><div class="c" lang="ca"><span class="vers nat">la tropa de cadets,</span><span class="vers lit">de cadets la tropa,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tï pomnish dyelo pod Samaroy,</span></div><div class="c" lang="ca"><span class="vers nat">t&#x27;ho recordes, l&#x27;acció a Samara,</span><span class="vers lit">tu recordes si l&#x27;acció sota Samara,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">tyeper tam nash gigant zavod.</span></div><div class="c" lang="ca"><span class="vers nat">ara hi ha la nostra fàbrica gegant.</span><span class="vers lit">ara allà el nostre gegant fàbrica.</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">Kak sosnï, lapï pyereputav,</span></div><div class="c" lang="ca"><span class="vers nat">Com pins, entrellaçant les branques,</span><span class="vers lit">Com pins, branques entrellaçant,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">stoim, boytsï vyelikikh dnyey,</span></div><div class="c" lang="ca"><span class="vers nat">restem, temerosos dels grans dies,</span><span class="vers lit">restem, temerosos dels grans dies,</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">v strane vrazhdebnïkh liliputov</span></div><div class="c" lang="ca"><span class="vers nat">al país dels liliputs hostils</span><span class="vers lit">al país dels liliputs hostils</span></div></div>
+<div class="fila f-vers"><div class="o" lang="ru-Latn"><span class="vers">semyenïkh blizhe i rodnyey!</span></div><div class="c" lang="ca"><span class="vers nat">més a prop i més properes que les de Semyon!</span><span class="vers lit">de Semyon més a prop i més properes!</span></div></div>
 <div class="fila buit" aria-hidden="true"></div>
-<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.9 Shestviye modeley</span></div><div class="c" lang="ca"></div></div></div>
+<div class="fila f-numero"><div class="o" lang="ru-Latn"><span class="numero">No.9 Shestviye modeley</span></div><div class="c" lang="ca"><span class="numero nat">N.º 9 Desfilada de models</span><span class="numero lit">N.º 9 Desfilada de models</span></div></div></div>
     </article>
   </div>
 </main>
