@@ -345,6 +345,17 @@ mark.actual { background: var(--accent); color: #fff; }
 #panell-pdf .pdf-titol ~ .pdf-ajuda { margin-top: 10px; font-size: 13px; color: var(--tinta-2); }
 @media screen and (max-width: 860px) { .progres { margin-top: -4px; } }
 
+/* ---------- Suport (Buy Me a Coffee) al final del llibret ---------- */
+.suport { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin: 48px 0 0; padding: 18px 20px; background: var(--paper-2); border-radius: 10px; font-family: var(--sans); font-size: 15px; }
+.suport p { margin: 0; flex: 1 1 260px; color: var(--tinta-2); }
+.suport a { color: var(--paper); background: var(--accent); text-decoration: none; font-weight: 600; border-radius: 8px; padding: 10px 18px; }
+
+/* Botó de suport a la barra lateral, sota «Comunica una errada» */
+.boto-suport { margin-top: -4px; }
+.boto-suport a { display: inline-block; text-align: center; color: var(--paper); background: var(--accent); border-color: var(--accent); font-weight: 600; }
+@media screen and (min-width: 861px) { .boto-suport a { display: block; } }
+.boto-suport a:hover { color: var(--paper); background: var(--accent-2); border-color: var(--accent-2); }
+
 /* ---------- PDF (impressió): capçalera a cada pàgina, fons blanc i sempre dues columnes ---------- */
 .pdf-cap, .pdf-avis { display: none; }
 @page { size: A4; margin: 12mm 15mm 17mm;
@@ -358,7 +369,7 @@ mark.actual { background: var(--accent); color: #fff; }
   }
   body { font-size: 10.5pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   main { max-width: none; padding: 0; }
-  .cap, .presentacio, .barra, .nota-literal, .moments, .index-obra, .boto-contacte { display: none !important; }
+  .cap, .presentacio, .suport, .suport-peu, .barra, .nota-literal, .moments, .index-obra, .boto-contacte { display: none !important; }
   /* Com una taula: la capçalera es repeteix a dalt de cada pàgina */
   main.obra { display: table; width: 100%; table-layout: fixed; }
   .pdf-cap { display: table-header-group; break-inside: avoid; }
