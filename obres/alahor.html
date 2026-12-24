@@ -16,6 +16,7 @@
 </header>
 
 <main class="obra">
+  <div class="pdf-cap"><div class="pdf-cap-fila"><a class="pdf-marca" href="https://operaperllegir.marrameu.cat/"><span class="o-cara">Ò</span>pera per llegir</a><a class="pdf-adreca" href="https://operaperllegir.marrameu.cat/">operaperllegir.marrameu.cat</a></div></div>
   <div class="capcalera-obra">
     <p class="compositor">Gaetano Donizetti</p>
     <h1>Alahor in Granata <span class="t-ca">Alahor a Granada</span></h1>
@@ -47,6 +48,14 @@
           <button type="button" class="ant" aria-label="Resultat anterior" disabled>↑</button>
           <button type="button" class="seg" aria-label="Resultat següent" disabled>↓</button>
         </form>
+        <div class="lloc">
+          <button type="button" class="on-soc" aria-expanded="false" aria-controls="index-barra" hidden><span class="on-text">Índex</span></button>
+          <span class="percentatge" aria-hidden="true"></span>
+          <button type="button" class="obre-pdf" aria-expanded="false" aria-controls="panell-pdf"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14"/></svg>PDF</button>
+          <nav class="panell" id="index-barra" aria-label="Índex de l'obra" hidden></nav>
+          <div class="panell" id="panell-pdf" hidden><p class="pdf-titol">Descarrega el llibret en PDF</p><button type="button" data-pdf="natural">Original + català natural</button><button type="button" data-pdf="literal">Original + català literal</button><p class="pdf-ajuda">S'obrirà la finestra d'impressió: tria-hi «Desa com a PDF».</p></div>
+        </div>
+        <div class="progres" aria-hidden="true"><span></span></div>
       </div>
       <p class="nota-literal">Versió literal: segueix l&#x27;ordre de paraules de l&#x27;original, encara que el català no soni natural. Els títols, els noms i les acotacions són iguals que a la natural.</p>
       <div class="columnes-cap"><div>Italià</div><div>Català<span class="nom-lit"> literal</span></div></div>

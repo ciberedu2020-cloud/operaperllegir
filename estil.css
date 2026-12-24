@@ -83,7 +83,7 @@ a { color: var(--accent); }
 .del-mes .mes[hidden] { display: none; }
 .del-mes .targeta { border-color: transparent; }
 .targeta .motiu { font-family: var(--serif); font-style: italic; font-size: 15px; line-height: 1.3; color: var(--accent); margin-bottom: 4px; }
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
   /* al mòbil la selecció va a dues columnes, perquè no calgui passar 8 targetes grans abans del catàleg */
   .del-mes { padding: 18px 14px 16px; margin-left: -6px; margin-right: -6px; }
   .del-mes .cataleg { grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -168,7 +168,7 @@ h2.totes { font-weight: 400; font-size: clamp(26px, 3.4vw, 34px); line-height: 1
 .sense-ca .fila { grid-template-columns: 1fr; max-width: 640px; }
 .sense-ca .c { display: none; }
 
-@media (max-width: 860px) {
+@media screen and (max-width: 860px) {
   .cap, .peu, main { padding-left: 16px; padding-right: 16px; }
   body { font-size: 17px; }
   .portada { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 40px 0 28px; margin-bottom: 24px; }
@@ -224,14 +224,14 @@ h2.totes { font-weight: 400; font-size: clamp(26px, 3.4vw, 34px); line-height: 1
 .cerca-llibret button:disabled { opacity: .35; cursor: default; }
 mark { background: #f1d78a; color: #22201c; border-radius: 2px; padding: 0 1px; }
 mark.actual { background: var(--accent); color: #fff; }
-.fila { scroll-margin-top: 90px; }
+.fila { scroll-margin-top: calc(var(--barra, 90px) + 8px); }
 .fila.ressaltada { background: color-mix(in srgb, var(--accent) 9%, transparent); box-shadow: -10px 0 0 color-mix(in srgb, var(--accent) 9%, transparent), 10px 0 0 color-mix(in srgb, var(--accent) 9%, transparent); }
 .fila.ressaltada:first-of-type, .fila.ressaltada { border-left: 0; }
 
 /* ---------- Catàleg amb imatge ---------- */
 .targeta img, .targeta .sense-imatge { display: block; width: calc(100% + 36px); margin: -18px -18px 12px; aspect-ratio: 16 / 9; object-fit: cover; object-position: center top; background: var(--paper-2); }
 
-@media (max-width: 860px) {
+@media screen and (max-width: 860px) {
   .presentacio.amb-imatge { grid-template-columns: 1fr; }
   .imatge img { max-height: 260px; }
   .resum p { font-size: 18px; }
@@ -254,7 +254,7 @@ mark.actual { background: var(--accent); color: #fff; }
 .llibret[data-mode="o"] .versio { display: none; }
 /* Botó de la lupa: només al mòbil, on la cerca queda plegada perquè la barra ocupi una sola fila */
 .obre-cerca { display: none; }
-@media (max-width: 860px) {
+@media screen and (max-width: 860px) {
   .barra { gap: 6px; padding-top: 8px; padding-bottom: 8px; }
   .barra .controls { flex: 0 1 auto; }
   .barra .controls button { flex: 1 1 auto; font-size: 13px; padding: 6px 5px; min-height: 38px; }
@@ -262,9 +262,8 @@ mark.actual { background: var(--accent); color: #fff; }
   .obre-cerca[aria-expanded="true"] { background: var(--tinta); color: var(--paper); border-color: var(--tinta); }
   .cerca-llibret { display: none; flex: 1 1 100%; min-width: 0; }
   .barra.cerca-oberta .cerca-llibret { display: flex; }
-  .fila { scroll-margin-top: 120px; }
 }
-@media (max-width: 520px) {
+@media screen and (max-width: 520px) {
   .text { font-size: 16px; }
   .vers { padding-left: .8em; text-indent: -.8em; }
   .acotacio { font-size: 14px; }
@@ -273,7 +272,7 @@ mark.actual { background: var(--accent); color: #fff; }
 
 /* Mòbil amb «Tots dos»: cada vers català just a sota de l'original, en gris, amb tota l'amplada.
    Els noms de personatge, actes i escenes només surten un cop (en català). */
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
   .llibret:not([data-mode="o"]):not([data-mode="c"]) .fila { grid-template-columns: minmax(0, 1fr); }
   .llibret:not([data-mode="o"]):not([data-mode="c"]) .f-vers { margin-bottom: 5px; }
   .llibret:not([data-mode="o"]):not([data-mode="c"]) .f-vers .c { color: var(--tinta-2); font-size: .94em; }
@@ -304,10 +303,95 @@ mark.actual { background: var(--accent); color: #fff; }
 #form-contacte button:disabled { opacity: .5; cursor: default; }
 #form-contacte .resposta { margin: 0; color: var(--tinta); min-height: 1.4em; }
 #form-contacte .resposta.error { color: var(--accent); }
-@media (max-width: 520px) { #form-contacte .parella { grid-template-columns: 1fr; } }
+@media screen and (max-width: 520px) { #form-contacte .parella { grid-template-columns: 1fr; } }
 
 /* ---------- Crèdits i la Ò amb cara (imatge de l'Oriol) ---------- */
 .peu p { margin: 0 0 6px; }
 .peu .credits { color: var(--tinta-3); }
 .o-cara { position: relative; display: inline-block; }
 .o-cara::after { content: "oo" / ""; position: absolute; left: .7em; top: 1.2em; font-size: .25em; letter-spacing: -.03em; line-height: 1; font-variation-settings: "opsz" 96; }
+
+/* ---------- On ets: índex marcat, segona fila de la barra i línia de progrés ---------- */
+.index-obra li a { border-left: 2px solid transparent; padding-left: 8px; margin-left: -10px; }
+.index-obra .n-escena a { padding-left: 20px; }
+.index-obra li.acte-actual a, .index-obra li.actual a { color: var(--accent); }
+.index-obra li.actual a { border-left-color: var(--accent); font-weight: 600; }
+.lateral { padding-left: 10px; margin-left: -10px; }
+.barra { border-bottom: 0; padding-bottom: 0; }
+.lloc { position: relative; flex: 1 1 100%; display: flex; align-items: center; gap: 12px; font-family: var(--sans); font-size: 14px; }
+.lloc > button { font: inherit; color: var(--tinta); background: none; border: 0; padding: 0; min-height: 36px; cursor: pointer; }
+.on-soc { font-weight: 600 !important; text-align: left; min-width: 0; }
+.on-soc[hidden] { display: none; }
+.on-soc::after { content: "" / ""; display: inline-block; width: 6px; height: 6px; margin: 0 4px 3px 9px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.percentatge { color: var(--tinta-3); font-size: 13px; font-variant-numeric: tabular-nums; }
+.lloc > .obre-pdf { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--accent); }
+.lloc > button:hover { color: var(--accent); }
+.progres { flex: 1 1 100%; height: 2px; margin-top: -8px; background: var(--linia); }
+.progres span { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+.panell { position: absolute; top: 100%; z-index: 3; background: var(--paper); border: 1px solid var(--linia); border-radius: 8px; padding: 12px 16px; box-shadow: 0 8px 24px rgb(0 0 0 / .18); }
+.panell[hidden] { display: none; }
+#index-barra { left: 0; width: min(280px, 100%); max-height: 60vh; overflow: auto; overscroll-behavior: contain; }
+#index-barra ol { list-style: none; margin: 0; padding: 0; }
+#index-barra a { display: block; padding: 7px 0; color: var(--tinta-2); text-decoration: none; }
+#index-barra .n-acte a { color: var(--tinta); font-weight: 600; }
+#index-barra li:not(.n-acte) a { padding-left: 14px; }
+#index-barra li.actual a, #index-barra li.acte-actual a, #index-barra a:hover { color: var(--accent); }
+#index-barra li.actual a { font-weight: 600; }
+#panell-pdf { right: 0; width: min(300px, 100%); }
+#panell-pdf p { margin: 0; }
+.pdf-titol { font-weight: 600; }
+#panell-pdf button { display: block; width: 100%; font: inherit; text-align: left; color: var(--tinta); background: var(--paper-2); border: 1px solid var(--linia); border-radius: 6px; padding: 10px 12px; margin-top: 8px; cursor: pointer; }
+#panell-pdf button:hover { border-color: var(--accent); }
+#panell-pdf .pdf-titol ~ .pdf-ajuda { margin-top: 10px; font-size: 13px; color: var(--tinta-2); }
+@media screen and (max-width: 860px) { .progres { margin-top: -4px; } }
+
+/* ---------- PDF (impressió): capçalera a cada pàgina, fons blanc i sempre dues columnes ---------- */
+.pdf-cap, .pdf-avis { display: none; }
+@page { size: A4; margin: 12mm 15mm 17mm;
+  @bottom-left { font: 8pt -apple-system, "Segoe UI", Roboto, sans-serif; color: #6d675d; content: ""; width: 85%; }
+  @bottom-right { font: 8pt -apple-system, "Segoe UI", Roboto, sans-serif; color: #6d675d; content: counter(page) " / " counter(pages); }
+}
+@media print {
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+    --paper: #fff !important; --paper-2: #f6f3ec !important; --tinta: #22201c !important; --tinta-2: #4d4942 !important;
+    --tinta-3: #6d675d !important; --accent: #8c2f2b !important; --accent-2: #a5443d !important; --linia: #ddd5c6 !important; color-scheme: light !important;
+  }
+  body { font-size: 10.5pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  main { max-width: none; padding: 0; }
+  .cap, .presentacio, .barra, .nota-literal, .moments, .index-obra, .boto-contacte { display: none !important; }
+  /* Com una taula: la capçalera es repeteix a dalt de cada pàgina */
+  main.obra { display: table; width: 100%; table-layout: fixed; }
+  .pdf-cap { display: table-header-group; break-inside: avoid; }
+  .pdf-cap-fila { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1.5pt solid var(--accent); padding: 4mm 0 2.5mm; margin-bottom: 6mm; }
+  .pdf-marca { font-family: "Bodoni Moda", Didot, serif; font-size: 32pt; line-height: 1; letter-spacing: -.02em; color: var(--tinta); text-decoration: none; }
+  .pdf-adreca { font-family: var(--sans); font-size: 8.5pt; color: var(--accent); text-decoration: none; }
+  .capcalera-obra { padding: 2mm 0 5mm; margin-bottom: 5mm; }
+  .capcalera-obra .compositor { font-size: 9pt; }
+  .capcalera-obra h1 { font-size: 30pt; }
+  .disposicio { display: block; }
+  .lateral { position: static; max-height: none; overflow: visible; margin: 0; padding: 0; font-size: 9pt; }
+  .dades { margin-bottom: 6mm; }
+  .personatges { margin-bottom: 8mm; }
+  .personatges table, .ambientacio { font-size: 9.5pt; }
+  .personatges th, .personatges td { padding-top: 3px; padding-bottom: 3px; }
+  .personatges tr { break-inside: avoid; }
+  .llibret .fila, .llibret .columnes-cap { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 0 8mm; }
+  .llibret .fila > .o, .llibret .fila > .c, .llibret .columnes-cap > div { display: block !important; }
+  .llibret[data-pdf="natural"] .c .nat, .llibret[data-pdf="literal"] .c .lit { display: block; }
+  .llibret[data-pdf="natural"] .c .lit, .llibret[data-pdf="literal"] .c .nat, .llibret[data-pdf="natural"] .nom-lit { display: none; }
+  .llibret[data-pdf="literal"] .nom-lit { display: inline; }
+  .fila { break-inside: avoid; }
+  .f-personatge, .f-acte, .f-escena, .f-numero, .columnes-cap, .f-acte + .buit, .f-escena + .buit, .f-escena + .buit + .f-acotacio, .f-escena + .buit + .f-acotacio + .buit { break-after: avoid; }
+  .personatge { font-size: 10.5pt; }
+  .acotacio, .numero { font-size: 9.5pt; }
+  .acte { font-size: 17pt; margin-top: 8mm; }
+  .escena { font-size: 8.5pt; }
+  mark, mark.actual { background: none; color: inherit; }
+  .fila.ressaltada { background: none; box-shadow: none; }
+  .peu { max-width: none; margin-top: 8mm; padding: 3mm 0 0; border-top: 1px solid var(--linia); font-size: 8.5pt; break-inside: avoid; }
+  /* Obres amb drets vigents o dubtosos: imprimir tampoc no dona el text */
+  .sense-pdf .disposicio { display: none; }
+  main.sense-pdf { display: flex; flex-direction: column; }
+  .sense-pdf .pdf-avis { order: 1; }
+  .sense-pdf .pdf-avis { display: block; font-size: 13pt; margin: 8mm 0; }
+}

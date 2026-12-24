@@ -122,6 +122,112 @@
     };
     window.addEventListener("hashchange", ressalta);
     ressalta();
+
+    // ---------- On ets: índex lateral, barra de dalt i línia de progrés ----------
+    var barraLl = llibret.querySelector(".barra"), text = llibret.querySelector(".text");
+    var lateral = document.querySelector(".lateral"), indexObra = document.querySelector(".index-obra ol");
+    var onSoc = llibret.querySelector(".on-soc"), indexBarra = document.getElementById("index-barra");
+    var obrePdf = llibret.querySelector(".obre-pdf"), panellPdf = document.getElementById("panell-pdf");
+    var parells = [[onSoc, indexBarra], [obrePdf, panellPdf]];
+    var tanca = function (menys) {
+      parells.forEach(function (p) { if (p[1] !== menys) { p[1].hidden = true; p[0].setAttribute("aria-expanded", "false"); } });
+    };
+    parells.forEach(function (p) {
+      p[0].addEventListener("click", function () {
+        tanca(p[1]);
+        p[1].hidden = !p[1].hidden;
+        p[0].setAttribute("aria-expanded", String(!p[1].hidden));
+        if (p[1] === indexBarra && !p[1].hidden) centra(indexBarra);
+      });
+    });
+    document.addEventListener("click", function (e) { if (!e.target.closest(".lloc")) tanca(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      parells.forEach(function (p) { if (!p[1].hidden) { tanca(); p[0].focus(); } });
+    });
+
+    var seccions = [], acte = null;
+    if (indexObra && indexObra.children.length) {
+      indexBarra.appendChild(indexObra.cloneNode(true));
+      indexBarra.addEventListener("click", function (e) { if (e.target.closest("a")) tanca(); });
+      onSoc.hidden = false;
+      var copies = indexBarra.querySelectorAll("li");
+      Array.prototype.forEach.call(indexObra.children, function (li, i) {
+        var a = li.querySelector("a"), fila = document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
+        if (!fila) return;
+        var s = { fila: fila, nom: a.textContent, lis: [li, copies[i]], acte: null };
+        if (li.classList.contains("n-acte")) acte = s; else s.acte = acte;
+        seccions.push(s);
+      });
+    }
+    // Mou només la caixa (mai la pàgina) perquè la secció actual hi quedi a la vista
+    var centra = function (caixa) {
+      var li = caixa.querySelector("li.actual");
+      if (!li) return;
+      var c = caixa.getBoundingClientRect(), r = li.getBoundingClientRect();
+      if (r.top < c.top + 40 || r.bottom > c.bottom - 40) caixa.scrollTop += r.top - c.top - caixa.clientHeight / 2;
+    };
+    var seguint = function () { if (lateral && !lateral.matches(":hover") && !lateral.contains(document.activeElement)) centra(lateral); };
+    if (lateral) lateral.addEventListener("mouseleave", function () { if (document.activeElement && lateral.contains(document.activeElement)) document.activeElement.blur(); seguint(); });
+
+    var ara, demanat = false, linia = llibret.querySelector(".progres span"), perCent = llibret.querySelector(".percentatge");
+    var situa = function () {
+      demanat = false;
+      var baix = barraLl.getBoundingClientRect().bottom, t = text.getBoundingClientRect();
+      var p = Math.max(0, Math.min(1, (baix - t.top) / Math.max(1, t.height - (window.innerHeight - baix))));
+      linia.style.transform = "scaleX(" + p + ")";
+      perCent.textContent = Math.round(p * 100) + " %";
+      var nova = null;
+      for (var i = 0; i < seccions.length; i++) {
+        if (seccions[i].fila.getBoundingClientRect().top > baix + 60) break;
+        nova = seccions[i];
+      }
+      if (nova === ara) return;
+      ara = nova;
+      seccions.forEach(function (s) {
+        s.lis.forEach(function (li) {
+          li.classList.toggle("actual", s === nova);
+          li.classList.toggle("acte-actual", !!nova && s === nova.acte);
+          var a = li.querySelector("a");
+          if (s === nova) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      });
+      onSoc.querySelector(".on-text").textContent = !nova ? "Índex" : (nova.acte ? nova.acte.nom + " · " : "") + nova.nom;
+      if (nova) seguint(); else if (lateral && !lateral.matches(":hover")) lateral.scrollTop = 0;
+    };
+    var demana = function () { if (!demanat) { demanat = true; requestAnimationFrame(situa); } };
+    var mesura = function () { document.documentElement.style.setProperty("--barra", barraLl.offsetHeight + "px"); demana(); };
+    window.addEventListener("scroll", demana, { passive: true });
+    window.addEventListener("resize", mesura);
+    if (window.ResizeObserver) { var ro = new ResizeObserver(mesura); ro.observe(barraLl); ro.observe(text); }
+    mesura();
+
+    // ---------- PDF: el fa el navegador amb el text de la pàgina (estils a @media print) ----------
+    var titolWeb = document.title, nomObra = titolWeb.replace(/ — Òpera per llegir$/, "");
+    var peuPdf = document.createElement("style");
+    document.head.appendChild(peuPdf);
+    var cadena = function (s) { return '"' + s.replace(/["\\\n]/g, " ") + '"'; };
+    var preparaPdf = function (v) {
+      var avui = new Date().toLocaleDateString("ca-ES", { day: "numeric", month: "long", year: "numeric" });
+      llibret.setAttribute("data-pdf", v);
+      peuPdf.textContent = "@page { @bottom-left { content: " + cadena(nomObra + " · català " + v + " · versió del " + avui) + "; } }";
+    };
+    var delBoto = false;
+    // Si s'imprimeix amb Cmd+P, surt la versió que es veu a la pantalla
+    window.addEventListener("beforeprint", function () { if (!delBoto) preparaPdf(llibret.getAttribute("data-versio") || "natural"); });
+    window.addEventListener("afterprint", function () { delBoto = false; document.title = titolWeb; });
+    var ajuda = panellPdf.querySelector(".pdf-titol ~ .pdf-ajuda");
+    if (ajuda && /iPhone|iPad/.test(navigator.userAgent)) ajuda.textContent = "S'obrirà la finestra d'impressió: toca Comparteix i desa'l a Fitxers.";
+    panellPdf.querySelectorAll("button[data-pdf]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (typeof window.print !== "function") { ajuda.textContent = "Aquest navegador no pot fer el PDF. Obre la pàgina amb Chrome o Safari."; return; }
+        tanca();
+        delBoto = true;
+        preparaPdf(b.dataset.pdf);
+        document.title = nomObra + " - català " + b.dataset.pdf + " - Òpera per llegir";  // nom del fitxer
+        window.print();
+      });
+    });
   }
 
   // ---------- Formulari de contacte ----------
